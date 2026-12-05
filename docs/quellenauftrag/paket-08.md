@@ -69,8 +69,8 @@ Vinted wurde 2008 in Litauen gegründet und ist heute mit über 65 Millionen Mit
 
 > **Belegt** («2008 in Litauen»): [Vinted (Wikipedia)](https://de.wikipedia.org/wiki/Vinted) — «Vinted wurde 2008 unter dem Namen Miju Projects von Justas Janauskas und Milda Mitkute in Litauen gegründet.» 2022 «über 65 Millionen Mitglieder», vertreten «in 16 Ländern in Europa und Nordamerika»; gehandelt werden Secondhandkleidung, Accessoires und mehr. *(geprüft 2026-08-13)*
 
-**[DW-246e50]** *(Zur Philosophie · Lebenskunst)*
-Martha Nussbaum ist eine der bekanntesten US-amerikanischen Philosophinnen und verbindet antike Ethik (besonders Aristoteles und die Stoa) mit heutigen Fragen. Sie zeigt, dass Gefühle keine blosse Störung der Vernunft sind, sondern zu einem guten Urteil und einem gelingenden Leben dazugehören. Mit dem «Fähigkeiten-Ansatz» fragt sie konkret, was Menschen wirklich können müssen, um gut zu leben (etwa Gesundheit, Bildung, Bindung, Spiel) und wie eine Gesellschaft das ermöglichen soll. Lebenskunst heisst darum auch, die eigenen Gefühle ernst zu nehmen und gute Bedingungen zu schaffen. Werk: «Fähigkeiten schaffen» (2011).
+**[DW-38ffda]** *(Zur Philosophie · Lebenskunst)*
+Martha Nussbaum ist eine der bekanntesten US-amerikanischen Philosophinnen und verbindet antike Ethik (besonders Aristoteles und die Stoa) mit heutigen Fragen. Sie zeigt, dass Gefühle keine blosse Störung der Vernunft sind, sondern zu einem guten Urteil und einem gelingenden Leben dazugehören. Mit dem «Fähigkeiten-Ansatz» fragt sie konkret, was Menschen wirklich können müssen, um gut zu leben (etwa Gesundheit, Bildung, Bindung, Spiel), und wie eine Gesellschaft das ermöglichen soll. Lebenskunst heisst darum auch, die eigenen Gefühle ernst zu nehmen und gute Bedingungen zu schaffen. Werk: «Fähigkeiten schaffen» (2011).
 
 **[DW-ed7ed3]** *(Fallbeispiel · Lebenskunst)*
 Im Juli 2023 registrierten Seismographen in Seattle Erschütterungen, ausgelöst von zehntausenden tanzenden Fans an einem Konzert von Taylor Swift, über Stunden hinweg. Dieselbe Tournee wurde später von Guinness World Records als die kommerziell erfolgreichste der Welt anerkannt.
@@ -135,14 +135,14 @@ Mit drei Knöpfen wurde gefüttert, gespielt und sauber gemacht. Es war Pflege r
 **[VA-f601fd]** *(Kartentext · Belohnung steigt)*
 Punkte sind die Belohnung. Über viele Partien hinweg richtet die KI ihr Verhalten darauf aus, sie zu maximieren, und die Kurve klettert. Nichts sonst sagt ihr, was gut ist.
 
-**[VA-9fc8c7]** *(Kartentext · Versuch und Irrtum)*
-Ohne Anleitung lernt sie erstaunliche Strategien und übertraf bei manchen Spielen den Menschen. Gelernt wird allein durch Wiederholung, über sehr viele Partien hinweg, ohne dass ihr jemand die Regeln erklärt.
+**[VA-736e39]** *(Kartentext · Versuch und Irrtum)*
+Ohne Anleitung lernte sie erstaunliche Strategien und übertraf bei manchen Spielen den Menschen. Gelernt wird allein durch Wiederholung, über sehr viele Partien hinweg, ohne dass ihr jemand die Regeln erklärt.
 
 **[VA-6a24f5]** *(Kartentext · Einfach reden)*
 Man tippt eine Frage in ganz normaler Sprache und die KI antwortet flüssig. Es braucht keine Fachkenntnis, keinen Befehl und keine Schulung und genau das erklärt, warum es so schnell so viele erreichte.
 
-**[VA-5dbc1a]** *(Kartentext · Der Durchbruch)*
-Innert weniger Wochen nutzten Millionen ChatGPT. Es war der Moment, in dem KI im Alltag vieler Menschen ankam und der Moment, in dem Schulen und Betriebe plötzlich Regeln brauchten.
+**[VA-d18bcf]** *(Kartentext · Der Durchbruch)*
+Innert weniger Wochen nutzten Millionen ChatGPT. Es war der Moment, in dem KI im Alltag vieler Menschen ankam, und der Moment, in dem Schulen und Betriebe plötzlich Regeln brauchten.
 
 **[VA-a3de04]** *(Kartentext · Yan Shi's Automat)*
 Der Traum vom künstlichen Menschen ist nicht nur europäisch, sondern kehrt in vielen Kulturen wieder. Auch in China erzählte man früh von einer täuschend lebendigen Figur. Ein Handwerker führt sie dem König vor und niemand erkennt zuerst, dass sie gebaut ist. Schon hier klingt die Frage an, wo die Grenze zwischen echtem und nachgeahmtem Leben verläuft.

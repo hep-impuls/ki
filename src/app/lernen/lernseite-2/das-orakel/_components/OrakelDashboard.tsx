@@ -86,9 +86,9 @@ const BEREICHE: { prefix: string; label: string; total: number; href: string }[]
   { prefix: "vorhang-auf:weisheit", label: "Merkmale der neuen Akteurin", total: 12, href: "/lernen/lernseite-2/vorhang-auf#merkmale" },
   { prefix: "vorhang-auf:kontext", label: "Die KI im Kontext", total: 12, href: "/lernen/lernseite-2/vorhang-auf#ki-kontext" },
   { prefix: "philosophische-perspektive:einstieg", label: "Was ist Philosophie?", total: 4, href: "/lernen/lernseite-2/philosophische-perspektive#was-philosophie" },
-  { prefix: "philosophische-perspektive:teppich", label: "Der Teppich des Wandels", total: 33, href: "/lernen/lernseite-2/philosophische-perspektive#teppich" },
+  { prefix: "philosophische-perspektive:teppich", label: "Der Teppich des Wandels", total: 41, href: "/lernen/lernseite-2/philosophische-perspektive#teppich" },
   { prefix: "philosophische-perspektive:epochen", label: "Philosophie in Zeiten der Verunsicherung", total: 24, href: "/lernen/lernseite-2/philosophische-perspektive#epochen" },
-  { prefix: "philosophische-perspektive:denkwege", label: "Wege der Orientierung", total: 4, href: "/lernen/lernseite-2/philosophische-perspektive#denkwege" },
+  { prefix: "philosophische-perspektive:denkwege", label: "Wege der Orientierung", total: 26, href: "/lernen/lernseite-2/philosophische-perspektive#denkwege" },
   { prefix: "video:", label: "Video-Impulse", total: 3, href: "/lernen/lernseite-2" },
 ];
 
@@ -120,8 +120,8 @@ const VIDEO_TOTAL = 3;
  * Wie viele Merkzeichen «Das verfolge ich weiter» überhaupt möglich sind.
  *
  * Zusammensetzung (Stand 2026-08-08): 22 Stationen der KI-Story · 12 Merkmale ·
- * 11 Bilder zur KI-Story · 33 Punkte im Teppich · 24 Epochen-Bausteine (8 × 3) ·
- * 16 Bilder der Epochen · 20 Denkerinnen und Denker.
+ * 11 Bilder zur KI-Story · 41 Punkte im Teppich · 24 Epochen-Bausteine (8 × 3) ·
+ * 16 Bilder der Epochen · 22 Denkerinnen und Denker.
  *
  * Handgepflegt, weil das Dashboard eine eigene Seite ist und die Karten der
  * anderen Seiten nicht sehen kann. Damit die Zahl nicht still veraltet, rechnet
@@ -777,7 +777,7 @@ export default function OrakelDashboard() {
       icon: "favorite",
       titel: "Für dich relevant",
       wert: `${bew.relevanzStark + bew.philoHilft + bew.technikFroh}`,
-      text: `Punkte, die dein Leben prägen (${bew.relevanzStark}), Sichtweisen, die dir heute helfen (${bew.philoHilft}) und Technik, über die du froh bist (${bew.technikFroh}).`,
+      text: `Punkte, die dein Leben prägen (${bew.relevanzStark}), Sichtweisen, die dir heute helfen (${bew.philoHilft}), und Technik, über die du froh bist (${bew.technikFroh}).`,
       nurDu: true,
       rahmen: "positiv",
       liste: bewertet.relevant,
@@ -849,7 +849,7 @@ export default function OrakelDashboard() {
             Philosophen{" "}
             <DenkerHover
               name="Sokrates"
-              bio="Griechischer Philosoph in Athen, rund 469 bis 399 v. Chr. Bekannt für hartnäckiges Nachfragen und den Satz «Ich weiss, dass ich nichts weiss». Überliefert ist er vor allem durch seinen Schüler Platon."
+              bio="Griechischer Philosoph in Athen, rund 469 bis 399 v. Chr. Bekannt für hartnäckiges Nachfragen und die Formel «Ich weiss, dass ich nichts weiss». Überliefert ist er vor allem durch seinen Schüler Platon."
             />{" "}
             wurde dieser Satz zur Lebensaufgabe. Als das Orakel ihn den weisesten
             Menschen nannte, verstand er das so, dass echte Weisheit darin liegt,
@@ -963,7 +963,7 @@ export default function OrakelDashboard() {
         className="mt-xl mb-lg"
         schwebend
         titel="Dein Aktivitäts-Rhizom"
-        unterzeile="Aus einer Wurzel wächst dein Tun: vier Triebe (Punkte, Flächen, Bildpunkte, Videos) verzweigen sich. Im Hintergrund das Rhizom aller, im Vordergrund deins."
+        unterzeile="Aus einer Wurzel wächst dein Tun: sechs Triebe (Flächen, Punkte, Bildpunkte, Videos, Vertiefungen, Weiterverfolgen) verzweigen sich. Im Hintergrund das Rhizom aller, im Vordergrund deins."
       />
 
       {/* 1 — Perspektiven auf deine Aktivität */}
@@ -1467,10 +1467,9 @@ export default function OrakelDashboard() {
 
           {aktuell.status === "zu-wenig" && (
             <p className="text-body-md text-on-surface-variant">
-              Dafür braucht das Orakel erst deine Einordnungen. Wähle gleich
-              oberhalb deine Grundhaltung zur KI, oder bewerte im «Teppich des
-              Wandels» und bei «Philosophie in Zeiten der Verunsicherung», dann
-              kehr zurück.
+              Dafür braucht das Orakel erst deine Spuren. Öffne ein paar Punkte,
+              etwa im «Teppich des Wandels» oder bei «Philosophie in Zeiten der
+              Verunsicherung», dann kehr zurück.
             </p>
           )}
 
@@ -1680,8 +1679,8 @@ export default function OrakelDashboard() {
             </li>
             <li>
               <strong className="text-on-surface">Dein Fortschritt:</strong> welche
-              Punkte du besucht, welche Inhalte du ausgewählt und wie du bewertet
-              hast, liegt zusätzlich unter deinem Code in der Cloud (Google
+              Punkte du besucht, welche Inhalte du ausgewählt, wie du bewertet und
+              welche Grundhaltung zur KI du gewählt hast, liegt zusätzlich unter deinem Code in der Cloud (Google
               Firebase), damit du geräteübergreifend weitermachen kannst. Keine
               Reflexionstexte, keine Einzelantworten.
             </li>
@@ -1713,7 +1712,7 @@ export default function OrakelDashboard() {
             </li>
             <li>
               <strong className="text-on-surface">Löschen &amp; Kontrolle:</strong>{" "}
-              Am Ende jeder Seite kannst du deine Aktivitäten zurücksetzen, lokal
+              Am Ende der beiden Inhaltsseiten kannst du deine Aktivitäten zurücksetzen, lokal
               und im Cloud-Spiegel. Die lokale Kopie geht ausserdem bei gelöschtem
               Verlauf, Privatmodus oder Gerätewechsel verloren; die Cloud-Kopie
               kehrt mit deinem Code zurück. Die Deutungen des Orakels bleiben

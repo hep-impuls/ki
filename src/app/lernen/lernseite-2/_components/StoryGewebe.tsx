@@ -96,7 +96,7 @@ const ANSICHTEN = [
     id: "zeit",
     label: "Zeitlich",
     hinweis:
-      "Eine Perlenschnur von früher (oben) nach heute (unten). Bewege den Zeiger durchs Muster, die Kette schwingt; tippe eine Perle zum Lesen.",
+      "Eine Perlenschnur von früher (oben) nach heute (unten). Zieh an einer Perle, die Kette schwingt; tippe eine Perle zum Lesen.",
   },
 ] as const;
 
@@ -1354,7 +1354,7 @@ export default function StoryGewebe({
       <p className="mt-xs text-label-sm text-on-surface-variant">
         {ansichtId === "gewebe"
           ? "Das ganze Gewebe ist sichtbar · Stichworte oben heben Punkte hervor · Punkt antippen öffnet ein kleines Fenster und liest die Geschichte · ziehen verschiebt"
-          : "Zeiger durchs Muster bewegen lässt die Kette schwingen · Perle antippen für die Geschichte"}
+          : "An einer Perle ziehen lässt die Kette schwingen · Perle antippen für die Geschichte"}
       </p>
 
       {/* Auf schmalen Bildschirmen liegt das Fenster als Leiste unten */}

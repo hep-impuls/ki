@@ -105,7 +105,7 @@ const BILDER_STORY: AnschauBild[] = [
        drei Bildpunkten, wo man sie an der Sache selbst sieht: der Turban bei
        Punkt 1, der versteckte Mann bei Punkt 2, das offene Fach bei Punkt 3. */
     geschichte:
-      "Der «Schachtürke» war ein Schach spielender Automat, den Wolfgang von Kempelen 1770 am Wiener Hof vorführte. Jahrzehntelang schlug er prominente Gegner, der Legende nach auch Napoleon und Benjamin Franklin und liess ganz Europa rätseln, ob eine Maschine denken könne. In Wahrheit sass im Innern ein versteckter Schachmeister. Nach Kempelens Tod tourte Johann Nepomuk Mälzel den Automaten um die Welt, bis er 1854 bei einem Brand zerstört wurde. Der Schachtürke ist bis heute das Sinnbild dafür, wie bereitwillig wir Maschinen Intelligenz zuschreiben und wie oft «automatische» Leistung in Wahrheit versteckte menschliche Arbeit ist. Nicht zufällig heisst Amazons Klickarbeiter-Plattform «Mechanical Turk».",
+      "Der «Schachtürke» war ein Schach spielender Automat, den Wolfgang von Kempelen 1770 am Wiener Hof vorführte. Jahrzehntelang schlug er prominente Gegner, der Legende nach auch Napoleon und Benjamin Franklin, und liess ganz Europa rätseln, ob eine Maschine denken könne. In Wahrheit sass im Innern ein versteckter Schachmeister. Nach Kempelens Tod tourte Johann Nepomuk Mälzel den Automaten um die Welt, bis er 1854 bei einem Brand zerstört wurde. Der Schachtürke ist bis heute das Sinnbild dafür, wie bereitwillig wir Maschinen Intelligenz zuschreiben und wie oft «automatische» Leistung in Wahrheit versteckte menschliche Arbeit ist. Nicht zufällig heisst Amazons Klickarbeiter-Plattform «Mechanical Turk».",
     hotspots: [
       {
         x: 44,
@@ -154,7 +154,7 @@ const BILDER_STORY: AnschauBild[] = [
         x: 24,
         y: 90,
         titel: "Wissen und sein Preis",
-        text: "Zu Füssen liegen Buch und Schädel. Sie stehen für das Wissen, das belebt, und für den Tod, der ihm folgt. Das Blatt ist das Frontispiz der Ausgabe von 1831, ein Stich nach Theodor von Holst und zeigt den Moment der Flucht.",
+        text: "Zu Füssen liegen Buch und Schädel. Sie stehen für das Wissen, das belebt, und für den Tod, der ihm folgt. Das Blatt ist das Frontispiz der Ausgabe von 1831, ein Stich nach Theodor von Holst, und zeigt den Moment der Flucht.",
       },
     ],
   },
@@ -162,7 +162,7 @@ const BILDER_STORY: AnschauBild[] = [
     src: "/art/storyboard/babbage.jpg",
     alt: "Holzstich der Differenzmaschine von Charles Babbage",
     titel: "Rechenmaschinen",
-    jahr: "1685–1843",
+    jahr: "1673–1843",
     kurz: "die programmierbare Rechenmaschine",
     quelle:
       "Holzstich der Differenzmaschine von Charles Babbage, 1853 · Wikimedia Commons · gemeinfrei",
@@ -247,7 +247,7 @@ const BILDER_STORY: AnschauBild[] = [
         x: 30,
         y: 82,
         titel: "Der ELIZA-Effekt",
-        text: "Menschen vertrauten sich dem Programm an wie einem Menschen. Weizenbaum erschrak darüber, wie weit das ging und wurde später zu einem frühen Kritiker der KI. Bis heute überschätzen wir gern, was Maschinen «verstehen».",
+        text: "Menschen vertrauten sich dem Programm an wie einem Menschen. Weizenbaum erschrak darüber, wie weit das ging, und wurde später zu einem frühen Kritiker der KI. Bis heute überschätzen wir gern, was Maschinen «verstehen».",
       },
     ],
   },
@@ -339,7 +339,7 @@ const BILDER_STORY: AnschauBild[] = [
         x: 37,
         y: 80,
         titel: "Versuch und Irrtum",
-        text: "Ohne Anleitung lernt sie erstaunliche Strategien und übertraf bei manchen Spielen den Menschen. Gelernt wird allein durch Wiederholung, über sehr viele Partien hinweg, ohne dass ihr jemand die Regeln erklärt.",
+        text: "Ohne Anleitung lernte sie erstaunliche Strategien und übertraf bei manchen Spielen den Menschen. Gelernt wird allein durch Wiederholung, über sehr viele Partien hinweg, ohne dass ihr jemand die Regeln erklärt.",
       },
     ],
   },
@@ -402,7 +402,7 @@ const BILDER_STORY: AnschauBild[] = [
         x: 50,
         y: 88,
         titel: "Der Durchbruch",
-        text: "Innert weniger Wochen nutzten Millionen ChatGPT. Es war der Moment, in dem KI im Alltag vieler Menschen ankam und der Moment, in dem Schulen und Betriebe plötzlich Regeln brauchten.",
+        text: "Innert weniger Wochen nutzten Millionen ChatGPT. Es war der Moment, in dem KI im Alltag vieler Menschen ankam, und der Moment, in dem Schulen und Betriebe plötzlich Regeln brauchten.",
       },
     ],
   },
@@ -625,7 +625,7 @@ export default function Lernseite2VorhangAuf() {
               kat: "mechanik",
               mmf: "maschine",
               jahr: "1770",
-              text: "Im 18. Jahrhundert staunte Europa über kunstvolle Maschinen, die Menschen und Tiere nachahmten. Der berühmte «Schachtürke» schien sogar zu denken und schlug reihenweise seine Gegner. In Wahrheit sass ein Mensch versteckt im Inneren des Kastens. Zum ersten Mal entstand breit der Verdacht, eine Maschine könnte klug sein und man sieht daran, wie leicht wir das glauben.",
+              text: "Im 18. Jahrhundert staunte Europa über kunstvolle Maschinen, die Menschen und Tiere nachahmten. Der berühmte «Schachtürke» schien sogar zu denken und schlug reihenweise seine Gegner. In Wahrheit sass ein Mensch versteckt im Inneren des Kastens. Zum ersten Mal entstand breit der Verdacht, eine Maschine könnte klug sein, und man sieht daran, wie leicht wir das glauben.",
               geschichte:
                 "Wolfgang von Kempelens Schach spielender «Türke» schlug ab 1770 Fürsten und Kaiser. Im Innern des Kastens sass jedoch ein verborgener Mensch und lenkte die Figur. Europa stritt trotzdem jahrzehntelang darüber, ob eine Maschine denken könne. Die Täuschung bewies vor allem, wie bereitwillig wir Maschinen einen Verstand zutrauen.",
               mehr:
@@ -641,7 +641,7 @@ export default function Lernseite2VorhangAuf() {
               geschichte:
                 "Mary Shelleys Roman von 1818 lässt Victor Frankenstein ein Wesen aus toter Materie erschaffen. Kaum lebt es, verstösst er es aus Ekel und Angst. Das Wesen wird erst durch diese Zurückweisung und die Einsamkeit zum Rächer. Die Geschichte fragt also nicht, ob man Leben schaffen darf, sondern wer für das Geschaffene einsteht.",
               mehr:
-                "Die Geschichte entstand im Sommer 1816 am Genfersee, wo Mary Shelley zusammen mit dem Dichter Lord Byron und weiteren Gästen die Villa Diodati bewohnte. Weil ein Vulkanausbruch das Wetter verdüstert hatte, schlug Byron einen Wettbewerb vor, wer die unheimlichste Geschichte schreibe und aus Marys Beitrag wurde der Roman. Auch im Buch spielt die Schweiz eine grosse Rolle, denn Victor Frankenstein ist Genfer und er begegnet seinem Geschöpf hoch oben auf dem Eismeer bei Chamonix. Anders als in vielen späteren Verfilmungen ist das Wesen dort nicht sprachlos, sondern klagt in wohlgesetzten Worten sein Elend. Bemerkenswert ist, dass es sich seine Bildung selbst aneignet, indem es heimlich einer Familie zuhört und Bücher liest. Gerade dieses selbstständige Lernen eines künstlichen Wesens macht den alten Stoff für die Frage nach der KI so anschlussfähig.",
+                "Die Geschichte entstand im Sommer 1816 am Genfersee, wo Mary Shelley mit weiteren Gästen beim Dichter Lord Byron in der Villa Diodati zu Gast war. Weil ein Vulkanausbruch das Wetter verdüstert hatte, schlug Byron einen Wettbewerb vor, wer die unheimlichste Geschichte schreibe, und aus Marys Beitrag wurde der Roman. Auch im Buch spielt die Schweiz eine grosse Rolle, denn Victor Frankenstein ist Genfer und er begegnet seinem Geschöpf hoch oben auf dem Eismeer bei Chamonix. Anders als in vielen späteren Verfilmungen ist das Wesen dort nicht sprachlos, sondern klagt in wohlgesetzten Worten sein Elend. Bemerkenswert ist, dass es sich seine Bildung selbst aneignet, indem es heimlich einer Familie zuhört und Bücher liest. Gerade dieses selbstständige Lernen eines künstlichen Wesens macht den alten Stoff für die Frage nach der KI so anschlussfähig.",
             },
             {
               titel: "Rechenmaschinen",
@@ -651,7 +651,7 @@ export default function Lernseite2VorhangAuf() {
               jahr: "1673–1843",
               text: "Neben dem Traum vom künstlichen Wesen läuft eine zweite Linie, die des Rechnens. Im 17. und 19. Jahrhundert bauten Gelehrte Maschinen, die selbständig rechnen sollten. Von Leibniz' Rechenrad bis zu Babbages programmierbarem Entwurf wird die Idee greifbar, dass sich Denken in klare Schritte zerlegen lässt. Damit wird zum ersten Mal vorstellbar, dass eine Maschine Aufgaben des Geistes übernimmt.",
               geschichte:
-                "Der Gelehrte Gottfried Wilhelm Leibniz stellte 1673 der Royal Society eine Maschine für alle vier Grundrechenarten vor; ganz gebrauchsfähig wurde sie nie. Er träumte davon, Streitfragen künftig durch Rechnen zu entscheiden. Charles Babbage entwarf ab den 1830er-Jahren die «Analytical Engine», eine frei programmierbare Rechenmaschine, gebaut wurde sie zu seinen Lebzeiten nicht. Ada Lovelace übersetzte 1843 einen Aufsatz darüber und hängte Anmerkungen an, doppelt so lang wie der Text selbst. Darin führte sie vor, wie die Maschine die Bernoulli-Zahlen berechnen würde und hielt fest, dass sie nichts von sich aus hervorbringt.",
+                "Der Gelehrte Gottfried Wilhelm Leibniz stellte 1673 der Royal Society eine Maschine für alle vier Grundrechenarten vor; ganz gebrauchsfähig wurde sie nie. Er träumte davon, Streitfragen künftig durch Rechnen zu entscheiden. Charles Babbage entwarf ab den 1830er-Jahren die «Analytical Engine», eine frei programmierbare Rechenmaschine, gebaut wurde sie zu seinen Lebzeiten nicht. Ada Lovelace übersetzte 1843 einen Aufsatz darüber und hängte Anmerkungen an, doppelt so lang wie der Text selbst. Darin führte sie vor, wie die Maschine die Bernoulli-Zahlen berechnen würde, und hielt fest, dass sie nichts von sich aus hervorbringt.",
               mehr:
                 "Ein oft übersehener Beitrag von Leibniz ist das Zweiersystem, das er 1703 ausführlich beschrieb und das mit den Ziffern null und eins auskommt. Genau dieses Binärsystem bildet heute die Grundlage jedes Computers, seine eigene Rechenmaschine baute er allerdings dezimal, weil die Feinmechanik der Zeit nicht weiter reichte. Babbages Maschine sollte ihre Anweisungen von Lochkarten ablesen, eine Idee aus dem Weberhandwerk. Jacquards Webstuhl steuerte ab 1805 mit je einer Lochkarte pro Schuss die Musterung. Ada Lovelace war die Tochter des Dichters Lord Byron, der schon in der Entstehung von Frankenstein vorkommt. Ob ihre Bernoulli-Rechnung das erste Programm der Geschichte war, ist umstritten, denn Babbage selbst hatte Jahre zuvor Programmtabellen aufgeschrieben, ein Satz von 1837/38 ist erhalten. Lovelaces Leistung liegt ohnehin anderswo, im Blick über das Rechnen hinaus. Sie ahnte, dass eine solche Maschine eines Tages sogar Musik verarbeiten könnte, sofern man Töne in Zahlen fasst. Wie sehr das nachwirkt, zeigt ein später Gruss. 1980 wurde eine Programmiersprache nach Ada Lovelace benannt und ihre Normnummer MIL-STD-1815 nennt ihr Geburtsjahr.",
             },
@@ -665,7 +665,7 @@ export default function Lernseite2VorhangAuf() {
               geschichte:
                 "Das Wort «Algorithmus» geht auf den Gelehrten al-Chwarizmi zurück, der um 820 in Bagdad wirkte, und die Verfahren selbst sind noch viel älter. Erst Alan Turings gedankliche «Maschine» von 1936 und die ersten elektronischen Rechner der 1940er-Jahre veränderten alles. Von da an führte nicht mehr ein Mensch mit Papier und Bleistift die Schritte aus, sondern die Maschine selbst. Der Algorithmus wurde damit vom blossen Rezept zum Motor der Rechenmaschine.",
               mehr:
-                "Ein greifbares Beispiel für den ausführbaren Algorithmus ist die Z3 des Berliner Ingenieurs Konrad Zuse von 1941, die als einer der ersten funktionsfähigen programmgesteuerter Rechner gilt. Sie arbeitete bereits mit dem Binärsystem und wurde über einen gelochten Streifen mit Befehlen versorgt. Der Name «Algorithmus» geht auf den Gelehrten al-Chwarizmi zurück, dessen Werk zugleich dem Wort «Algebra» seinen Namen gab. Turings gedankliches Modell von 1936 beschrieb eine Maschine mit einem endlosen Band, die durch einfache Schreib- und Leseschritte jedes berechenbare Problem lösen kann. Im Zweiten Weltkrieg half Turing dann, mit eigens gebauten Maschinen den deutschen Funkschlüssel Enigma zu knacken. So wurde aus einer reinen Denkfigur in wenigen Jahren eine wirklich arbeitende Maschine. Damit war die Grundlage gelegt, auf der jede spätere KI aufbaut.",
+                "Ein greifbares Beispiel für den ausführbaren Algorithmus ist die Z3 des Berliner Ingenieurs Konrad Zuse von 1941, die als einer der ersten funktionsfähigen programmgesteuerten Rechner gilt. Sie arbeitete bereits mit dem Binärsystem und wurde über einen gelochten Streifen mit Befehlen versorgt. Der Name «Algorithmus» geht auf den Gelehrten al-Chwarizmi zurück, dessen Werk zugleich dem Wort «Algebra» seinen Namen gab. Turings gedankliches Modell von 1936 beschrieb eine Maschine mit einem endlosen Band, die durch einfache Schreib- und Leseschritte jedes berechenbare Problem lösen kann. Im Zweiten Weltkrieg half Turing dann, mit eigens gebauten Maschinen den deutschen Funkschlüssel Enigma zu knacken. So wurde aus einer reinen Denkfigur in wenigen Jahren eine wirklich arbeitende Maschine. Damit war die Grundlage gelegt, auf der jede spätere KI aufbaut.",
             },
             {
               titel: "Geburt der KI",
@@ -701,7 +701,7 @@ export default function Lernseite2VorhangAuf() {
               geschichte:
                 "Systeme wie MYCIN gossen das Wissen von Fachleuten in tausende Wenn-dann-Regeln, etwa für die Diagnose von Infektionen. In ihrem engen Gebiet waren sie nützlich. Doch sie blieben teuer im Unterhalt. Und sie waren starr gegenüber allem, was in keiner Regel stand.",
               mehr:
-                "Schon vor MYCIN entstand an der Universität Stanford das System DENDRAL, das aus chemischen Messdaten auf mögliche Molekülstrukturen schloss und als eines der ersten Expertensysteme überhaupt gilt. Den grössten wirtschaftlichen Erfolg hatte in den 1980er-Jahren das Programm XCON der Firma Digital Equipment, das Kundenbestellungen für Grossrechner fehlerfrei zusammenstellte und dem Unternehmen viel Geld sparte. Solche Systeme bestanden aus hunderten bis tausenden von Hand geschriebenen Regeln, die eigens befragte Fachleute lieferten. Dafür entstand sogar ein neuer Beruf, jener des Wissensingenieurs, der das Fachwissen in Regeln übersetzte. Ihre grundsätzliche Schwäche blieb aber, denn sie konnten nicht von selbst dazulernen und wurden mit jeder neuen Regel schwerer zu pflegen. Als gegen Ende der 1980er die teure Spezialtechnik dafür veraltete, verloren viele Firmen das Vertrauen. Damit endete die erste grosse Welle kommerzieller KI.",
+                "Schon vor MYCIN entstand an der Universität Stanford das System DENDRAL, das aus chemischen Messdaten auf mögliche Molekülstrukturen schloss und als eines der ersten Expertensysteme überhaupt gilt. Den grössten wirtschaftlichen Erfolg hatte in den 1980er-Jahren das Programm XCON der Firma Digital Equipment, das Kundenbestellungen für VAX-Rechner zuverlässig zusammenstellte und dem Unternehmen viel Geld sparte. Solche Systeme bestanden aus hunderten bis tausenden von Hand geschriebenen Regeln, die eigens befragte Fachleute lieferten. Dafür entstand sogar ein neuer Beruf, jener des Wissensingenieurs, der das Fachwissen in Regeln übersetzte. Ihre grundsätzliche Schwäche blieb aber, denn sie konnten nicht von selbst dazulernen und wurden mit jeder neuen Regel schwerer zu pflegen. Als gegen Ende der 1980er die teure Spezialtechnik dafür veraltete, verloren viele Firmen das Vertrauen. Damit endete die erste grosse Welle kommerzieller KI.",
             },
             {
               titel: "KI-Winter",
@@ -833,7 +833,7 @@ export default function Lernseite2VorhangAuf() {
               geschichte:
                 "Ab 2023 und 2024 wurden führende Systeme multimodal, verstanden also mehrere Arten von Eingaben. Claude 3 aus dem Jahr 2024 konnte Bilder verstehen und beschreiben. GPT-4o aus demselben Jahr nahm Text, Bild und Ton in einem Modell entgegen und antwortete in Echtzeit gesprochen. Wenn man sagt, die KI sehe und höre, ist das ein Bild: Kamera und Mikrofon liefern Daten und das Modell verarbeitet sie im selben Zahlenraum wie Text. Ein Sinnesorgan ist das nicht und ein Empfinden entsteht dabei nicht.",
               mehr:
-                "Besonders sichtbar wurde die erzeugende Seite ab 2022, als Programme wie DALL-E, Midjourney und das offene Stable Diffusion aus einer blossen Textbeschreibung fertige Bilder malten. Kurz darauf folgte die Videoerzeugung, etwa als OpenAI 2024 sein System Sora vorstellte, das aus wenigen Sätzen kurze Filmszenen erzeugt. Umgekehrt kann eine multimodale KI auch Bestehendes deuten, also ein Foto beschreiben, eine Grafik erklären oder eine handschriftliche Notiz entziffern. Ein Beispiel dafür ist Be My Eyes, eine App für blinde Menschen: Seit 2023 beschreibt ein solches Modell dort Gegenstände, die die Handykamera aufnimmt. Grundlage ist, dass die Systeme Bild, Text und Ton in derselben inneren Sprache aus Zahlen darstellen. Dadurch lassen sich die verschiedenen Kanäle in einem einzigen Modell verbinden, statt für jede Aufgabe ein eigenes Programm zu brauchen.",
+                "Besonders sichtbar wurde die erzeugende Seite ab 2022, als Programme wie DALL·E, Midjourney und das offene Stable Diffusion aus einer blossen Textbeschreibung fertige Bilder malten. Kurz darauf folgte die Videoerzeugung, etwa als OpenAI 2024 sein System Sora vorstellte, das aus wenigen Sätzen kurze Filmszenen erzeugt. Umgekehrt kann eine multimodale KI auch Bestehendes deuten, also ein Foto beschreiben, eine Grafik erklären oder eine handschriftliche Notiz entziffern. Ein Beispiel dafür ist Be My Eyes, eine App für blinde Menschen: Seit 2023 beschreibt ein solches Modell dort Gegenstände, die die Handykamera aufnimmt. Grundlage ist, dass die Systeme Bild, Text und Ton in derselben inneren Sprache aus Zahlen darstellen. Dadurch lassen sich die verschiedenen Kanäle in einem einzigen Modell verbinden, statt für jede Aufgabe ein eigenes Programm zu brauchen.",
             },
           ]}
         />
@@ -920,8 +920,8 @@ export default function Lernseite2VorhangAuf() {
             frage: "Macht dieses Merkmal die Gestalt der KI …",
             stufen: ["unkenntlich", "verschwommen", "deutlich"],
           }}
-          einladung="Die Merkmale sind hier lose verwoben, jeder Punkt trägt seinen Namen. Tippe an, was dich interessiert. Zwischen besuchten Punkten füllen sich die Flächen; öffnest du alle, erscheint darunter das Fazit. Gewichte in jeder Karte, wie deutlich das Merkmal die Gestalt der KI macht. Je mehr «deutlich» du wählst, desto stärker werden die Konturen."
-          abschluss="Diese Eigenschaften treten nicht getrennt auf, sondern gemeinsam. Und darin liegt das eigentlich Neue. Ob man zwölf zählt oder anders schneidet, ist zweitrangig. Nicht eine einzelne Fähigkeit, sondern ihre Bündelung macht die KI zu einer Akteurin. Sie rechnet, lernt aus Daten, erkennt Muster, wettet auf Wahrscheinlichkeiten, überträgt Gelerntes, liest den Kontext, passt sich an, spricht, arbeitet im Wechselspiel, erzeugt und verbindet Text, Bild und Ton. So wird sie zu etwas, dem wir mehr Einfluss auf unser Handeln zutrauen als je einer Technik zuvor."
+          einladung="Die Merkmale sind hier lose verwoben, jeder Punkt trägt seinen Namen. Tippe an, was dich interessiert. Zwischen besuchten Punkten füllen sich die Flächen; öffnest du alle, erscheint darunter das Fazit. Gewichte in jeder Karte, wie deutlich das Merkmal die Gestalt der KI macht."
+          abschluss="Diese Eigenschaften treten nicht getrennt auf, sondern gemeinsam. Und darin liegt das eigentlich Neue. Ob man zwölf zählt oder anders schneidet, ist zweitrangig. Nicht eine einzelne Fähigkeit, sondern ihre Bündelung macht die KI zu einer Akteurin. Sie rechnet, lernt aus Daten, erkennt Muster, wettet auf Wahrscheinlichkeiten, überträgt Gelerntes, liest den Kontext, passt sich an, spricht, arbeitet im Wechselspiel, erzeugt, verbindet Text, Bild und Ton und handelt. So wird sie zu etwas, dem wir mehr Einfluss auf unser Handeln zutrauen als je einer Technik zuvor."
           knoten={[
             {
               titel: "algorithmisch",
@@ -991,7 +991,7 @@ export default function Lernseite2VorhangAuf() {
             },
             {
               titel: "agentenfähig",
-              text: "Frag einen Menschen nach dem Weg und er beschreibt ihn dir. Bitte ihn, dich hinzubringen und er handelt. Moderne KI kann beides. Sie bleibt nicht beim Antworten stehen, sondern zerlegt ein Ziel in Schritte und nutzt selbständig Werkzeuge wie Websuche, Programme und Code. Aus dem Antwortgeber wird so ein Akteur, der Dinge wirklich erledigt.",
+              text: "Frag einen Menschen nach dem Weg und er beschreibt ihn dir. Bitte ihn, dich hinzubringen, und er handelt. Moderne KI kann beides. Sie bleibt nicht beim Antworten stehen, sondern zerlegt ein Ziel in Schritte und nutzt selbständig Werkzeuge wie Websuche, Programme und Code. Aus dem Antwortgeber wird so ein Akteur, der Dinge wirklich erledigt.",
               mehr:
                 "Fachleute nennen so ein System einen Agenten. Ein Agent ist mehr als ein Antwortgeber, denn er hat ein Gedächtnis, kann ein Ziel in Teilschritte zerlegen und auf Werkzeuge zugreifen. Ein Beispiel: Statt nur zu erklären, wie man eine Tabelle auswertet, öffnet er die Datei, rechnet und schickt dir das fertige Ergebnis. Damit handelt die KI eigenständig in der Welt und nicht mehr nur im Chatfenster. Das ist mächtig und hilfreich, wenn es gelingt. Und es ist heikel, weil hier die alte Grenze zwischen Werkzeug und Gegenüber endgültig verschwimmt.",
             },
@@ -1121,7 +1121,7 @@ export default function Lernseite2VorhangAuf() {
                   titel: "Technologisch-kapitalistische Organisation",
                   text: "Die stärkste KI wird fast nur von grossen privaten Technologiekonzernen entwickelt. Bei ihnen sammeln sich Geld, Daten, Rechenzentren und Patente. Dadurch liegt viel Macht bei wenigen Firmen. Deren Geschäftsinteressen bestimmen mit, in welche Richtung sich die Technik entwickelt.",
                   beispiel:
-                    "Microsoft steckte zwischen 2019 und 2023 rund 13 Milliarden Dollar in OpenAI, die Firma hinter ChatGPT, und blieb ihr grösster Einzelinvestor. Im Oktober 2025 baute sich OpenAI um: Der gewinnorientierte Teil heisst jetzt «OpenAI Group PBC», die gemeinnützige «OpenAI Foundation» hält 26 Prozent daran. Formal hat Microsoft keine Kontrollrechte und sitzt nur als Beobachter ohne Stimme im Verwaltungsrat. Die Abhängigkeit bleibt trotzdem: Geld, Rechenzentren und Vertriebswege kommen zu einem grossen Teil von einem einzigen Konzern. So bündelt sich viel Macht bei wenigen Unternehmen. (Stand Mitte 2026)",
+                    "Microsoft steckte zwischen 2019 und 2023 rund 13 Milliarden Dollar in OpenAI, die Firma hinter ChatGPT, und blieb ihr grösster Einzelinvestor. Im Oktober 2025 baute sich OpenAI um: Der gewinnorientierte Teil heisst jetzt «OpenAI Group PBC», die gemeinnützige «OpenAI Foundation» hält 26 Prozent daran. Formal hat Microsoft keine Kontrollrechte, den Beobachtersitz im Verwaltungsrat gab der Konzern im Juli 2024 ab. Die Abhängigkeit bleibt trotzdem: Geld, Rechenzentren und Vertriebswege kommen zu einem grossen Teil von einem einzigen Konzern. So bündelt sich viel Macht bei wenigen Unternehmen. (Stand Mitte 2026)",
                 },
                 {
                   titel: "Zugang",
@@ -1179,7 +1179,7 @@ export default function Lernseite2VorhangAuf() {
                   titel: "Text- und Archivkompetenz",
                   text: "KI hilft, grosse Textmengen zu durchsuchen und zusammenzufassen. Sie ersetzt aber nicht das kritische Prüfen von Quellen. Wichtig bleiben die Herkunft, der Zusammenhang und der Blick ins Original. Ohne dieses Prüfen sitzt man leicht Fehlern und Erfindungen auf.",
                   beispiel:
-                    "2023 reichte ein New Yorker Anwalt einen Schriftsatz ein, für den er ChatGPT genutzt hatte. Die KI hatte sechs Gerichtsurteile frei erfunden, die es nie gab und der Anwalt bekam eine Geldstrafe. Ohne Prüfen an der Quelle wird aus flüssigem Text schnell ein teurer Fehler.",
+                    "2023 reichte ein New Yorker Anwalt einen Schriftsatz ein, für den er ChatGPT genutzt hatte. Die KI hatte sechs Gerichtsurteile frei erfunden, die es nie gab, und der Anwalt bekam eine Geldstrafe. Ohne Prüfen an der Quelle wird aus flüssigem Text schnell ein teurer Fehler.",
                 },
                 {
                   titel: "Wissensmacht",

@@ -69,12 +69,12 @@
   "stufe": "tief",
   "text": "Dutzende herabhängende Schnüre, teils weiter verzweigt, ergeben eine ganze Datenbank aus Textil. Auch Farbe und Drehrichtung der Fäden trugen Bedeutung. Die Zahlen-Quipus können wir heute lesen, ein zweites, erzählendes System ist bis heute nicht entziffert. Ein Teil dieser Daten bleibt für uns stumm."
  },
- "VA-f9780e": {
+ "VA-e2fb52": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Der Schachtürke",
   "feld": "Bildgeschichte",
   "stufe": "hoch",
-  "text": "Der «Schachtürke» war ein Schach spielender Automat, den Wolfgang von Kempelen 1770 am Wiener Hof vorführte. Jahrzehntelang schlug er prominente Gegner, der Legende nach auch Napoleon und Benjamin Franklin und liess ganz Europa rätseln, ob eine Maschine denken könne. In Wahrheit sass im Innern ein versteckter Schachmeister. Nach Kempelens Tod tourte Johann Nepomuk Mälzel den Automaten um die Welt, bis er 1854 bei einem Brand zerstört wurde. Der Schachtürke ist bis heute das Sinnbild dafür, wie bereitwillig wir Maschinen Intelligenz zuschreiben und wie oft «automatische» Leistung in Wahrheit versteckte menschliche Arbeit ist. Nicht zufällig heisst Amazons Klickarbeiter-Plattform «Mechanical Turk»."
+  "text": "Der «Schachtürke» war ein Schach spielender Automat, den Wolfgang von Kempelen 1770 am Wiener Hof vorführte. Jahrzehntelang schlug er prominente Gegner, der Legende nach auch Napoleon und Benjamin Franklin, und liess ganz Europa rätseln, ob eine Maschine denken könne. In Wahrheit sass im Innern ein versteckter Schachmeister. Nach Kempelens Tod tourte Johann Nepomuk Mälzel den Automaten um die Welt, bis er 1854 bei einem Brand zerstört wurde. Der Schachtürke ist bis heute das Sinnbild dafür, wie bereitwillig wir Maschinen Intelligenz zuschreiben und wie oft «automatische» Leistung in Wahrheit versteckte menschliche Arbeit ist. Nicht zufällig heisst Amazons Klickarbeiter-Plattform «Mechanical Turk»."
  },
  "VA-c4ea88": {
   "datei": "vorhang-auf/page.tsx",
@@ -118,12 +118,12 @@
   "stufe": "tief",
   "text": "Victor Frankenstein flieht entsetzt vor seinem Werk, statt für es zu sorgen. Das eigentliche Unheil ist damit nicht die Schöpfung, sondern die verweigerte Verantwortung. Darum lenkt schon der Untertitel den Blick auf den Schöpfer, nicht auf das Geschöpf."
  },
- "VA-345327": {
+ "VA-18dd0f": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Wissen und sein Preis",
   "feld": "Kartentext",
   "stufe": "hoch",
-  "text": "Zu Füssen liegen Buch und Schädel. Sie stehen für das Wissen, das belebt, und für den Tod, der ihm folgt. Das Blatt ist das Frontispiz der Ausgabe von 1831, ein Stich nach Theodor von Holst und zeigt den Moment der Flucht."
+  "text": "Zu Füssen liegen Buch und Schädel. Sie stehen für das Wissen, das belebt, und für den Tod, der ihm folgt. Das Blatt ist das Frontispiz der Ausgabe von 1831, ein Stich nach Theodor von Holst, und zeigt den Moment der Flucht."
  },
  "VA-0d55ae": {
   "datei": "vorhang-auf/page.tsx",
@@ -202,12 +202,12 @@
   "stufe": "tief",
   "text": "ELIZA folgte einfachen Mustern und spiegelte Sätze zurück, Wort für Wort umgestellt. Sie verstand nichts und wirkte doch verblüffend menschlich. Kein Modell, kein Lernen, keine Daten, nur Regeln, die ein Mensch geschrieben hatte."
  },
- "VA-b124dc": {
+ "VA-b1514c": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Der ELIZA-Effekt",
   "feld": "Kartentext",
   "stufe": "tief",
-  "text": "Menschen vertrauten sich dem Programm an wie einem Menschen. Weizenbaum erschrak darüber, wie weit das ging und wurde später zu einem frühen Kritiker der KI. Bis heute überschätzen wir gern, was Maschinen «verstehen»."
+  "text": "Menschen vertrauten sich dem Programm an wie einem Menschen. Weizenbaum erschrak darüber, wie weit das ging, und wurde später zu einem frühen Kritiker der KI. Bis heute überschätzen wir gern, was Maschinen «verstehen»."
  },
  "VA-59f729": {
   "datei": "vorhang-auf/page.tsx",
@@ -286,12 +286,12 @@
   "stufe": "mittel",
   "text": "Punkte sind die Belohnung. Über viele Partien hinweg richtet die KI ihr Verhalten darauf aus, sie zu maximieren, und die Kurve klettert. Nichts sonst sagt ihr, was gut ist."
  },
- "VA-9fc8c7": {
+ "VA-736e39": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Versuch und Irrtum",
   "feld": "Kartentext",
   "stufe": "mittel",
-  "text": "Ohne Anleitung lernt sie erstaunliche Strategien und übertraf bei manchen Spielen den Menschen. Gelernt wird allein durch Wiederholung, über sehr viele Partien hinweg, ohne dass ihr jemand die Regeln erklärt."
+  "text": "Ohne Anleitung lernte sie erstaunliche Strategien und übertraf bei manchen Spielen den Menschen. Gelernt wird allein durch Wiederholung, über sehr viele Partien hinweg, ohne dass ihr jemand die Regeln erklärt."
  },
  "VA-0cf221": {
   "datei": "vorhang-auf/page.tsx",
@@ -342,12 +342,12 @@
   "stufe": "tief",
   "text": "Das Modell setzt immer den wahrscheinlich nächsten Textbaustein. Das ist verblüffend gut, aber ohne echtes Wissen, es kann auch überzeugend irren. Zusätzlich wurde es mit menschlichem Feedback trainiert, um hilfreicher und harmloser zu antworten."
  },
- "VA-5dbc1a": {
+ "VA-d18bcf": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Der Durchbruch",
   "feld": "Kartentext",
   "stufe": "mittel",
-  "text": "Innert weniger Wochen nutzten Millionen ChatGPT. Es war der Moment, in dem KI im Alltag vieler Menschen ankam und der Moment, in dem Schulen und Betriebe plötzlich Regeln brauchten."
+  "text": "Innert weniger Wochen nutzten Millionen ChatGPT. Es war der Moment, in dem KI im Alltag vieler Menschen ankam, und der Moment, in dem Schulen und Betriebe plötzlich Regeln brauchten."
  },
  "VA-207abd": {
   "datei": "vorhang-auf/page.tsx",
@@ -482,12 +482,12 @@
   "stufe": "hoch",
   "text": "Nach dieser Anleitung sollte menschlicher Samen zunächst vierzig Tage lang in einem verschlossenen Gefäss bei gleichmässiger Wärme reifen. Anschliessend sollte das entstehende Wesen vierzig Wochen lang mit dem sogenannten Arcanum des menschlichen Blutes ernährt werden. Am Ende, so die Vorstellung, sollte daraus ein winziger, aber vollständiger Mensch entstehen. Der Philosoph Ernst Bloch sah in der alchemistischen Werkstatt eine frühe, bewusst auf Veränderung gerichtete Form der Technik. Auch Goethe griff das Motiv auf: In «Faust II» ist es nicht Faust selbst, sondern sein ehemaliger Gehilfe Wagner, dem die Erschaffung des leuchtenden Homunkulus im Glas gelingt. Dieser sehnt sich danach, vollständig körperlich zu werden. Am Ende zerschellt seine Phiole am Muschelwagen der Meeresgöttin Galatee, worauf sich ihr Leuchten im Meer ausbreitet. Bei Goethe erscheint der Homunkulus als ausserordentlich kluges und hellsichtiges Wesen, als künstlicher Geist, der die Gedanken anderer durchschauen kann. Darin lässt sich eine Verbindung zur heutigen Diskussion über künstliche Intelligenz erkennen, denn in beiden Fällen geht es um die Vorstellung eines vom Menschen geschaffenen Verstandes, der die Fähigkeiten gewöhnlicher Menschen möglicherweise übertrifft."
  },
- "VA-5e9ab9": {
+ "VA-bc74ae": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Frühe Automaten",
   "feld": "Kartentext",
   "stufe": "hoch",
-  "text": "Im 18. Jahrhundert staunte Europa über kunstvolle Maschinen, die Menschen und Tiere nachahmten. Der berühmte «Schachtürke» schien sogar zu denken und schlug reihenweise seine Gegner. In Wahrheit sass ein Mensch versteckt im Inneren des Kastens. Zum ersten Mal entstand breit der Verdacht, eine Maschine könnte klug sein und man sieht daran, wie leicht wir das glauben."
+  "text": "Im 18. Jahrhundert staunte Europa über kunstvolle Maschinen, die Menschen und Tiere nachahmten. Der berühmte «Schachtürke» schien sogar zu denken und schlug reihenweise seine Gegner. In Wahrheit sass ein Mensch versteckt im Inneren des Kastens. Zum ersten Mal entstand breit der Verdacht, eine Maschine könnte klug sein, und man sieht daran, wie leicht wir das glauben."
  },
  "VA-ca68b4": {
   "datei": "vorhang-auf/page.tsx",
@@ -517,12 +517,12 @@
   "stufe": "hoch",
   "text": "Mary Shelleys Roman von 1818 lässt Victor Frankenstein ein Wesen aus toter Materie erschaffen. Kaum lebt es, verstösst er es aus Ekel und Angst. Das Wesen wird erst durch diese Zurückweisung und die Einsamkeit zum Rächer. Die Geschichte fragt also nicht, ob man Leben schaffen darf, sondern wer für das Geschaffene einsteht."
  },
- "VA-c40a1b": {
+ "VA-49361e": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Frankenstein",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Die Geschichte entstand im Sommer 1816 am Genfersee, wo Mary Shelley zusammen mit dem Dichter Lord Byron und weiteren Gästen die Villa Diodati bewohnte. Weil ein Vulkanausbruch das Wetter verdüstert hatte, schlug Byron einen Wettbewerb vor, wer die unheimlichste Geschichte schreibe und aus Marys Beitrag wurde der Roman. Auch im Buch spielt die Schweiz eine grosse Rolle, denn Victor Frankenstein ist Genfer und er begegnet seinem Geschöpf hoch oben auf dem Eismeer bei Chamonix. Anders als in vielen späteren Verfilmungen ist das Wesen dort nicht sprachlos, sondern klagt in wohlgesetzten Worten sein Elend. Bemerkenswert ist, dass es sich seine Bildung selbst aneignet, indem es heimlich einer Familie zuhört und Bücher liest. Gerade dieses selbstständige Lernen eines künstlichen Wesens macht den alten Stoff für die Frage nach der KI so anschlussfähig."
+  "text": "Die Geschichte entstand im Sommer 1816 am Genfersee, wo Mary Shelley mit weiteren Gästen beim Dichter Lord Byron in der Villa Diodati zu Gast war. Weil ein Vulkanausbruch das Wetter verdüstert hatte, schlug Byron einen Wettbewerb vor, wer die unheimlichste Geschichte schreibe, und aus Marys Beitrag wurde der Roman. Auch im Buch spielt die Schweiz eine grosse Rolle, denn Victor Frankenstein ist Genfer und er begegnet seinem Geschöpf hoch oben auf dem Eismeer bei Chamonix. Anders als in vielen späteren Verfilmungen ist das Wesen dort nicht sprachlos, sondern klagt in wohlgesetzten Worten sein Elend. Bemerkenswert ist, dass es sich seine Bildung selbst aneignet, indem es heimlich einer Familie zuhört und Bücher liest. Gerade dieses selbstständige Lernen eines künstlichen Wesens macht den alten Stoff für die Frage nach der KI so anschlussfähig."
  },
  "VA-bb959f": {
   "datei": "vorhang-auf/page.tsx",
@@ -531,12 +531,12 @@
   "stufe": "hoch",
   "text": "Neben dem Traum vom künstlichen Wesen läuft eine zweite Linie, die des Rechnens. Im 17. und 19. Jahrhundert bauten Gelehrte Maschinen, die selbständig rechnen sollten. Von Leibniz' Rechenrad bis zu Babbages programmierbarem Entwurf wird die Idee greifbar, dass sich Denken in klare Schritte zerlegen lässt. Damit wird zum ersten Mal vorstellbar, dass eine Maschine Aufgaben des Geistes übernimmt."
  },
- "VA-282d51": {
+ "VA-bf4fa3": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Rechenmaschinen",
   "feld": "Bildgeschichte",
   "stufe": "hoch",
-  "text": "Der Gelehrte Gottfried Wilhelm Leibniz stellte 1673 der Royal Society eine Maschine für alle vier Grundrechenarten vor; ganz gebrauchsfähig wurde sie nie. Er träumte davon, Streitfragen künftig durch Rechnen zu entscheiden. Charles Babbage entwarf ab den 1830er-Jahren die «Analytical Engine», eine frei programmierbare Rechenmaschine, gebaut wurde sie zu seinen Lebzeiten nicht. Ada Lovelace übersetzte 1843 einen Aufsatz darüber und hängte Anmerkungen an, doppelt so lang wie der Text selbst. Darin führte sie vor, wie die Maschine die Bernoulli-Zahlen berechnen würde und hielt fest, dass sie nichts von sich aus hervorbringt."
+  "text": "Der Gelehrte Gottfried Wilhelm Leibniz stellte 1673 der Royal Society eine Maschine für alle vier Grundrechenarten vor; ganz gebrauchsfähig wurde sie nie. Er träumte davon, Streitfragen künftig durch Rechnen zu entscheiden. Charles Babbage entwarf ab den 1830er-Jahren die «Analytical Engine», eine frei programmierbare Rechenmaschine, gebaut wurde sie zu seinen Lebzeiten nicht. Ada Lovelace übersetzte 1843 einen Aufsatz darüber und hängte Anmerkungen an, doppelt so lang wie der Text selbst. Darin führte sie vor, wie die Maschine die Bernoulli-Zahlen berechnen würde, und hielt fest, dass sie nichts von sich aus hervorbringt."
  },
  "VA-803b94": {
   "datei": "vorhang-auf/page.tsx",
@@ -559,12 +559,12 @@
   "stufe": "hoch",
   "text": "Das Wort «Algorithmus» geht auf den Gelehrten al-Chwarizmi zurück, der um 820 in Bagdad wirkte, und die Verfahren selbst sind noch viel älter. Erst Alan Turings gedankliche «Maschine» von 1936 und die ersten elektronischen Rechner der 1940er-Jahre veränderten alles. Von da an führte nicht mehr ein Mensch mit Papier und Bleistift die Schritte aus, sondern die Maschine selbst. Der Algorithmus wurde damit vom blossen Rezept zum Motor der Rechenmaschine."
  },
- "VA-04e5a4": {
+ "VA-2c3a7d": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Der Algorithmus wird ausführbar",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Ein greifbares Beispiel für den ausführbaren Algorithmus ist die Z3 des Berliner Ingenieurs Konrad Zuse von 1941, die als einer der ersten funktionsfähigen programmgesteuerter Rechner gilt. Sie arbeitete bereits mit dem Binärsystem und wurde über einen gelochten Streifen mit Befehlen versorgt. Der Name «Algorithmus» geht auf den Gelehrten al-Chwarizmi zurück, dessen Werk zugleich dem Wort «Algebra» seinen Namen gab. Turings gedankliches Modell von 1936 beschrieb eine Maschine mit einem endlosen Band, die durch einfache Schreib- und Leseschritte jedes berechenbare Problem lösen kann. Im Zweiten Weltkrieg half Turing dann, mit eigens gebauten Maschinen den deutschen Funkschlüssel Enigma zu knacken. So wurde aus einer reinen Denkfigur in wenigen Jahren eine wirklich arbeitende Maschine. Damit war die Grundlage gelegt, auf der jede spätere KI aufbaut."
+  "text": "Ein greifbares Beispiel für den ausführbaren Algorithmus ist die Z3 des Berliner Ingenieurs Konrad Zuse von 1941, die als einer der ersten funktionsfähigen programmgesteuerten Rechner gilt. Sie arbeitete bereits mit dem Binärsystem und wurde über einen gelochten Streifen mit Befehlen versorgt. Der Name «Algorithmus» geht auf den Gelehrten al-Chwarizmi zurück, dessen Werk zugleich dem Wort «Algebra» seinen Namen gab. Turings gedankliches Modell von 1936 beschrieb eine Maschine mit einem endlosen Band, die durch einfache Schreib- und Leseschritte jedes berechenbare Problem lösen kann. Im Zweiten Weltkrieg half Turing dann, mit eigens gebauten Maschinen den deutschen Funkschlüssel Enigma zu knacken. So wurde aus einer reinen Denkfigur in wenigen Jahren eine wirklich arbeitende Maschine. Damit war die Grundlage gelegt, auf der jede spätere KI aufbaut."
  },
  "VA-d97186": {
   "datei": "vorhang-auf/page.tsx",
@@ -622,12 +622,12 @@
   "stufe": "mittel",
   "text": "Systeme wie MYCIN gossen das Wissen von Fachleuten in tausende Wenn-dann-Regeln, etwa für die Diagnose von Infektionen. In ihrem engen Gebiet waren sie nützlich. Doch sie blieben teuer im Unterhalt. Und sie waren starr gegenüber allem, was in keiner Regel stand."
  },
- "VA-e34509": {
+ "VA-9d5fd0": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Expertensysteme",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Schon vor MYCIN entstand an der Universität Stanford das System DENDRAL, das aus chemischen Messdaten auf mögliche Molekülstrukturen schloss und als eines der ersten Expertensysteme überhaupt gilt. Den grössten wirtschaftlichen Erfolg hatte in den 1980er-Jahren das Programm XCON der Firma Digital Equipment, das Kundenbestellungen für Grossrechner fehlerfrei zusammenstellte und dem Unternehmen viel Geld sparte. Solche Systeme bestanden aus hunderten bis tausenden von Hand geschriebenen Regeln, die eigens befragte Fachleute lieferten. Dafür entstand sogar ein neuer Beruf, jener des Wissensingenieurs, der das Fachwissen in Regeln übersetzte. Ihre grundsätzliche Schwäche blieb aber, denn sie konnten nicht von selbst dazulernen und wurden mit jeder neuen Regel schwerer zu pflegen. Als gegen Ende der 1980er die teure Spezialtechnik dafür veraltete, verloren viele Firmen das Vertrauen. Damit endete die erste grosse Welle kommerzieller KI."
+  "text": "Schon vor MYCIN entstand an der Universität Stanford das System DENDRAL, das aus chemischen Messdaten auf mögliche Molekülstrukturen schloss und als eines der ersten Expertensysteme überhaupt gilt. Den grössten wirtschaftlichen Erfolg hatte in den 1980er-Jahren das Programm XCON der Firma Digital Equipment, das Kundenbestellungen für VAX-Rechner zuverlässig zusammenstellte und dem Unternehmen viel Geld sparte. Solche Systeme bestanden aus hunderten bis tausenden von Hand geschriebenen Regeln, die eigens befragte Fachleute lieferten. Dafür entstand sogar ein neuer Beruf, jener des Wissensingenieurs, der das Fachwissen in Regeln übersetzte. Ihre grundsätzliche Schwäche blieb aber, denn sie konnten nicht von selbst dazulernen und wurden mit jeder neuen Regel schwerer zu pflegen. Als gegen Ende der 1980er die teure Spezialtechnik dafür veraltete, verloren viele Firmen das Vertrauen. Damit endete die erste grosse Welle kommerzieller KI."
  },
  "VA-1581f6": {
   "datei": "vorhang-auf/page.tsx",
@@ -853,12 +853,12 @@
   "stufe": "hoch",
   "text": "Ab 2023 und 2024 wurden führende Systeme multimodal, verstanden also mehrere Arten von Eingaben. Claude 3 aus dem Jahr 2024 konnte Bilder verstehen und beschreiben. GPT-4o aus demselben Jahr nahm Text, Bild und Ton in einem Modell entgegen und antwortete in Echtzeit gesprochen. Wenn man sagt, die KI sehe und höre, ist das ein Bild: Kamera und Mikrofon liefern Daten und das Modell verarbeitet sie im selben Zahlenraum wie Text. Ein Sinnesorgan ist das nicht und ein Empfinden entsteht dabei nicht."
  },
- "VA-3986c2": {
+ "VA-ebf1b8": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Multimodalität: KI sieht und hört",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Besonders sichtbar wurde die erzeugende Seite ab 2022, als Programme wie DALL-E, Midjourney und das offene Stable Diffusion aus einer blossen Textbeschreibung fertige Bilder malten. Kurz darauf folgte die Videoerzeugung, etwa als OpenAI 2024 sein System Sora vorstellte, das aus wenigen Sätzen kurze Filmszenen erzeugt. Umgekehrt kann eine multimodale KI auch Bestehendes deuten, also ein Foto beschreiben, eine Grafik erklären oder eine handschriftliche Notiz entziffern. Ein Beispiel dafür ist Be My Eyes, eine App für blinde Menschen: Seit 2023 beschreibt ein solches Modell dort Gegenstände, die die Handykamera aufnimmt. Grundlage ist, dass die Systeme Bild, Text und Ton in derselben inneren Sprache aus Zahlen darstellen. Dadurch lassen sich die verschiedenen Kanäle in einem einzigen Modell verbinden, statt für jede Aufgabe ein eigenes Programm zu brauchen."
+  "text": "Besonders sichtbar wurde die erzeugende Seite ab 2022, als Programme wie DALL·E, Midjourney und das offene Stable Diffusion aus einer blossen Textbeschreibung fertige Bilder malten. Kurz darauf folgte die Videoerzeugung, etwa als OpenAI 2024 sein System Sora vorstellte, das aus wenigen Sätzen kurze Filmszenen erzeugt. Umgekehrt kann eine multimodale KI auch Bestehendes deuten, also ein Foto beschreiben, eine Grafik erklären oder eine handschriftliche Notiz entziffern. Ein Beispiel dafür ist Be My Eyes, eine App für blinde Menschen: Seit 2023 beschreibt ein solches Modell dort Gegenstände, die die Handykamera aufnimmt. Grundlage ist, dass die Systeme Bild, Text und Ton in derselben inneren Sprache aus Zahlen darstellen. Dadurch lassen sich die verschiedenen Kanäle in einem einzigen Modell verbinden, statt für jede Aufgabe ein eigenes Programm zu brauchen."
  },
  "VA-4cceaa": {
   "datei": "vorhang-auf/page.tsx",
@@ -1042,12 +1042,12 @@
   "stufe": "hoch",
   "text": "Frühe Programme konnten nur eines, entweder Text oder Bild oder Ton. Multimodale Modelle verbinden diese Kanäle in einem einzigen Netz. Das erinnert an uns Menschen, die auch nicht in getrennten Sinnen denken. Der Vergleich hat aber eine harte Grenze: Unsere Sinne sind Organe eines lebendigen Körpers und wir empfinden mit ihnen. Das Modell rechnet. Bild und Ton werden für es zu Zahlenreihen, und in denen sucht es Muster. Ein Beispiel: Du fotografierst eine Mathe-Aufgabe und die KI liest sie, rechnet und erklärt den Lösungsweg. Oder du zeigst ihr ein Diagramm und sie fasst es in Worten zusammen. So wird die Grenze zwischen Lesen, Sehen und Hören für die Maschine durchlässig."
  },
- "VA-8ac5d9": {
+ "VA-df5709": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "agentenfähig",
   "feld": "Kartentext",
   "stufe": "tief",
-  "text": "Frag einen Menschen nach dem Weg und er beschreibt ihn dir. Bitte ihn, dich hinzubringen und er handelt. Moderne KI kann beides. Sie bleibt nicht beim Antworten stehen, sondern zerlegt ein Ziel in Schritte und nutzt selbständig Werkzeuge wie Websuche, Programme und Code. Aus dem Antwortgeber wird so ein Akteur, der Dinge wirklich erledigt."
+  "text": "Frag einen Menschen nach dem Weg und er beschreibt ihn dir. Bitte ihn, dich hinzubringen, und er handelt. Moderne KI kann beides. Sie bleibt nicht beim Antworten stehen, sondern zerlegt ein Ziel in Schritte und nutzt selbständig Werkzeuge wie Websuche, Programme und Code. Aus dem Antwortgeber wird so ein Akteur, der Dinge wirklich erledigt."
  },
  "VA-76edf2": {
   "datei": "vorhang-auf/page.tsx",
@@ -1119,12 +1119,12 @@
   "stufe": "tief",
   "text": "Die stärkste KI wird fast nur von grossen privaten Technologiekonzernen entwickelt. Bei ihnen sammeln sich Geld, Daten, Rechenzentren und Patente. Dadurch liegt viel Macht bei wenigen Firmen. Deren Geschäftsinteressen bestimmen mit, in welche Richtung sich die Technik entwickelt."
  },
- "VA-7dc30e": {
+ "VA-d00d21": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Technologisch-kapitalistische Organisation",
   "feld": "Fallbeispiel",
   "stufe": "hoch",
-  "text": "Microsoft steckte zwischen 2019 und 2023 rund 13 Milliarden Dollar in OpenAI, die Firma hinter ChatGPT, und blieb ihr grösster Einzelinvestor. Im Oktober 2025 baute sich OpenAI um: Der gewinnorientierte Teil heisst jetzt «OpenAI Group PBC», die gemeinnützige «OpenAI Foundation» hält 26 Prozent daran. Formal hat Microsoft keine Kontrollrechte und sitzt nur als Beobachter ohne Stimme im Verwaltungsrat. Die Abhängigkeit bleibt trotzdem: Geld, Rechenzentren und Vertriebswege kommen zu einem grossen Teil von einem einzigen Konzern. So bündelt sich viel Macht bei wenigen Unternehmen. (Stand Mitte 2026)"
+  "text": "Microsoft steckte zwischen 2019 und 2023 rund 13 Milliarden Dollar in OpenAI, die Firma hinter ChatGPT, und blieb ihr grösster Einzelinvestor. Im Oktober 2025 baute sich OpenAI um: Der gewinnorientierte Teil heisst jetzt «OpenAI Group PBC», die gemeinnützige «OpenAI Foundation» hält 26 Prozent daran. Formal hat Microsoft keine Kontrollrechte, den Beobachtersitz im Verwaltungsrat gab der Konzern im Juli 2024 ab. Die Abhängigkeit bleibt trotzdem: Geld, Rechenzentren und Vertriebswege kommen zu einem grossen Teil von einem einzigen Konzern. So bündelt sich viel Macht bei wenigen Unternehmen. (Stand Mitte 2026)"
  },
  "VA-e5b5c3": {
   "datei": "vorhang-auf/page.tsx",
@@ -1217,12 +1217,12 @@
   "stufe": "tief",
   "text": "KI hilft, grosse Textmengen zu durchsuchen und zusammenzufassen. Sie ersetzt aber nicht das kritische Prüfen von Quellen. Wichtig bleiben die Herkunft, der Zusammenhang und der Blick ins Original. Ohne dieses Prüfen sitzt man leicht Fehlern und Erfindungen auf."
  },
- "VA-73326b": {
+ "VA-b3f295": {
   "datei": "vorhang-auf/page.tsx",
   "ort": "Text- und Archivkompetenz",
   "feld": "Fallbeispiel",
   "stufe": "hoch",
-  "text": "2023 reichte ein New Yorker Anwalt einen Schriftsatz ein, für den er ChatGPT genutzt hatte. Die KI hatte sechs Gerichtsurteile frei erfunden, die es nie gab und der Anwalt bekam eine Geldstrafe. Ohne Prüfen an der Quelle wird aus flüssigem Text schnell ein teurer Fehler."
+  "text": "2023 reichte ein New Yorker Anwalt einen Schriftsatz ein, für den er ChatGPT genutzt hatte. Die KI hatte sechs Gerichtsurteile frei erfunden, die es nie gab, und der Anwalt bekam eine Geldstrafe. Ohne Prüfen an der Quelle wird aus flüssigem Text schnell ein teurer Fehler."
  },
  "VA-b5b609": {
   "datei": "vorhang-auf/page.tsx",
@@ -1350,12 +1350,12 @@
   "stufe": "tief",
   "text": "Rom wird 410 geplündert, 476 endet das weströmische Reich. Für die Zeitgenossen wankt die Weltordnung selbst."
  },
- "PP-52d713": {
+ "PP-522494": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Der Fall Roms",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "mittel",
-  "text": "Rom galt als die ewige Stadt, seit rund achthundert Jahren hatte kein Feind sie eingenommen, dann plünderten 410 die Westgoten unter Alarich drei Tage lang in ihren Strassen. Die Nachricht lief durch das ganze Reich, der Gelehrte Hieronymus schrieb aus Bethlehem, eingenommen sei die Stadt, die zuvor die ganze Welt besiegt hatte. Der eigentliche Schlusspunkt kam leise: 476 setzte der Heerführer Odoaker den letzten weströmischen Kaiser ab, einen Jungen namens Romulus Augustulus und schickte die Kaiserinsignien nach Konstantinopel. Viele Menschen merkten zunächst kaum einen Unterschied, doch über die Jahrzehnte zerfielen Strassen, Wasserleitungen und Verwaltung, Städte schrumpften, Wissen ging verloren. Der Fall Roms zeigt, dass grosse Ordnungen selten mit einem Knall enden, sondern in einem langen Ausfransen, das die Menschen erst im Rückblick als Epochenbruch erkennen."
+  "text": "Rom galt als die ewige Stadt, seit rund achthundert Jahren hatte kein Feind sie eingenommen, dann plünderten 410 die Westgoten unter Alarich drei Tage lang in ihren Strassen. Die Nachricht lief durch das ganze Reich, der Gelehrte Hieronymus schrieb aus Bethlehem, eingenommen sei die Stadt, die zuvor die ganze Welt besiegt hatte. Der eigentliche Schlusspunkt kam leise: 476 setzte der Heerführer Odoaker den letzten weströmischen Kaiser ab, einen Jungen namens Romulus Augustulus, und schickte die Kaiserinsignien nach Konstantinopel. Viele Menschen merkten zunächst kaum einen Unterschied, doch über die Jahrzehnte zerfielen Strassen, Wasserleitungen und Verwaltung, Städte schrumpften, Wissen ging verloren. Der Fall Roms zeigt, dass grosse Ordnungen selten mit einem Knall enden, sondern in einem langen Ausfransen, das die Menschen erst im Rückblick als Epochenbruch erkennen."
  },
  "PP-17da5c": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1462,12 +1462,12 @@
   "stufe": "hoch",
   "text": "Der Ostblock zerfällt, der Kalte Krieg endet. Im selben Jahr geht die erste Website der Welt online. Die vernetzte, globalisierte Welt beginnt."
  },
- "PP-dea58d": {
+ "PP-468d66": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Zusammenbruch der Sowjetunion",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Jahrzehntelang war die Welt in zwei bewaffnete Lager geteilt, mit Zehntausenden Atomsprengköpfen, geteilten Städten und Stellvertreterkriegen. Dann reformierte Michail Gorbatschow die Sowjetunion mit «Glasnost» und «Perestroika», also Offenheit und Umbau und löste damit mehr aus, als er wollte. Im November 1989 genügte eine missverständliche Pressekonferenz in Ost-Berlin und noch in derselben Nacht tanzten Menschen auf der Mauer, die 28 Jahre lang eine tödliche Grenze gewesen war. Zwei Jahre später scheiterte in Moskau ein Putsch der alten Garde, die Teilrepubliken erklärten sich unabhängig und am 25. Dezember 1991 wurde die rote Fahne über dem Kreml eingeholt. Eine Supermacht verschwand ohne Krieg, einfach durch Auflösung, das hatte kaum jemand für möglich gehalten. Wer damals jung war, erlebte, wie schnell eine scheinbar ewige Weltordnung enden kann."
+  "text": "Jahrzehntelang war die Welt in zwei bewaffnete Lager geteilt, mit Zehntausenden Atomsprengköpfen, geteilten Städten und Stellvertreterkriegen. Dann reformierte Michail Gorbatschow die Sowjetunion mit «Glasnost» und «Perestroika», also Offenheit und Umbau, und löste damit mehr aus, als er wollte. Im November 1989 genügte eine missverständliche Pressekonferenz in Ost-Berlin und noch in derselben Nacht tanzten Menschen auf der Mauer, die 28 Jahre lang eine tödliche Grenze gewesen war. Zwei Jahre später scheiterte in Moskau ein Putsch der alten Garde, die Teilrepubliken erklärten sich unabhängig und am 25. Dezember 1991 wurde die rote Fahne über dem Kreml eingeholt. Eine Supermacht verschwand ohne Krieg, einfach durch Auflösung, das hatte kaum jemand für möglich gehalten. Wer damals jung war, erlebte, wie schnell eine scheinbar ewige Weltordnung enden kann."
  },
  "PP-070b05": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1504,12 +1504,12 @@
   "stufe": "tief",
   "text": "In Mesopotamien entsteht die Schrift, zuerst für Buchhaltung und Vorräte. Gedanken und Erinnerungen werden erstmals ausserhalb des Kopfes gespeichert."
  },
- "PP-4d58a4": {
+ "PP-2b090e": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Die Schrift",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "mittel",
-  "text": "Am Anfang standen Zählsteine und Ritzzeichen, mit denen Tempelverwalter in Uruk festhielten, wer wie viel Gerste oder wie viele Schafe abgeliefert hatte. Aus den Bildzeichen wurde die Keilschrift, in feuchten Ton gedrückt und mit ihr entstand ein neuer Beruf, der Schreiber, der seine Kunst in jahrelanger Schule lernte und damit zu einer kleinen Elite gehörte. Bald speicherte die Schrift nicht mehr nur Vorräte, sondern Verträge, Gesetze wie die Stele des Hammurabi und Geschichten wie das Gilgamesch-Epos, das älteste grosse Erzählwerk der Menschheit. Interessant ist, dass schon damals gewarnt wurde: Platon überliefert die Sorge, wer schreibe, verlasse sich auf tote Zeichen und übe sein Gedächtnis nicht mehr. Die Klage klingt vertraut, sie begleitet seither jede Technik, die dem Kopf Arbeit abnimmt, vom Taschenrechner bis zur KI."
+  "text": "Am Anfang standen Zählsteine und Ritzzeichen, mit denen Tempelverwalter in Uruk festhielten, wer wie viel Gerste oder wie viele Schafe abgeliefert hatte. Aus den Bildzeichen wurde die Keilschrift, in feuchten Ton gedrückt, und mit ihr entstand ein neuer Beruf, der Schreiber, der seine Kunst in jahrelanger Schule lernte und damit zu einer kleinen Elite gehörte. Bald speicherte die Schrift nicht mehr nur Vorräte, sondern Verträge, Gesetze wie die Stele des Hammurabi und Geschichten wie das Gilgamesch-Epos, das älteste grosse Erzählwerk der Menschheit. Interessant ist, dass schon damals gewarnt wurde: Platon überliefert die Sorge, wer schreibe, verlasse sich auf tote Zeichen und übe sein Gedächtnis nicht mehr. Die Klage klingt vertraut, sie begleitet seither jede Technik, die dem Kopf Arbeit abnimmt, vom Taschenrechner bis zur KI."
  },
  "PP-e4db8c": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1518,12 +1518,12 @@
   "stufe": "tief",
   "text": "In Ägypten wird aus Schilf Papyrus (~3000 v. Chr.), in China erfindet Cai Lun das Papier (105 n. Chr.): leichte, billige Schreibflächen. Wissen wird tragbar."
  },
- "PP-002f10": {
+ "PP-af6b03": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Papyrus und Papier",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Der Beamte Cai Lun am chinesischen Kaiserhof soll Rinde, Hanf, Lumpen und alte Fischernetze zerstampft und daraus einen glatten, billigen Beschreibstoff geschöpft haben. China hütete das Verfahren lange, der Überlieferung nach gelangte es nach einer verlorenen Schlacht im Jahr 751 mit gefangenen Papiermachern nach Samarkand und von dort in die islamische Welt. In Europa schrieb man derweil auf Pergament aus Tierhaut, für eine einzige grosse Bibel brauchte es die Häute einer ganzen Herde, Bücher waren entsprechend Schätze. Erst ab dem Spätmittelalter klapperten auch hier Papiermühlen, in Basel etwa ab dem 15. Jahrhundert und der Preis des geschriebenen Worts sank Stufe um Stufe. Jede dieser Stufen entschied mit, wer sich Wissen leisten konnte. Billiges Speichermaterial war die stille Voraussetzung jeder Medienrevolution, vom Papier bis zu den Datenspeichern der Gegenwart."
+  "text": "Der Beamte Cai Lun am chinesischen Kaiserhof soll Rinde, Hanf, Lumpen und alte Fischernetze zerstampft und daraus einen glatten, billigen Beschreibstoff geschöpft haben. China hütete das Verfahren lange, der Überlieferung nach gelangte es nach einer verlorenen Schlacht im Jahr 751 mit gefangenen Papiermachern nach Samarkand und von dort in die islamische Welt. In Europa schrieb man derweil auf Pergament aus Tierhaut, für eine einzige grosse Bibel brauchte es die Häute einer ganzen Herde, Bücher waren entsprechend Schätze. Erst ab dem Spätmittelalter klapperten auch hier Papiermühlen, in Basel etwa ab dem 15. Jahrhundert, und der Preis des geschriebenen Worts sank Stufe um Stufe. Jede dieser Stufen entschied mit, wer sich Wissen leisten konnte. Billiges Speichermaterial war die stille Voraussetzung jeder Medienrevolution, vom Papier bis zu den Datenspeichern der Gegenwart."
  },
  "PP-769283": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1658,12 +1658,12 @@
   "stufe": "hoch",
   "text": "Neuseeland führt 1893 als erstes das allgemeine Frauenwahlrecht ein, Land um Land folgt, die Schweiz erst 1971. Wer mitentscheiden darf, ist keine Naturtatsache, der Kreis wurde immer dann weiter, wenn Menschen es erkämpft haben."
  },
- "PP-3a11c2": {
+ "PP-052deb": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Stimmrecht für alle",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Finnland lässt 1906 als erstes Land Europas Frauen wählen und auch gewählt werden. In der Schweiz sagen die stimmberechtigten Männer am 7. Februar 1971 mit 65,7 Prozent Ja, als eines der letzten Länder Europas. In Appenzell Innerrhoden führt erst 1991 ein Bundesgerichtsentscheid das Frauenstimmrecht ein, gegen den Mehrheitsentscheid der Landsgemeinde vom April 1990. Im selben Jahrhundert kämpfen andere um volle Zugehörigkeit, der Civil Rights Act verbietet 1964 in den USA die Diskriminierung nach Hautfarbe, Religion, Geschlecht und Herkunft. Im Afrikanischen Jahr 1960 werden achtzehn Kolonien unabhängig. Der Bogen zur Landsgemeinde von Glarus im Kant-Fallbeispiel liegt nahe, wo die Grenze des Mitentscheidens verläuft, wird gesetzt und bleibt verhandelbar."
+  "text": "Finnland lässt 1906 als erstes Land Europas Frauen wählen und auch gewählt werden. In der Schweiz, einem der letzten Länder Europas, sagen die stimmberechtigten Männer am 7. Februar 1971 mit 65,7 Prozent Ja. In Appenzell Innerrhoden führt erst 1991 ein Bundesgerichtsentscheid das Frauenstimmrecht ein, gegen den Mehrheitsentscheid der Landsgemeinde vom April 1990. Im selben Jahrhundert kämpfen andere um volle Zugehörigkeit, der Civil Rights Act verbietet 1964 in den USA die Diskriminierung nach Hautfarbe, Religion, Geschlecht und Herkunft. Im Afrikanischen Jahr 1960 werden achtzehn Kolonien unabhängig. Der Bogen zur Landsgemeinde von Glarus im Kant-Fallbeispiel liegt nahe, wo die Grenze des Mitentscheidens verläuft, wird gesetzt und bleibt verhandelbar."
  },
  "PP-3c741b": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1840,12 +1840,12 @@
   "stufe": "tief",
   "text": "Karawanen und Schiffe verbinden China, Indien, Arabien und Europa: Seide, Pfeffer, Zimt. Und mit den Waren reisen Ideen, Techniken und Krankheiten."
  },
- "PP-c9ffe5": {
+ "PP-8c4b59": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Gewürz- und Seidenhandel",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Kaum ein Händler reiste je die ganze Strecke von China ans Mittelmeer. Die Waren wanderten in Etappen und wechselten in Oasenstädten wie Samarkand von Karawane zu Karawane. Unterwegs vervielfachte sich der Preis, in Rom klagte der Gelehrte Plinius, wie viel Gold das Reich Jahr für Jahr für Seide, Pfeffer und Weihrauch nach Osten abfliessen lasse. Wie kostbar Gewürze waren, zeigt das Jahr 410, als die Westgoten von Rom neben Gold und Silber auch dreitausend Pfund Pfeffer als Tribut verlangten. China hütete das Geheimnis der Seide über Jahrhunderte, der Legende nach schmuggelten schliesslich Mönche Seidenraupeneier in hohlen Wanderstäben nach Byzanz. Doch die Routen transportierten nicht nur kostbare Waren, 1347 erreichte über die Handelswege auch die Pest Europa und tötete binnen weniger Jahre einen grossen Teil der Bevölkerung. Vernetzung bringt Reichtum und Risiko in einem, diese Erfahrung ist viel älter als unsere Zeit."
+  "text": "Kaum ein Händler reiste je die ganze Strecke von China ans Mittelmeer. Die Waren wanderten in Etappen und wechselten in Oasenstädten wie Samarkand von Karawane zu Karawane. Unterwegs vervielfachte sich der Preis, in Rom klagte der Gelehrte Plinius, wie viel Gold das Reich Jahr für Jahr für Seide, Pfeffer und Weihrauch nach Osten abfliessen lasse. Wie kostbar Gewürze waren, zeigt das Jahr 408, als die Westgoten von Rom neben Gold und Silber auch dreitausend Pfund Pfeffer als Tribut verlangten. China hütete das Geheimnis der Seide über Jahrhunderte, der Legende nach schmuggelten schliesslich Mönche Seidenraupeneier in hohlen Wanderstäben nach Byzanz. Doch die Routen transportierten nicht nur kostbare Waren, 1347 erreichte über die Handelswege auch die Pest Europa und tötete binnen weniger Jahre einen grossen Teil der Bevölkerung. Vernetzung bringt Reichtum und Risiko in einem, diese Erfahrung ist viel älter als unsere Zeit."
  },
  "PP-08e272": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1854,12 +1854,12 @@
   "stufe": "tief",
   "text": "Im Bagdader «Haus der Weisheit» übersetzen, sammeln und erweitern Gelehrte das Wissen Griechenlands, Persiens und Indiens. Das ist Wissenschaft als organisierte Praxis, Jahrhunderte vor Europas Universitäten."
  },
- "PP-0ca4a1": {
+ "PP-7b63b7": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Das Haus der Weisheit",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Bagdad war um das Jahr 800 eine der grössten und reichsten Städte der Welt und seine Kalifen sammelten Bücher mit demselben Ehrgeiz wie Gold. Gesandte reisten bis nach Byzanz, um griechische Handschriften zu holen, und berühmte Übersetzer sollen für ihre Arbeit mit dem Gewicht der Bücher in Gold entlohnt worden sein. Hier arbeitete al-Chwarizmi, dessen Lehrbuch über das «al-dschabr» genannte Umformen von Gleichungen der Algebra den Namen gab und aus seinem eigenen Namen wurde später das Wort «Algorithmus». Möglich machte den Betrieb auch das Papier, das über Samarkand in die Stadt gekommen war und Bücher erschwinglich machte. Als die Mongolen Bagdad 1258 eroberten, sollen die hineingeworfenen Bücher den Tigris dunkel gefärbt haben, so erzählten es die Chronisten. Wissenszentren sind kostbar und verletzlich zugleich, beides gehört zu ihrer Geschichte."
+  "text": "Bagdad war um das Jahr 800 eine der grössten und reichsten Städte der Welt und seine Kalifen sammelten Bücher mit demselben Ehrgeiz wie Gold. Gesandte reisten bis nach Byzanz, um griechische Handschriften zu holen, und berühmte Übersetzer sollen für ihre Arbeit mit dem Gewicht der Bücher in Gold entlohnt worden sein. Hier arbeitete al-Chwarizmi, dessen Lehrbuch über das «al-dschabr» genannte Umformen von Gleichungen der Algebra den Namen gab, und aus seinem eigenen Namen wurde später das Wort «Algorithmus». Möglich machte den Betrieb auch das Papier, das über Samarkand in die Stadt gekommen war und Bücher erschwinglich machte. Als die Mongolen Bagdad 1258 eroberten, sollen die hineingeworfenen Bücher den Tigris dunkel gefärbt haben, so erzählten es die Chronisten. Wissenszentren sind kostbar und verletzlich zugleich, beides gehört zu ihrer Geschichte."
  },
  "PP-d94a91": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1868,12 +1868,12 @@
   "stufe": "tief",
   "text": "In Bologna, Paris und Oxford entsteht eine neue Praxis: gemeinsames, geregeltes Lernen und Streiten. Wissen bekommt einen eigenen Ort und eigene Regeln."
  },
- "PP-1aae8d": {
+ "PP-2d6b7e": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Die Universität",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Das Wort «universitas» bezeichnete ursprünglich keine Gebäude, sondern eine Genossenschaft. Lehrende und Lernende schlossen sich zusammen wie Handwerker in einer Zunft. Die Parallele war ernst gemeint, wer fertig war, wurde «Magister», also Meister, so wie in der Werkstatt auf den Lehrling der Geselle und der Meister folgte. In Bologna hatten sogar die Studenten das Sagen, sie stellten die Professoren an und belegten sie mit Bussen, wenn eine Vorlesung zu spät begann oder der Stoff nicht durchgenommen war. Kaiser und Päpste gewährten den Universitäten eigene Rechte, und weil überall auf Latein gelehrt wurde, zogen Studenten quer durch Europa von Schule zu Schule. Die Schweiz bekam ihre erste Universität 1460 in Basel. Dass Wissen dort entsteht, wo man fragt, streitet und geprüft wird, ist seither die Grundidee geblieben, egal wie sehr sich die Werkzeuge ändern."
+  "text": "Das Wort «universitas» bezeichnete ursprünglich keine Gebäude, sondern eine Genossenschaft. Lehrende und Lernende schlossen sich zusammen wie Handwerker in einer Zunft. Die Parallele war ernst gemeint, wer fertig war, wurde «Magister», also Meister, so wie in der Werkstatt auf den Lehrling der Geselle und der Meister folgte. In Bologna hatten sogar die Studenten das Sagen, sie stellten die Professoren an und belegten sie mit Bussen, wenn eine Vorlesung zu spät begann oder der Stoff nicht durchgenommen war. Kaiser und Päpste gewährten den Universitäten eigene Rechte, und weil überall auf Latein gelehrt wurde, zogen Studenten quer durch Europa von Schule zu Schule. Die Schweiz bekam ihre erste Universität 1460 in Basel. Dass Wissen dort entsteht, wo man fragt, streitet und prüft, ist seither die Grundidee geblieben, egal wie sehr sich die Werkzeuge ändern."
  },
  "PP-78e3e1": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1924,12 +1924,12 @@
   "stufe": "hoch",
   "text": "Wissen sammeln, ordnen und weitergeben ist eine Praxis, die in Afrika lange vor der europäischen Universität blühte. In Alexandria stand die bedeutendste antike Bibliothek, sie sollte alle Wissensgebiete abdecken. Timbuktu, vor 1100 gegründet, wurde ab dem 14. Jahrhundert zur Gelehrtenstadt, an der Sankoré-Moschee lehrte man Sprache, Rhetorik, Astrologie und Rechtsprechung. Gesammelt wurde aus Gelehrsamkeit, als Familienerbe und als Geschäft. Das Bild vom schriftlosen Afrika war immer falsch."
  },
- "PP-31331c": {
+ "PP-b8afb8": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Afrikas Bibliotheken",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Ptolemaios I. errichtete die Bibliothek von Alexandria vermutlich zwischen 290 und 282 v. Chr. und sie sollte alle Wissensgebiete umfassen; moderne Schätzungen sprechen von 400'000 bis 500'000 Rollen, umstritten sind diese Zahlen bis heute. Timbuktu wurde vor dem Jahr 1100 an einer Wasserstelle gegründet, der Aufschwung kam mit dem Handel im 14. und 15. Jahrhundert und unter der Herrschaft der Songhai lebten 15'000 bis 25'000 Menschen in der Stadt. An der Sankoré-Moschee stand «eine Madrasa, vergleichbar einer mittelalterlichen Universität», dazu kamen 150 bis 180 Koranschulen. Eigene Bibliotheken galten als Zeichen der Gelehrtenelite, Familien bewahrten die Bände über Jahrhunderte zu Hause auf und der Buchhandel blühte, Leo Africanus rühmte ihn nach seinem Besuch Anfang des 16. Jahrhunderts. Die Handschriften reichen vom späten 13. bis ins 20. Jahrhundert und handeln von Astronomie, Medizin, Recht und Poesie. Als 2012 Islamisten die Stadt besetzten, schmuggelten Bibliothekare die über 20'000 Manuskripte des Ahmed-Baba-Zentrums und zigtausende aus Privatbibliotheken ausser Landes, rund 350'000 wurden in Sicherheit gebracht. Seit 1988 gehört die Stadt zum UNESCO-Welterbe. Der Traum, alles Wissen an einem Ort zu haben, ist also alt und er lebt in den Datensammlungen weiter, aus denen eine KI heute lernt."
+  "text": "Ptolemaios I. errichtete die Bibliothek von Alexandria vermutlich zwischen 290 und 282 v. Chr. und sie sollte alle Wissensgebiete umfassen; moderne Schätzungen sprechen von 400'000 bis 500'000 Rollen, umstritten sind diese Zahlen bis heute. Timbuktu wurde vor dem Jahr 1100 an einer Wasserstelle gegründet, der Aufschwung kam mit dem Handel im 14. und 15. Jahrhundert und unter der Herrschaft der Songhai lebten 15'000 bis 25'000 Menschen in der Stadt. An der Sankoré-Moschee stand «eine Madrasa, vergleichbar einer mittelalterlichen Universität», dazu kamen 150 bis 180 Koranschulen. Eigene Bibliotheken galten als Zeichen der Gelehrtenelite, Familien bewahrten die Bände über Jahrhunderte zu Hause auf und der Buchhandel blühte, Leo Africanus rühmte ihn nach seinem Besuch Anfang des 16. Jahrhunderts. Die Handschriften reichen vom späten 13. bis ins 20. Jahrhundert und handeln von Astronomie, Medizin, Recht und Poesie. Als 2012 Islamisten die Stadt besetzten, schmuggelten Bibliothekare die über 20'000 Manuskripte des Ahmed-Baba-Zentrums und zigtausende aus Privatbibliotheken nach Bamako, rund 350'000 wurden in Sicherheit gebracht. Seit 1988 gehört die Stadt zum UNESCO-Welterbe. Der Traum, alles Wissen an einem Ort zu haben, ist also alt und er lebt in den Datensammlungen weiter, aus denen eine KI heute lernt."
  },
  "PP-b9ee81": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1966,12 +1966,12 @@
   "stufe": "tief",
   "text": "Auffällig ist, dass in der westlichen Geschichte dieselben Züge der Verunsicherung immer wiederkehren, nur anders gewichtet. Dazu gehören die Beschleunigung durch Technik, die Verstädterung, die Automatisierung der Arbeit und die Kapitalisierung des Lebens (was bezahlbar ist, wird aneigenbar). Dazu kommen die Individualisierung, die Naturzerstörung, die verschobene Deutungsmacht durch neue Medien und die Entwertung von Wissen und Können. Je nach Epoche trifft es andere Menschen besonders hart."
  },
- "PP-93ee3a": {
+ "PP-f46bf7": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Wege der Orientierung",
   "feld": "Fliesstext",
   "stufe": "tief",
-  "text": "Die Epochen haben gezeigt, dass die Philosophie in unsicheren Zeiten Orientierung gibt. Sie liefert keine schnellen, bunten Antworten, sondern eine nüchterne Klärung. Peter Sloterdijk nennt sie eine Orientierungsdisziplin, die Verwirrung auf sichere Grundlagen zurückführt und er spricht von der Farbe Grau, der Farbe des ruhigen, abwägenden Denkens. Genau das brauchen wir bei der KI, also Reflexion statt Aufregung und Zwischentöne statt Schwarz-Weiss."
+  "text": "Die Epochen haben gezeigt, dass die Philosophie in unsicheren Zeiten Orientierung gibt. Sie liefert keine schnellen, bunten Antworten, sondern eine nüchterne Klärung. Peter Sloterdijk nennt sie eine Orientierungsdisziplin, die Verwirrung auf sichere Grundlagen zurückführt, und er spricht von der Farbe Grau, der Farbe des ruhigen, abwägenden Denkens. Genau das brauchen wir bei der KI, also Reflexion statt Aufregung und Zwischentöne statt Schwarz-Weiss."
  },
  "PP-6dbe48": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -1980,12 +1980,12 @@
   "stufe": "tief",
   "text": "Zum Schluss kommen wir in die Gegenwart. Die Philosophie hilft hier nicht mit fertigen Rezepten, sondern mit Einordnung. Wir bündeln sie in vier Bereiche und bei jedem steht am Ende dieselbe Frage: Was hilft mir diese Einordnung jetzt?"
  },
- "PP-66f41a": {
+ "PP-db2b20": {
   "datei": "philosophische-perspektive/page.tsx",
   "ort": "Wege der Orientierung",
   "feld": "Fliesstext",
   "stufe": "hoch",
-  "text": "Der erste Bereich fragt, was den Menschen im Kern ausmacht, unabhängig davon, ob eine KI es auch könnte, mit Aristoteles, Kant, Hegel, Arendt, Heidegger, Sloterdijk und Hustvedt. Der zweite erklärt, wie wir in komplexen Gesellschaften Orientierung finden, obwohl niemand mehr das Ganze überblickt, mit Latour und Nassehi. Der dritte zeigt, dass sich Mensch und Maschine nicht trennen lassen, und fragt nach Wegen der Zusammenarbeit oder der bewussten Abgrenzung, mit Latour, Haraway, Harari, Gabriel und dem japanischen «We-Turn» von Yasuo Deguchi. Der vierte fragt nach der Lebenskunst, wie man sein Leben tatsächlich ändern kann, mit den Stoikern, Foucault, Wilhelm Schmid, Nussbaum, Merleau-Ponty und Rosa."
+  "text": "Der erste Bereich fragt, was den Menschen im Kern ausmacht, unabhängig davon, ob eine KI es auch könnte, mit Aristoteles, Kant, Hegel, Arendt, Rawls, Heidegger, Levinas, Sloterdijk und Hustvedt. Der zweite erklärt, wie wir in komplexen Gesellschaften Orientierung finden, obwohl niemand mehr das Ganze überblickt, mit Latour und Nassehi. Der dritte zeigt, dass sich Mensch und Maschine nicht trennen lassen, und fragt nach Wegen der Zusammenarbeit oder der bewussten Abgrenzung, mit Latour, Haraway, Harari, Gabriel und dem japanischen «We-Turn» von Yasuo Deguchi. Der vierte fragt nach der Lebenskunst, wie man sein Leben tatsächlich ändern kann, mit den Stoikern, Foucault, Wilhelm Schmid, Nussbaum, Merleau-Ponty und Rosa."
  },
  "PP-b5f8fd": {
   "datei": "philosophische-perspektive/page.tsx",
@@ -2106,12 +2106,12 @@
   "stufe": "hoch",
   "text": "Zwei Erfindungen treiben den Wandel. Um 800 v. Chr. übernehmen die Griechen von den Phöniziern die Buchstabenschrift, rund zwei Dutzend Zeichen. Geschrieben wurde hier schon früher: Die Paläste der mykenischen Zeit führten ihre Listen in einer Silbenschrift mit etwa 90 Lautzeichen, dazu 160 Bildzeichen für Waren. Um 1200 v. Chr. gingen die Paläste unter und die Schrift mit ihnen; vierhundert Jahre lang wird in Griechenland nicht geschrieben. Das Alphabet ist darum kein vereinfachtes Erbe, sondern ein Neuanfang. Lernen kann es trotzdem nicht jeder: Es gibt keine Schulpflicht und keine Schulhäuser, unterrichtet wird beim Lehrer zuhause. Dazu kommen Münzen, in Lydien um 650, in griechischen Städten wie Aigina um 550 v. Chr. Vorher bezahlte man mit abgewogenem Silber: Barren, Schmuck, Bruchstücke, von denen man je nach Warenwert ein Stück abtrennte und auf die Waage legte. Eine Münze muss man nicht wiegen, man zählt sie und sie gilt gleich viel, egal in wessen Hand sie liegt. So werden Werte zählbar, teilbar und weitergebbar. Durchgesetzt hat sich beides, weil eine Welt voller Häfen und Händler Verträge, Notizen und ein zuverlässiges Zahlungsmittel brauchte."
  },
- "EP-d33896": {
+ "EP-a6e85e": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Antike",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "mittel",
-  "text": "Wie das im Alltag aussah, zeigt Athen. Solons Gesetze standen auf hölzernen Tafeln, die drehbar an Pflöcken befestigt waren, etwa wie ein Kartenständer und jeder konnte sie einsehen. Wer lesen konnte, war nicht mehr darauf angewiesen, dass ihm jemand vorlas und dabei die Wahrheit sagte, sondern konnte selber nachschauen, was gilt. Auf der Agora wurde dann darüber gestritten. Im Hafen Piräus prüften Händler Verträge und zahlten mit den silbernen «Eulen», wie man Athens Münzen nach ihrem Münzbild nannte. Das Silber dafür kam aus den Bergwerken von Laurion. Als dort ab 483 v. Chr. mehr Silber anfiel, wollten die Athener den Überschuss unter sich aufteilen. Themistokles überzeugte sie, davon Kriegsschiffe zu bauen. Wenige Jahre später retteten genau diese Schiffe die Stadt gegen die Perser. Und noch etwas verschob sich: Wer schreiben und rechnen konnte, kam voran, auch ohne vornehme Familie. Nicht mehr nur die Herkunft zählte, sondern das Können."
+  "text": "Wie das im Alltag aussah, zeigt Athen. Solons Gesetze standen auf hölzernen Tafeln, die drehbar an Pflöcken befestigt waren, etwa wie ein Kartenständer, und jeder konnte sie einsehen. Wer lesen konnte, war nicht mehr darauf angewiesen, dass ihm jemand vorlas und dabei die Wahrheit sagte, sondern konnte selber nachschauen, was gilt. Auf der Agora wurde dann darüber gestritten. Im Hafen Piräus prüften Händler Verträge und zahlten mit den silbernen «Eulen», wie man Athens Münzen nach ihrem Münzbild nannte. Das Silber dafür kam aus den Bergwerken von Laurion. Als dort ab 483 v. Chr. mehr Silber anfiel, wollten die Athener den Überschuss unter sich aufteilen. Themistokles überzeugte sie, davon Kriegsschiffe zu bauen. Wenige Jahre später retteten genau diese Schiffe die Stadt gegen die Perser. Und noch etwas verschob sich: Wer schreiben und rechnen konnte, kam voran, auch ohne vornehme Familie. Nicht mehr nur die Herkunft zählte, sondern das Können."
  },
  "EP-94e98f": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2120,12 +2120,12 @@
   "stufe": "mittel",
   "text": "Wer seine Stellung von Geburt hatte, verliert den Boden. In Athen (ab etwa 500 v. Chr.) und in Rom entscheiden Abstimmungen, Ämter und öffentliche Reden, nicht mehr allein die Familie. Wer gut reden kann, kommt nach oben. Genau da setzen die Sophisten an. Sie ziehen von Stadt zu Stadt und bringen jungen Männern gegen Bezahlung bei, wie man eine Rede aufbaut und ein Publikum überzeugt. Ihre Kernbotschaft ist heikel: Zu jeder Sache lässt sich genauso gut das Gegenteil begründen. Damit steht eine unangenehme Frage im Raum: Wenn sich alles begründen lässt, gilt dann überhaupt noch etwas? Der Prozess gegen Sokrates (399 v. Chr.), der mit dem Todesurteil endet, zeigt, wie nervös eine verunsicherte Stadt reagiert."
  },
- "EP-ba3edc": {
+ "EP-eb4327": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Antike",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Der Redelehrer Protagoras brachte die neue Lage auf einen Satz: Der Mensch sei «das Mass aller Dinge». Gemeint ist, dass nicht die Götter festlegen, was wahr und richtig ist, sondern die Menschen selbst. Protagoras war ein gefragter Lehrer und nahm hohe Honorare. Für viele Athener klang das nach Freiheit, für andere so, als würde der Boden unter ihren Füssen weich. Wie gereizt die Stimmung war, zeigt der Prozess von 399 v. Chr. Rund 500 ausgeloste Bürger sassen als Gericht zusammen und vor ihnen verteidigte sich der siebzigjährige Sokrates. Als er nach dem Schuldspruch selber eine Strafe vorschlagen sollte, schlug er zuerst allen Ernstes eine Belohnung vor, Gratisessen auf Staatskosten und liess sich dann nur zu einer Geldbusse herab. Das Gericht entschied auf den Giftbecher. Dazu muss man wissen, dass Athen kurz zuvor einen langen Krieg verloren und die Gewaltherrschaft der Dreissig Tyrannen erlebt hatte. Eine erschöpfte Stadt erträgt es schlecht, wenn jemand ihre letzten Gewissheiten in Frage stellt. Diese Angst, dass am Ende gar nichts mehr sicher ist, kehrt in jeder Umbruchszeit wieder."
+  "text": "Der Redelehrer Protagoras brachte die neue Lage auf einen Satz: Der Mensch sei «das Mass aller Dinge». Gemeint ist, dass nicht die Götter festlegen, was wahr und richtig ist, sondern die Menschen selbst. Protagoras war ein gefragter Lehrer und nahm hohe Honorare. Für viele Athener klang das nach Freiheit, für andere so, als würde der Boden unter ihren Füssen weich. Wie gereizt die Stimmung war, zeigt der Prozess von 399 v. Chr. Rund 500 ausgeloste Bürger sassen als Gericht zusammen und vor ihnen verteidigte sich der siebzigjährige Sokrates. Als er nach dem Schuldspruch selber eine Strafe vorschlagen sollte, schlug er zuerst allen Ernstes eine Belohnung vor, Gratisessen auf Staatskosten, und liess sich dann nur zu einer Geldbusse herab. Das Gericht entschied auf den Giftbecher. Dazu muss man wissen, dass Athen kurz zuvor einen langen Krieg verloren und die Gewaltherrschaft der Dreissig Tyrannen erlebt hatte. Eine erschöpfte Stadt erträgt es schlecht, wenn jemand ihre letzten Gewissheiten in Frage stellt. Diese Angst, dass am Ende gar nichts mehr sicher ist, kehrt in jeder Umbruchszeit wieder."
  },
  "EP-8c3a46": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2176,12 +2176,12 @@
   "stufe": "tief",
   "text": "Ein grosses Historiengemälde des 19. Jahrhunderts inszeniert die Plünderung Roms im Jahr 410. Vor brennender Kulisse stürmen die Westgoten die Stadt. Der Maler trifft damit ein Gefühl, das seine eigene, umbruchsreiche Zeit umtrieb, die Angst vor dem Ende einer Zivilisation."
  },
- "EP-89a912": {
+ "EP-29ab6c": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Zerbrechen der Ordnung",
   "feld": "Kartentext",
   "stufe": "hoch",
-  "text": "Ein Krieger klettert an der weissen Marmorstatue eines römischen Kaisers hoch und holt zum Schlag aus. Nicht ein Mensch wird gestürzt, sondern das Sinnbild der Macht selbst, buchstäblich vom Sockel gerissen. So sichtbar zerbricht eine Ordnung, die 800 Jahre unantastbar schien."
+  "text": "Ein Krieger klettert an der weissen Marmorstatue eines römischen Kaisers hoch und legt ihr ein Seil um den Hals. Nicht ein Mensch wird gestürzt, sondern das Sinnbild der Macht selbst, buchstäblich vom Sockel gerissen. So sichtbar zerbricht eine Ordnung, die 800 Jahre unantastbar schien."
  },
  "EP-4db7fe": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2232,12 +2232,12 @@
   "stufe": "tief",
   "text": "Hier verunsichert nicht neue, sondern verlorene Technik. Mit dem Weströmischen Reich (476 n. Chr.) verfallen Fernstrassen, Aquädukte, das Münzwesen und die staatliche Verwaltung. Fähigkeiten wie Betonbau in römischer Qualität gehen für Jahrhunderte verloren. Die Welt wird kleiner, langsamer und unsicherer. Verloren gingen diese technischen und organisatorischen Fähigkeiten, weil ihre Grundlage wegbrach: Ohne Zentralmacht, Steuern und Fernhandel unterhielt niemand mehr die Strassen und die Münzprägung schrumpfte auf einen Bruchteil. Technik überlebt nur mit ihrer wirtschaftlichen und politischen Basis."
  },
- "EP-112f69": {
+ "EP-9e1d0c": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Zerbrechen der Ordnung",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "mittel",
-  "text": "Rom selbst zeigt den Absturz in Zahlen: Die Stadt zählte auf ihrem Höhepunkt gegen eine Million Einwohnerinnen und Einwohner und schrumpfte nach Kriegen und Plünderungen auf wenige Zehntausend. Als die Ostgoten die Stadt 537 belagerten, zerstörten sie die Wasserleitungen. Brunnen und Thermen versiegten und das Leben zog sich auf Dauer ans Ufer des Tibers zurück, wo man Wasser holen konnte. Die gewaltige Betonkuppel des Pantheons blieb über tausend Jahre unübertroffen: Niemand hätte sie mehr bauen können. Zur gleichen Zeit begann die Rettung im Kleinen. Der Gelehrte Cassiodorus gründete um 550 in Süditalien das Kloster Vivarium, in dem Mönche antike Handschriften abschrieben und bald gehörte dieses Kopieren in vielen Klöstern zum Tagewerk. Was wir heute von Cicero oder Vergil lesen, ist fast ausnahmslos durch solche Schreibstuben gegangen. Eine Zivilisation kann eben nicht nur Neues erfinden, sie kann Können auch wieder verlieren."
+  "text": "Rom selbst zeigt den Absturz in Zahlen: Die Stadt zählte auf ihrem Höhepunkt gegen eine Million Einwohnerinnen und Einwohner und schrumpfte nach Kriegen und Plünderungen auf wenige Zehntausend. Als die Ostgoten die Stadt 537 belagerten, zerstörten sie die Wasserleitungen. Brunnen und Thermen versiegten und das Leben zog sich auf Dauer ans Ufer des Tibers zurück, wo man Wasser holen konnte. Die gewaltige Betonkuppel des Pantheons blieb über tausend Jahre unübertroffen: Niemand hätte sie mehr bauen können. Zur gleichen Zeit begann die Rettung im Kleinen. Der Gelehrte Cassiodorus gründete um 550 in Süditalien das Kloster Vivarium, in dem Mönche antike Handschriften abschrieben, und bald gehörte dieses Kopieren in vielen Klöstern zum Tagewerk. Was wir heute von Cicero oder Vergil lesen, ist fast ausnahmslos durch solche Schreibstuben gegangen. Eine Zivilisation kann eben nicht nur Neues erfinden, sie kann Können auch wieder verlieren."
  },
  "EP-9d34d6": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2281,12 +2281,12 @@
   "stufe": "tief",
   "text": "«Renaissance» heisst «Wiedergeburt». Gemeint war die Rückbesinnung auf Kunst und Wissen der Antike, ausgehend von den reichen Städten Italiens (Florenz, Venedig) ab dem 14. Jahrhundert. Die Renaissance ist untrennbar mit dem Humanismus verbunden: der Idee, dass Bildung den Menschen formt. Zugleich ist es die Zeit der Kolonialgewalt, der Hexenverfolgung und der Glaubenskriege. Der «Aufbruch» hatte also eine sehr dunkle Rückseite. Kunst, Wissenschaft und Kapitalismus nehmen hier gemeinsam Fahrt auf."
  },
- "EP-6b91b8": {
+ "EP-8555d3": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Renaissance & Aufbruch",
   "feld": "Hintergrund zum Bild",
   "stufe": "hoch",
-  "text": "Pieter Bruegel der Ältere war einer der bedeutendsten niederländischen Maler des 16. Jahrhunderts und schuf dieses Bild 1563, zur Zeit der niederländischen Renaissance. Er malte die biblische Geschichte vom Turmbau als Panorama seiner eigenen Gegenwart, denn Baustelle, Hafen und Stadt sind flämisch und nicht babylonisch gestaltet. Der gewaltige Turm erinnert mit seinen Rundbögen an das römische Kolosseum und steht bereits sichtbar schief. Vorne links besucht eine königliche Gruppe die Baustelle, vor der die Steinmetze niederknien. Diese Figur wird meist als der biblische König Nimrod gedeutet. Das Original hängt heute im Kunsthistorischen Museum in Wien."
+  "text": "Pieter Bruegel der Ältere war einer der bedeutendsten niederländischen Maler des 16. Jahrhunderts und schuf dieses Bild 1563, zur Zeit der niederländischen Renaissance. Er malte die biblische Geschichte vom Turmbau als Panorama seiner eigenen Gegenwart, denn Baustelle, Hafen und Stadt sind flämisch und nicht babylonisch gestaltet. Der gewaltige Turm erinnert mit seinen Rundbögen an das römische Kolosseum und steht bereits sichtbar schief. Vorne links besucht eine königliche Gruppe die Baustelle, vor der die Steinmetze niederknien. Ihr Anführer wird meist als der biblische König Nimrod gedeutet. Das Original hängt heute im Kunsthistorischen Museum in Wien."
  },
  "EP-9bd6f4": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2386,12 +2386,12 @@
   "stufe": "hoch",
   "text": "Getroffen werden mehrere Gruppen zugleich. Die Deutungshüter (Klerus und Handschriften-Kopisten) verlieren ihr Wissensmonopol. Die Bauern erheben sich im Deutschen Bauernkrieg (1525). Und die Völker Amerikas werden nach 1492 erobert und dezimiert. Zugleich nimmt Kopernikus (1543) der Erde die Mitte des Kosmos."
  },
- "EP-b390cc": {
+ "EP-9d10fe": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Renaissance & Aufbruch",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Im Frühjahr 1525 beschlossen aufständische Bauern in Memmingen zwölf Artikel und beriefen sich darin auf das Evangelium, das nun jeder gedruckt lesen konnte: Wenn Christus alle Menschen erlöst habe, warum seien sie dann Leibeigene? Die Fürsten antworteten mit Heeren, Zehntausende Bauern starben, der Prediger Thomas Müntzer wurde nach der Schlacht bei Frankenhausen hingerichtet. Jenseits des Atlantiks war vier Jahre zuvor Tenochtitlan gefallen, eine Stadt, grösser als die meisten Städte Europas und eingeschleppte Seuchen töteten dort mehr Menschen als alle Waffen. 1543 schliesslich soll der sterbende Kopernikus das erste gedruckte Exemplar seines Buches noch in Händen gehalten haben, des Buches, das die Erde zu einem Planeten unter Planeten machte. Aufstieg für die einen bedeutete Enteignung, Eroberung oder Kränkung für die anderen. Verunsicherung ist selten gerecht verteilt, damals so wenig wie heute."
+  "text": "Im Frühjahr 1525 beschlossen aufständische Bauern in Memmingen zwölf Artikel und beriefen sich darin auf das Evangelium, das nun jeder gedruckt lesen konnte: Wenn Christus alle Menschen erlöst habe, warum seien sie dann Leibeigene? Die Fürsten antworteten mit Heeren, Zehntausende Bauern starben, der Prediger Thomas Müntzer wurde nach der Schlacht bei Frankenhausen hingerichtet. Jenseits des Atlantiks war vier Jahre zuvor Tenochtitlan gefallen, eine Stadt, grösser als die meisten Städte Europas, und eingeschleppte Seuchen töteten dort mehr Menschen als alle Waffen. 1543 schliesslich soll der sterbende Kopernikus das erste gedruckte Exemplar seines Buches noch in Händen gehalten haben, des Buches, das die Erde zu einem Planeten unter Planeten machte. Aufstieg für die einen bedeutete Enteignung, Eroberung oder Kränkung für die anderen. Verunsicherung ist selten gerecht verteilt, damals so wenig wie heute."
  },
  "EP-2e7bfd": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2512,12 +2512,12 @@
   "stufe": "hoch",
   "text": "Die Autoritäten wanken: Kirche und Adel verlieren ihr Monopol auf Wahrheit und Ordnung. Besonders trifft es die fromme Bevölkerung, als am 1. November 1755 ein Erdbeben mit Feuer und Flutwelle Lissabon zerstört, mitten im Gottesdienst, am Allerheiligentag. Wie passt solches Leid zu einem gütigen Gott?"
  },
- "EP-9764be": {
+ "EP-47882a": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Aufklärung",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Lissabon zählte damals zu den grössten und reichsten Städten Europas, genährt vom Gold Brasiliens und binnen Stunden lagen Zehntausende unter den Trümmern. Der Minister Pombal, selbst knapp davongekommen, soll die Losung ausgegeben haben, man müsse jetzt die Toten begraben und für die Lebenden sorgen und er liess die Stadt nach neuen, erdbebensicheren Plänen wieder aufbauen. Zugleich stritten die berühmtesten Köpfe des Kontinents öffentlich über den Sinn des Unglücks: Voltaire klagte in einem Gedicht den frommen Optimismus an, Rousseau hielt ihm entgegen, nicht Gott habe die engen, hohen Häuser in die Stadt gestellt, sondern der Mensch. Aus der Frage nach der Schuld des Himmels wurde so die Frage nach der Verantwortung der Menschen, nach Bauweise, Stadtplanung und Vorsorge. Es ist der Moment, in dem die Katastrophe aufhört, blosse Strafe zu sein und anfängt, eine Aufgabe zu werden."
+  "text": "Lissabon zählte damals zu den grössten und reichsten Städten Europas, genährt vom Gold Brasiliens, und binnen Stunden lagen Zehntausende unter den Trümmern. Der Minister Pombal, selbst knapp davongekommen, soll die Losung ausgegeben haben, man müsse jetzt die Toten begraben und für die Lebenden sorgen, und er liess die Stadt nach neuen, erdbebensicheren Plänen wieder aufbauen. Zugleich stritten die berühmtesten Köpfe des Kontinents öffentlich über den Sinn des Unglücks: Voltaire klagte in einem Gedicht den frommen Optimismus an, Rousseau hielt ihm entgegen, nicht Gott habe die engen, hohen Häuser in die Stadt gestellt, sondern der Mensch. Aus der Frage nach der Schuld des Himmels wurde so die Frage nach der Verantwortung der Menschen, nach Bauweise, Stadtplanung und Vorsorge. Es ist der Moment, in dem die Katastrophe aufhört, blosse Strafe zu sein, und anfängt, eine Aufgabe zu werden."
  },
  "EP-8833b8": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2617,12 +2617,12 @@
   "stufe": "tief",
   "text": "Reihe an Reihe stehen dicht gedrängte Arbeiterhäuser, dazwischen winzige Höfe mit Wäscheleinen. So sah die Wohnwirklichkeit der Arbeiterfamilien aus: eng, russgeschwärzt, ohne Privatheit. Der Stich lässt die Enge fast körperlich spüren."
  },
- "EP-fce777": {
+ "EP-4b4334": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Industriemoderne",
   "feld": "Kartentext",
   "stufe": "tief",
-  "text": "Oben rauscht auf dem Viadukt eine Eisenbahn vorbei. Das Bild verdichtet daraus ein Sinnbild. Der Fortschritt fährt buchstäblich über die Köpfe der Ärmsten hinweg, nah genug, um ihren Alltag zu verdunkeln und doch für sie unerreichbar."
+  "text": "Oben rauscht auf dem Viadukt eine Eisenbahn vorbei. Das Bild verdichtet daraus ein Sinnbild. Der Fortschritt fährt buchstäblich über die Köpfe der Ärmsten hinweg, nah genug, um ihren Alltag zu verdunkeln, und doch für sie unerreichbar."
  },
  "EP-379430": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2785,12 +2785,12 @@
   "stufe": "tief",
   "text": "Betroffen sind zuerst die Soldaten der Materialschlachten und die von den Nationalsozialisten Verfolgten und Ermordeten. Das geschah im Völkermord an den europäischen Juden (Schoah) und weiteren Gruppen. Mit der Atombombe wird die Bedrohung schliesslich universell: Erstmals kann die Menschheit sich selbst auslöschen."
  },
- "EP-24cdb7": {
+ "EP-62cf04": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Zeitalter der Katastrophen",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Vor Verdun standen sich 1916 zwei Armeen fast ein Jahr lang gegenüber, Hunderttausende starben um wenige Kilometer Boden und viele Überlebende brachten ein Leiden mit nach Hause, für das die Medizin erst Worte suchen musste: das unkontrollierbare Zittern der sogenannten «Kriegszitterer». Eine Generation später organisierten Ministerien, Ämter und Bahnverwaltungen den Massenmord an den europäischen Juden mit Fahrplänen und Formularen. Das Verbrechen wurde bürokratisch erfasst und erhielt Aktenzeichen. Am 6. August 1945 zerstörte eine einzige Bombe Hiroshima und bis zum Jahresende zählte man in dieser einen Stadt gegen 140 000 Tote. Danach übten Schulkinder in Ost und West, sich bei Atomalarm unter die Pulte zu ducken, die Angst vor dem Ende war Teil des Alltags geworden. Wer nach 1945 vom Fortschritt sprach, sprach mit Vorbehalt. Diese geerbte Skepsis meldet sich bis heute, sobald eine neue, mächtige Technik auftritt."
+  "text": "Vor Verdun standen sich 1916 zwei Armeen fast ein Jahr lang gegenüber, Hunderttausende starben um wenige Kilometer Boden und viele Überlebende brachten ein Leiden mit nach Hause, für das die Medizin erst Worte suchen musste: das unkontrollierbare Zittern der sogenannten «Kriegszitterer». Eine Generation später organisierten Ministerien, Ämter und Bahnverwaltungen den Massenmord an den europäischen Juden mit Fahrplänen und Formularen. Das Verbrechen wurde bürokratisch erfasst und erhielt Aktenzeichen. Am 6. August 1945 zerstörte eine einzige Bombe Hiroshima und bis zum Jahresende zählte man in dieser einen Stadt gegen 140'000 Tote. Danach übten Schulkinder in Ost und West, sich bei Atomalarm unter die Pulte zu ducken, die Angst vor dem Ende war Teil des Alltags geworden. Wer nach 1945 vom Fortschritt sprach, sprach mit Vorbehalt. Diese geerbte Skepsis meldet sich bis heute, sobald eine neue, mächtige Technik auftritt."
  },
  "EP-43f56f": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2911,12 +2911,12 @@
   "stufe": "hoch",
   "text": "Der Container hat einen Erfinder mit Namen: Der amerikanische Spediteur Malcom McLean liess 1956 einen umgebauten Tanker mit 58 Stahlkisten von Newark nach Houston fahren, weil ihn das teure Umladen von Hand ärgerte, und die Kosten für das Verladen einer Tonne Fracht sanken dadurch auf einen Bruchteil. Drei Jahrzehnte später reichte der Physiker Tim Berners-Lee am Forschungszentrum CERN einen Vorschlag für ein Hypertext-System ein, sein Vorgesetzter notierte darauf «vage, aber aufregend». 1993 gab das CERN diese Technik zur freien Nutzung frei, ohne Patent und ohne Gebühren, einer der folgenreichsten Verzichte der Wirtschaftsgeschichte. So senkten eine Blechkiste und ein Stück verschenkter Software gemeinsam die Kosten der Distanz: die eine für Waren, die andere für Informationen. Fabriken konnten dorthin wandern, wo die Löhne am tiefsten waren, und Nachrichten überallhin, wo ein Bildschirm stand. Die Welt wurde kleiner. Was das für Arbeit und Zusammenhalt bedeutet, verhandeln wir bis heute."
  },
- "EP-b85d2e": {
+ "EP-9758bd": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "«Ende der Geschichte»",
   "feld": "Kartentext",
   "stufe": "tief",
-  "text": "Besonders betroffen sind die Industriearbeiter des Westens, deren Fabriken in Billiglohnländer abwandern (Deindustrialisierung) und die Menschen des früheren Ostblocks, deren gesamtes politisches und wirtschaftliches System über Nacht verschwindet. Sicher geglaubte Biografien werden entwertet."
+  "text": "Besonders betroffen sind die Industriearbeiter des Westens, deren Fabriken in Billiglohnländer abwandern (Deindustrialisierung), und die Menschen des früheren Ostblocks, deren gesamtes politisches und wirtschaftliches System über Nacht verschwindet. Sicher geglaubte Biografien werden entwertet."
  },
  "EP-be13e7": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2953,12 +2953,12 @@
   "stufe": "tief",
   "text": "Zwei Umbrüche fallen zusammen: die ökologische Krise (Klima, Artensterben, Ressourcen) und die digitale (KI, Plattformen, Daten). Beide sind planetar und können von keinem Land und keinem Einzelnen allein gelöst werden. Forschende sprechen vom «Anthropozän», einem Erdzeitalter, das der Mensch selbst prägt. Die Leitfrage dieser Lernumgebung: Welche Schablone, welches «Wir» trägt uns durch eine Zeit, in der Menschen, Maschinen und Natur untrennbar verflochten sind?"
  },
- "EP-53e8e4": {
+ "EP-7b2472": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Jetzt: Umwelt & KI",
   "feld": "Hintergrund zum Bild",
   "stufe": "hoch",
-  "text": "Dieses Bild ist kein Gemälde, sondern eine Fotografie, die am 7. Dezember 1972 aus rund 29 000 km Entfernung entstand. Aufgenommen hat sie die Besatzung von Apollo 17, der bislang letzten bemannten Mondlandung. Zu sehen ist die Erde als ganze, runde Kugel, mit Wolkenwirbeln, Ozeanen und Kontinenten in einem einzigen Blick. Von hier oben sind keine Nationen und keine Grenzen erkennbar, nur ein einziger, verletzlicher Planet im schwarzen All. «Blue Marble» wurde zu einem der meistreproduzierten Fotos der Geschichte und zu einer Ikone der Umweltbewegung."
+  "text": "Dieses Bild ist kein Gemälde, sondern eine Fotografie, die am 7. Dezember 1972 aus rund 29'000 km Entfernung entstand. Aufgenommen hat sie die Besatzung von Apollo 17, der bislang letzten bemannten Mondlandung. Zu sehen ist die Erde als ganze, runde Kugel, mit Wolkenwirbeln, Ozeanen und Kontinenten in einem einzigen Blick. Von hier oben sind keine Nationen und keine Grenzen erkennbar, nur ein einziger, verletzlicher Planet im schwarzen All. «Blue Marble» wurde zu einem der meistreproduzierten Fotos der Geschichte und zu einer Ikone der Umweltbewegung."
  },
  "EP-4a11f9": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -2988,19 +2988,19 @@
   "stufe": "hoch",
   "text": "Wolkenwirbel, Ozeane und Landmassen liegen in einem einzigen Blick beieinander, ein geschlossenes, zusammenhängendes System. Der «Blue Marble» wurde zum Bezugspunkt der Vorstellung eines globalen «Wir»."
  },
- "EP-1c7ed2": {
+ "EP-c4620d": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Jetzt: Umwelt & KI",
   "feld": "Hintergrund zum Bild",
   "stufe": "hoch",
-  "text": "Dieses Werk ist kein Gemälde, sondern eine Installation der Gegenwartskunst, die der Künstler Klaus Christ 2024 schuf und die hier mit seiner Genehmigung gezeigt wird. Der Titel lautet «Suche nach Bildern». Dutzende Figuren und Objekte hängen an Fäden, die in einem alten Röhrencomputer in der Mitte zusammenlaufen. So macht das Werk sichtbar, was an einer scheinbar einfachen Bildersuche im Internet alles beteiligt ist. Auf der einen Seite hängen Rohstoffe, Bergbau und Elektronikmüll, auf der anderen Seite die vielen Menschen vom Programmierer bis zur Nutzerin. Das Netz aus Fäden steht für ein «Wir», das keine einzelne Person ist, sondern ein Geflecht aus vielen Beteiligten."
+  "text": "Dieses Werk ist kein Gemälde, sondern eine Installation der Gegenwartskunst, die der Künstler Klaus Christ 2024 schuf und die hier mit seiner Genehmigung gezeigt wird. Der Titel lautet «Suche nach Bildern». Dutzende Figuren und Objekte hängen an Fäden, die in einem alten Röhrenmonitor in der Mitte zusammenlaufen. So macht das Werk sichtbar, was an einer scheinbar einfachen Bildersuche im Internet alles beteiligt ist. Auf der einen Seite hängen Rohstoffe, Bergbau und Elektronikmüll, auf der anderen Seite die vielen Menschen vom Programmierer bis zur Nutzerin. Das Netz aus Fäden steht für ein «Wir», das keine einzelne Person ist, sondern ein Geflecht aus vielen Beteiligten."
  },
- "EP-455f64": {
+ "EP-de4277": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Jetzt: Umwelt & KI",
   "feld": "Im Kontext der Zeit",
   "stufe": "tief",
-  "text": "Das Netz-Werk führt die Fäden der Gegenwart zusammen, Rechner, Kabel, Datencentren und KI, die eine simple Bildersuche möglich machen, und die Verunsicherung, dass in diesem Geflecht kaum noch zu sagen ist, wer eigentlich handelt. Anders als in früheren Epochen gibt es noch keine fertige philosophische Antwort. Die Schablone wird gerade gesucht, bei Latour, Haraway, Rosa und anderen."
+  "text": "Das Netz-Werk führt die Fäden der Gegenwart zusammen, Rechner, Kabel, Rechenzentren und KI, die eine simple Bildersuche möglich machen, und die Verunsicherung, dass in diesem Geflecht kaum noch zu sagen ist, wer eigentlich handelt. Anders als in früheren Epochen gibt es noch keine fertige philosophische Antwort. Die Schablone wird gerade gesucht, bei Latour, Haraway, Rosa und anderen."
  },
  "EP-b5429d": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
@@ -3065,19 +3065,19 @@
   "stufe": "hoch",
   "text": "Bruno Latour (1947–2022) liefert mit der Akteur-Netzwerk-Theorie eine neue Sichtweise: Kein Akteur handelt allein. Wirkung entsteht im Geflecht von Menschen UND Dingen. Um die Krisen zu verstehen, müsse man die Abhängigkeiten ernst nehmen, auch die von dem, was nicht Mensch ist: Klima, Viren, Technik, KI."
  },
- "EP-bf8bae": {
+ "EP-b4107d": {
   "datei": "_components/VerunsicherungsEpochen.tsx",
   "ort": "Jetzt: Umwelt & KI",
   "feld": "Vertiefung «Mehr lesen»",
   "stufe": "hoch",
-  "text": "Latour begann als eine Art Feldforscher unter Wissenschaftlern: In den 1970er-Jahren beobachtete er zwei Jahre lang ein kalifornisches Labor, so wie Ethnologen ein fremdes Dorf beobachten und beschrieb, wie Fakten nicht einfach gefunden, sondern in einem Geflecht aus Menschen, Geräten und Texten hergestellt werden. Später schlug er ein «Parlament der Dinge» vor, eine Politik, in der auch Flüsse, Klima und Techniken vertreten wären, weil sie längst mithandeln. Was einst exzentrisch klang, liest sich heute fast wie eine Alltagsbeschreibung: Ein Virus legt den Planeten still, ein Algorithmus entscheidet über Kredite mit, ein Fluss erhält in Neuseeland eine Rechtspersönlichkeit. Latour starb im Oktober 2022, wenige Wochen bevor ChatGPT erschien, die Debatte darüber, wie viel «Akteur» in einer solchen Maschine steckt, erlebte er nicht mehr. Seine Denkfigur aber liegt bereit: Verantwortung verschwindet nicht, wenn viele mithandeln, sie muss neu verteilt und benannt werden. Diese Linie führt weiter: Der Kyotoer Philosoph Yasuo Deguchi verschiebt das Handeln vom «Ich» auf ein «Wir», das Menschen, andere Lebewesen und Artefakte einschliesst und schlägt vor, KI als Gefährtin zu behandeln statt als Dienerin. Gegen diese Ausweitung lässt sich Hannah Arendt stellen: Sie führte 1958 die Natalität in ihre Theorie des Handelns ein, weil dem Neuankömmling «die Fähigkeit zukommt, selbst einen neuen Anfang zu machen». Arendt schrieb lange vor der KI, doch genau hier liegt die offene Frage dieser Epoche: Heisst Handeln, in einem Geflecht mitzuwirken, oder heisst es, von selbst anzufangen? Vielleicht beginnt genau hier die Schablone, die dieser Epoche noch fehlt."
+  "text": "Latour begann als eine Art Feldforscher unter Wissenschaftlern: In den 1970er-Jahren beobachtete er zwei Jahre lang ein kalifornisches Labor, so wie Ethnologen ein fremdes Dorf beobachten, und beschrieb, wie Fakten nicht einfach gefunden, sondern in einem Geflecht aus Menschen, Geräten und Texten hergestellt werden. Später schlug er ein «Parlament der Dinge» vor, eine Politik, in der auch Flüsse, Klima und Techniken vertreten wären, weil sie längst mithandeln. Was einst exzentrisch klang, liest sich heute fast wie eine Alltagsbeschreibung: Ein Virus legt den Planeten still, ein Algorithmus entscheidet über Kredite mit, ein Fluss erhält in Neuseeland eine Rechtspersönlichkeit. Latour starb im Oktober 2022, wenige Wochen bevor ChatGPT erschien, die Debatte darüber, wie viel «Akteur» in einer solchen Maschine steckt, erlebte er nicht mehr. Seine Denkfigur aber liegt bereit: Verantwortung verschwindet nicht, wenn viele mithandeln, sie muss neu verteilt und benannt werden. Diese Linie führt weiter: Der Kyotoer Philosoph Yasuo Deguchi verschiebt das Handeln vom «Ich» auf ein «Wir», das Menschen, andere Lebewesen und Artefakte einschliesst, und schlägt vor, KI als Gefährtin zu behandeln statt als Dienerin. Gegen diese Ausweitung lässt sich Hannah Arendt stellen: Sie führte 1958 die Natalität in ihre Theorie des Handelns ein, weil dem Neuankömmling «die Fähigkeit zukommt, selbst einen neuen Anfang zu machen». Arendt schrieb lange vor der KI, doch genau hier liegt die offene Frage dieser Epoche: Heisst Handeln, in einem Geflecht mitzuwirken, oder heisst es, von selbst anzufangen? Vielleicht beginnt genau hier die Schablone, die dieser Epoche noch fehlt."
  },
- "DW-54aa7b": {
+ "DW-b39d79": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
   "ort": "Was ist der Mensch?",
   "feld": "Zur Philosophie",
   "stufe": "tief",
-  "text": "Aristoteles stammte aus Stagira, war Schüler Platons und Lehrer Alexanders des Grossen. Er ordnete das Wissen seiner Zeit über fast alle Gebiete, von Logik und Naturkunde bis Ethik und Politik und machte die Beobachtung zur Methode. Seine «Metaphysik» beginnt mit dem Satz, alle Menschen strebten von Natur aus nach Wissen. Neugier ist für ihn kein Zufall, sondern ein Wesenszug. Der Mensch will die Ursachen verstehen, das Warum, nicht nur Fakten sammeln. Wissen ist darum auch im Umgang mit KI mehr als Datenausgabe, es ist verstehen wollen."
+  "text": "Aristoteles stammte aus Stagira, war Schüler Platons und Lehrer Alexanders des Grossen. Er ordnete das Wissen seiner Zeit über fast alle Gebiete, von Logik und Naturkunde bis Ethik und Politik, und machte die Beobachtung zur Methode. Seine «Metaphysik» beginnt mit dem Satz, alle Menschen strebten von Natur aus nach Wissen. Neugier ist für ihn kein Zufall, sondern ein Wesenszug. Der Mensch will die Ursachen verstehen, das Warum, nicht nur Fakten sammeln. Wissen ist darum auch im Umgang mit KI mehr als Datenausgabe, es ist verstehen wollen."
  },
  "DW-cec7c7": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
@@ -3373,12 +3373,12 @@
   "stufe": "mittel",
   "text": "Der japanische Philosoph Yasuo Deguchi treibt diesen Gedanken weiter. Seine «We-Turn»-Philosophie verlegt das Handeln vom einzelnen «Ich» auf ein «Wir». Niemand kann etwas ganz allein, jede Handlung wird von vielen anderen getragen, von Menschen, Dingen und heute auch von Maschinen. Der eigentliche Handelnde ist deshalb kein einsames Ich, sondern ein «Wir», zu dem die KI dazugehört. Er stützt sich dabei auf den buddhistischen Gedanken des «abhängigen Entstehens», dass nichts für sich allein besteht, sondern alles miteinander verbunden entsteht."
  },
- "DW-ba95c2": {
+ "DW-19bf14": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
   "ort": "Transformation von Mensch und Maschine",
   "feld": "Fliesstext",
   "stufe": "tief",
-  "text": "Was folgt daraus? Donna Haraway sagt, wir sind längst «verwoben», in gewissem Sinn schon Mischwesen aus Mensch und Maschine und sollten das verantwortlich gestalten. Yuval Noah Harari mahnt, dass diese Verschmelzung gewaltige Macht freisetzt und darum klare Regeln braucht. Markus Gabriel setzt auf «ethische Intelligenz», das kluge, moralische Mitgestalten. Zwei Wege zeichnen sich ab, sich auf die Zusammenarbeit einlassen oder den eigenen Weg umso deutlicher markieren, beides gestützt durch Regulation und Ethik."
+  "text": "Was folgt daraus? Donna Haraway sagt, wir sind längst «verwoben», in gewissem Sinn schon Mischwesen aus Mensch und Maschine, und sollten das verantwortlich gestalten. Yuval Noah Harari mahnt, dass diese Verschmelzung gewaltige Macht freisetzt und darum klare Regeln braucht. Markus Gabriel setzt auf «ethische Intelligenz», das kluge, moralische Mitgestalten. Zwei Wege zeichnen sich ab, sich auf die Zusammenarbeit einlassen oder den eigenen Weg umso deutlicher markieren, beides gestützt durch Regulation und Ethik."
  },
  "DW-90c840": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
@@ -3394,12 +3394,12 @@
   "stufe": "tief",
   "text": "Du musst dich nicht zwischen Verschmelzung und Verweigerung entscheiden. Es hilft schon, die eigenen Abhängigkeiten zu kennen und zu sehen, dass du immer in einem «Wir» handelst. Zwischen dem Heilsversprechen «Technik rettet uns» und dem Untergang «KI zerstört uns» liegt der nüchterne Alltag, den Regeln und Ethik gestaltbar machen."
  },
- "DW-897a90": {
+ "DW-71701e": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
   "ort": "Lebenskunst",
   "feld": "Zur Philosophie",
   "stufe": "tief",
-  "text": "Die Stoa war eine der grossen Schulen der Antike; bekannte Vertreter sind der Sklave Epiktet, der Staatsmann Seneca und der Kaiser Mark Aurel. Für sie ist Philosophie kein blosses Wissen, sondern tägliche Übung («Askesis», ursprünglich Übung, nicht Verzicht). Ihr Kern ist die Unterscheidung zwischen dem, was in unserer Macht steht (unser Urteil, unser Handeln) und dem, was nicht (Ereignisse, Meinungen anderer). Gelassenheit entsteht, wenn man seine Kraft auf das Erste richtet. Ein gutes Leben wächst so aus beständiger kleiner Übung, nicht aus einer einmaligen Einsicht."
+  "text": "Die Stoa war eine der grossen Schulen der Antike; bekannte Vertreter sind der Sklave Epiktet, der Staatsmann Seneca und der Kaiser Mark Aurel. Für sie ist Philosophie kein blosses Wissen, sondern tägliche Übung («Askesis», ursprünglich Übung, nicht Verzicht). Ihr Kern ist die Unterscheidung zwischen dem, was in unserer Macht steht (unser Urteil, unser Handeln), und dem, was nicht (Ereignisse, Meinungen anderer). Gelassenheit entsteht, wenn man seine Kraft auf das Erste richtet. Ein gutes Leben wächst so aus beständiger kleiner Übung, nicht aus einer einmaligen Einsicht."
  },
  "DW-8b3194": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
@@ -3436,12 +3436,12 @@
   "stufe": "hoch",
   "text": "Vinted wurde 2008 in Litauen gegründet und ist heute mit über 65 Millionen Mitgliedern eine der grössten Plattformen für Secondhandkleidung, kaufen und verkaufen per App, quer durch Europa und Nordamerika.\n\n«Nachhaltiger leben» ist als Vorsatz so gross, dass er oft schon am Sonntagabend endet. Schmids Philosophie der Lebenskunst fragt darum nicht, was man einsehen, sondern was man einüben kann, und setzt auf kleinste Schritte, täglich, fast beiläufig, aber regelmässig und möglichst am Schönen orientiert statt am Verzicht. Das Ziel nennt er Selbstfreundschaft, mit sich so freundlich umgehen wie mit jemandem, den man gern hat. Eine einzige neue Gewohnheit reicht für den Anfang, zum Beispiel zuerst secondhand schauen und erst dann neu kaufen. Das kostet wenig Überwindung, es macht sogar Spass, das Lieblingsteil für wenige Franken zu finden, und es summiert sich. Nicht das ganze Leben ändern. Eine Gewohnheit."
  },
- "DW-246e50": {
+ "DW-38ffda": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
   "ort": "Lebenskunst",
   "feld": "Zur Philosophie",
   "stufe": "hoch",
-  "text": "Martha Nussbaum ist eine der bekanntesten US-amerikanischen Philosophinnen und verbindet antike Ethik (besonders Aristoteles und die Stoa) mit heutigen Fragen. Sie zeigt, dass Gefühle keine blosse Störung der Vernunft sind, sondern zu einem guten Urteil und einem gelingenden Leben dazugehören. Mit dem «Fähigkeiten-Ansatz» fragt sie konkret, was Menschen wirklich können müssen, um gut zu leben (etwa Gesundheit, Bildung, Bindung, Spiel) und wie eine Gesellschaft das ermöglichen soll. Lebenskunst heisst darum auch, die eigenen Gefühle ernst zu nehmen und gute Bedingungen zu schaffen. Werk: «Fähigkeiten schaffen» (2011)."
+  "text": "Martha Nussbaum ist eine der bekanntesten US-amerikanischen Philosophinnen und verbindet antike Ethik (besonders Aristoteles und die Stoa) mit heutigen Fragen. Sie zeigt, dass Gefühle keine blosse Störung der Vernunft sind, sondern zu einem guten Urteil und einem gelingenden Leben dazugehören. Mit dem «Fähigkeiten-Ansatz» fragt sie konkret, was Menschen wirklich können müssen, um gut zu leben (etwa Gesundheit, Bildung, Bindung, Spiel), und wie eine Gesellschaft das ermöglichen soll. Lebenskunst heisst darum auch, die eigenen Gefühle ernst zu nehmen und gute Bedingungen zu schaffen. Werk: «Fähigkeiten schaffen» (2011)."
  },
  "DW-ed7ed3": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
@@ -3506,12 +3506,12 @@
   "stufe": "mittel",
   "text": "Und die KI? Sie kann bei der Umsetzung helfen, etwa eine App, die an die kleinen Übungen erinnert und Fortschritte zeigt. Aber gehen muss man den Weg selbst. Kein Werkzeug übt für dich und ein eingeübtes, selbst gestaltetes Leben lässt sich nicht abkürzen. Lebenskunst bleibt Menschensache."
  },
- "DW-f2a425": {
+ "DW-de8f76": {
   "datei": "philosophische-perspektive/_components/Denkwege.tsx",
   "ort": "Lebenskunst",
   "feld": "Was dir das jetzt hilft",
   "stufe": "tief",
-  "text": "Wenn du etwas ändern willst, warte nicht auf den grossen Ruck. Nimm dir den kleinstmöglichen Schritt vor, jeden Tag einen und knüpfe ihn an etwas Schönes, zu dem du Ja sagst. Die KI darf dich erinnern und begleiten, aber die Übung, und damit dein Leben, gestaltest du selbst."
+  "text": "Wenn du etwas ändern willst, warte nicht auf den grossen Ruck. Nimm dir den kleinstmöglichen Schritt vor, jeden Tag einen, und knüpfe ihn an etwas Schönes, zu dem du Ja sagst. Die KI darf dich erinnern und begleiten, aber die Übung, und damit dein Leben, gestaltest du selbst."
  },
  "OR-e41fe5": {
   "datei": "das-orakel/_components/OrakelDashboard.tsx",
@@ -3611,12 +3611,12 @@
   "stufe": "tief",
   "text": "Was für ein KI-Typ bist du? Das Orakel liest aus deinen Einordnungen, ob du die KI eher zuversichtlich siehst oder eher als Gefahr, und sagt dir kurz, woran es das festmacht. Es ist eine Lesart deiner Klicks, kein Urteil über dich. Wähle eine Form, und wenn sie dir nicht zusagt, befrage es in einer anderen. Dazu schickt dein Browser eine Zusammenfassung deiner Aktivität: Zähler, Bewertungen und die Titel der Punkte, die du gewählt hast. Ohne Namen und ohne deinen Fortschritts-Code."
  },
- "OR-62057c": {
+ "OR-ab6dfa": {
   "datei": "das-orakel/_components/OrakelDashboard.tsx",
   "ort": "Das Orakel spricht",
   "feld": "Fliesstext",
-  "stufe": "tief",
-  "text": "Dafür braucht das Orakel erst deine Einordnungen. Wähle gleich oberhalb deine Grundhaltung zur KI, oder bewerte im «Teppich des Wandels» und bei «Philosophie in Zeiten der Verunsicherung», dann kehr zurück."
+  "stufe": "mittel",
+  "text": "Dafür braucht das Orakel erst deine Spuren. Öffne ein paar Punkte, etwa im «Teppich des Wandels» oder bei «Philosophie in Zeiten der Verunsicherung», dann kehr zurück."
  },
  "OR-6b0d5c": {
   "datei": "das-orakel/_components/OrakelDashboard.tsx",

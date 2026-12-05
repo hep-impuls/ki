@@ -10,6 +10,36 @@ Verzicht auf Features) — hier festhalten.
 
 ---
 
+## 2026-12-05 — Kontrollgang durch Lernseite 2, nur belegte Fehler korrigiert (Christof)
+
+**Vorgehen.** Zuerst gemeldet, erst nach Freigabe geändert. Korrigiert wurde
+nur, was sich an einer abgerufenen Quelle oder am eigenen Code nachweisen
+liess, ohne die Texte zu verlängern.
+
+**Sachlich.** Microsoft gab den Beobachtersitz bei OpenAI im Juli 2024 ab
+(TechCrunch, 10.7.2024, neuer Beleg; der Wikipedia-Artikel führt ihn noch).
+Mary Shelley war in der Villa Diodati zu Gast, gemietet hatte sie Byron. XCON
+stellte Bestellungen für VAX-Rechner zusammen. Leibniz 1673 statt 1685 in der
+Jahreszeile, das Perzeptron 1957 statt 1958 im Glossar (beides stand im
+eigenen Text schon richtig). Den Pfeffer-Tribut forderten die Westgoten 408,
+nicht 410 (Zosimos). Die Manuskripte von Timbuktu kamen nach Bamako, nicht
+ausser Landes (eigener SRF-Beleg). Der Beleg zu Chinas WTO-Beitritt zeigte auf
+einen gelöschten Wikipedia-Artikel und hängt jetzt an «Wirtschaft der
+Volksrepublik China».
+
+**Zahlen und Bedienhinweise.** Das Orakel zählt den Teppich mit 41 statt 33
+Punkten und «Wege der Orientierung» mit 26 statt 4 (4 Bereiche und 22
+Denkerinnen und Denker), sonst deckelte die Bereichszahl zu früh. Hinweise, die
+nicht mehr zur Bedienung passten, sind angeglichen (Abwählen im Teppich über
+das Fenster, Kette schwingt beim Ziehen, sechs Triebe im Rhizom, Zurücksetzen
+nur auf den beiden Inhaltsseiten). Die Datenschutz-Zeile nennt jetzt auch die
+gewählte Grundhaltung zur KI, die unter dem Code gespiegelt wird.
+
+**Bewusst stehen gelassen.** Dunant «2020 in Betrieb» und Appenzell
+Innerrhoden «1991» sind durch die eigenen Belege gedeckt. `src/config/unit.ts`
+(geteilte Datei) nennt beim Orakel noch die «offene Frage», die es nicht mehr
+gibt — erst nach Absprache mit Pietro ändern.
+
 ## 2026-10-13 — Keine feste Schulstufe als Zielgruppe (Christof)
 
 Die Lernumgebung richtet sich nicht nur an Berufsfachschulen, die Zielgruppe

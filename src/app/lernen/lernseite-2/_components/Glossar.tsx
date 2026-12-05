@@ -214,7 +214,7 @@ export const GLOSSAR: Record<string, string> = {
   Freihandelsabkommen:
     "Verträge, die Zölle und Handelsschranken zwischen Staaten abbauen.",
   Naturalwirtschaft:
-    "Wirtschaft ohne Geld: Man tauscht Waren und Dienste direkt, statt zu kaufen und verkaufen.",
+    "Wirtschaft ohne Geld: Man tauscht Waren und Dienste direkt, statt zu kaufen und zu verkaufen.",
   Skriptorien:
     "Schreibstuben mittelalterlicher Klöster, in denen Mönche Bücher von Hand abschrieben.",
   Anamorphose:
@@ -441,9 +441,9 @@ export const GLOSSAR: Record<string, string> = {
   Tigris:
     "Grosser Fluss im heutigen Irak; Bagdad wurde an seinem Ufer gebaut.",
   Perceptron:
-    "Frühes lernendes Kunstneuron (1958, Frank Rosenblatt); Urahn der heutigen neuronalen Netze.",
+    "Frühes lernendes Kunstneuron (1957, Frank Rosenblatt); Urahn der heutigen neuronalen Netze.",
   Perceptrons:
-    "Frühes lernendes Kunstneuron (1958, Frank Rosenblatt); Urahn der heutigen neuronalen Netze.",
+    "Frühes lernendes Kunstneuron (1957, Frank Rosenblatt); Urahn der heutigen neuronalen Netze.",
 
   /* Antike — Orte, Personen und Begriffe, die ohne Geschichtsunterricht nichts
      sagen. Bewusst in Alltagssprache, ein Satz, kein Lexikonton. */
@@ -452,7 +452,7 @@ export const GLOSSAR: Record<string, string> = {
   Laurion:
     "Silberbergwerke südlich von Athen; aus diesem Silber wurden Athens Münzen geprägt. Gearbeitet haben dort vor allem Sklaven.",
   Themistokles:
-    "Athener Politiker (um 524–459 v. Chr.); setzte durch, dass Athen vom Silberfund eine Kriegsflotte baute statt das Geld zu verteilen.",
+    "Athener Politiker (um 524–459 v. Chr.); setzte durch, dass Athen vom Silberfund eine Kriegsflotte baute, statt das Geld zu verteilen.",
   /* Beugungsformen brauchen einen eigenen Eintrag: Gesucht wird auf
      Wortgrenze, «Solon» trifft in «Solons» darum nicht. */
   Solon:

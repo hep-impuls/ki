@@ -118,13 +118,24 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-05",
   },
   {
-    id: "VA-7dc30e",
+    id: "VA-d00d21",
     anker: "OpenAI Group PBC",
     url: "https://de.wikipedia.org/wiki/OpenAI",
     titel: "OpenAI (Wikipedia)",
     stelle:
-      "Umstrukturierung im Oktober 2025: «OpenAI Group PBC», die in «OpenAI Foundation» umbenannte Non-Profit hält 26 Prozent der Anteile. Microsoft ist grösster Einzelinvestor, aber nur nicht-stimmberechtigter Beobachter im Verwaltungsrat.",
-    geprueft: "2026-07-26",
+      "Umstrukturierung im Oktober 2025: «OpenAI Group PBC», die in «OpenAI Foundation» umbenannte Non-Profit hält 26 Prozent der Anteile. Microsoft ist grösster Einzelinvestor und hat «keinerlei Kontrollrechte».",
+    geprueft: "2026-12-05",
+  },
+  {
+    // Der Wikipedia-Artikel führt Microsoft noch als Beobachter ohne Stimme;
+    // den Sitz gab der Konzern am 10. Juli 2024 ab (geprüft 2026-12-05).
+    id: "VA-d00d21",
+    anker: "Beobachtersitz",
+    url: "https://techcrunch.com/2024/07/10/as-microsoft-leaves-its-observer-seat-openai-says-it-wont-have-any-more-observers/",
+    titel: "TechCrunch, 10. Juli 2024: Microsoft gibt den Beobachtersitz bei OpenAI ab (englisch)",
+    stelle:
+      "«While Microsoft has left the observer seat, the company still owns 49% of the for-profit OpenAI after investing nearly $13 billion.» Den Sitz hatte Microsoft nach der Entlassung und Rückkehr von Sam Altman Ende 2023 übernommen.",
+    geprueft: "2026-12-05",
   },
   {
     id: "VA-6068d8",
@@ -149,7 +160,7 @@ export const BELEGE: Beleg[] = [
    * «Themistokles», «Laurion»): Bei einer Überlappung gewinnt der Beleg, und
    * die Begriffserklärung im Hover wäre verdeckt. */
   {
-    id: "EP-d33896",
+    id: "EP-a6e85e",
     anker: "drehbar an Pflöcken befestigt waren",
     url: "https://de.wikipedia.org/wiki/Solon",
     titel: "Solon (Wikipedia)",
@@ -158,7 +169,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-07-29",
   },
   {
-    id: "EP-d33896",
+    id: "EP-a6e85e",
     anker: "nach ihrem Münzbild nannte",
     url: "https://de.wikipedia.org/wiki/Altgriechische_M%C3%BCnzen",
     titel: "Altgriechische Münzen (Wikipedia)",
@@ -167,7 +178,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-07-29",
   },
   {
-    id: "EP-d33896",
+    id: "EP-a6e85e",
     anker: "wollten die Athener den Überschuss unter sich aufteilen",
     url: "https://de.wikipedia.org/wiki/Perserkriege",
     titel: "Perserkriege (Wikipedia)",
@@ -332,7 +343,7 @@ export const BELEGE: Beleg[] = [
    * zweites Mal auf dieselbe Quelle verlinken. Der Achthundert-Jahre-Satz
    * kommt nur hier vor und war ohnehin unbelegt. */
   {
-    id: "PP-52d713",
+    id: "PP-522494",
     anker: "seit rund achthundert Jahren hatte kein Feind sie eingenommen",
     url: "https://de.wikipedia.org/wiki/Pl%C3%BCnderung_Roms_(410)",
     titel: "Plünderung Roms (410) (Wikipedia)",
@@ -345,7 +356,7 @@ export const BELEGE: Beleg[] = [
    * 537 belagerten die OSTgoten Rom, nicht die Westgoten von 410. Der Text
    * nannte vorher nur «Goten», was beide Völker verschmolz. */
   {
-    id: "EP-112f69",
+    id: "EP-9e1d0c",
     anker: "zerstörten sie die Wasserleitungen",
     url: "https://de.wikipedia.org/wiki/Wasserversorgung_im_R%C3%B6mischen_Reich",
     titel: "Wasserversorgung im Römischen Reich (Wikipedia)",
@@ -382,7 +393,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-05",
   },
   {
-    id: "EP-ba3edc",
+    id: "EP-eb4327",
     anker: "nur zu einer Geldbusse herab",
     url: "https://de.wikipedia.org/wiki/Sokrates",
     titel: "Sokrates (Wikipedia)",
@@ -400,7 +411,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-05",
   },
   {
-    id: "EP-b390cc",
+    id: "EP-9d10fe",
     anker: "beschlossen aufständische Bauern in Memmingen",
     url: "https://www.historisches-lexikon-bayerns.de/Lexikon/Zw%C3%B6lf_Artikel",
     titel: "Historisches Lexikon Bayerns: Zwölf Artikel",
@@ -496,7 +507,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-05",
   },
   {
-    id: "EP-53e8e4",
+    id: "EP-7b2472",
     anker: "letzten bemannten Mondlandung",
     url: "https://de.wikipedia.org/wiki/Apollo_17",
     titel: "Apollo 17 (Wikipedia)",
@@ -657,7 +668,7 @@ export const BELEGE: Beleg[] = [
    * eigene Anmerkungen an. Ohne diesen Schritt sieht es aus, als hätten die
    * zwei gemeinsam an einem Tisch gesessen. */
   {
-    id: "VA-282d51",
+    id: "VA-bf4fa3",
     anker: "ganz gebrauchsfähig wurde sie nie",
     url: "https://de.wikipedia.org/wiki/Staffelwalze",
     titel: "Staffelwalze (Wikipedia)",
@@ -666,7 +677,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-05",
   },
   {
-    id: "VA-282d51",
+    id: "VA-bf4fa3",
     anker: "Streitfragen künftig durch Rechnen zu entscheiden",
     url: "https://de.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz",
     titel: "Gottfried Wilhelm Leibniz (Wikipedia)",
@@ -675,7 +686,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-05",
   },
   {
-    id: "VA-282d51",
+    id: "VA-bf4fa3",
     anker: "hängte Anmerkungen an, doppelt so lang wie der Text selbst",
     url: "https://de.wikipedia.org/wiki/Ada_Lovelace",
     titel: "Ada Lovelace (Wikipedia)",
@@ -720,7 +731,7 @@ export const BELEGE: Beleg[] = [
    * im Lernset schon anderswo eingeführt («Wege der Orientierung», «Was ist
    * der Mensch?»), waren dort aber unbelegt. */
   {
-    id: "EP-bf8bae",
+    id: "EP-b4107d",
     anker: "ein Fluss erhält in Neuseeland eine Rechtspersönlichkeit",
     url: "https://de.wikipedia.org/wiki/Whanganui_River",
     titel: "Whanganui River (Wikipedia)",
@@ -729,7 +740,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-05",
   },
   {
-    id: "EP-bf8bae",
+    id: "EP-b4107d",
     anker: "selbst einen neuen Anfang zu machen",
     url: "https://de.wikipedia.org/wiki/Natalit%C3%A4t",
     titel: "Natalität (Wikipedia), zu Hannah Arendt",
@@ -738,7 +749,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-05",
   },
   {
-    id: "EP-bf8bae",
+    id: "EP-b4107d",
     // Bewusst englisch: Deguchi ist nicht ins Deutsche übersetzt, eine
     // deutschsprachige Darstellung der WE-turn gibt es nicht.
     //
@@ -1023,7 +1034,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-10",
   },
   {
-    id: "VA-04e5a4",
+    id: "VA-2c3a7d",
     anker: "Z3 des Berliner Ingenieurs Konrad Zuse von 1941",
     url: "https://de.wikipedia.org/wiki/Zuse_Z3",
     titel: "Zuse Z3 (Wikipedia)",
@@ -1150,7 +1161,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-10",
   },
   {
-    id: "VA-3986c2",
+    id: "VA-ebf1b8",
     anker: "das offene Stable Diffusion",
     url: "https://de.wikipedia.org/wiki/Stable_Diffusion",
     titel: "Stable Diffusion (Wikipedia)",
@@ -1159,7 +1170,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-10",
   },
   {
-    id: "VA-3986c2",
+    id: "VA-ebf1b8",
     anker: "sein System Sora vorstellte",
     url: "https://de.wikipedia.org/wiki/Sora_(k%C3%BCnstliche_Intelligenz)",
     titel: "Sora (Wikipedia)",
@@ -1168,7 +1179,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-10",
   },
   {
-    id: "VA-3986c2",
+    id: "VA-ebf1b8",
     anker: "Be My Eyes, eine App für blinde Menschen",
     url: "https://de.wikipedia.org/wiki/Be_My_Eyes",
     titel: "Be My Eyes (Wikipedia)",
@@ -1240,7 +1251,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-10",
   },
   {
-    id: "PP-4d58a4",
+    id: "PP-2b090e",
     anker: "die Stele des Hammurabi",
     url: "https://de.wikipedia.org/wiki/Codex_Hammurapi",
     titel: "Codex Hammurapi (Wikipedia)",
@@ -1249,7 +1260,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-10",
   },
   {
-    id: "PP-4d58a4",
+    id: "PP-2b090e",
     anker: "das Gilgamesch-Epos, das älteste grosse Erzählwerk",
     url: "https://de.wikipedia.org/wiki/Gilgamesch-Epos",
     titel: "Gilgamesch-Epos (Wikipedia)",
@@ -1269,7 +1280,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-10",
   },
   {
-    id: "PP-002f10",
+    id: "PP-af6b03",
     anker: "in Basel etwa ab dem 15. Jahrhundert",
     /* Nicht der Artikel «Basler Papiermühle» — das ist das heutige Museum.
        Der Gewerbekanal St. Alban-Teich ist der historische Ort. */
@@ -1280,7 +1291,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-10",
   },
   {
-    id: "PP-002f10",
+    id: "PP-af6b03",
     anker: "für eine einzige grosse Bibel brauchte es die Häute einer ganzen Herde",
     url: "https://de.wikipedia.org/wiki/Pergament",
     titel: "Pergament (Wikipedia)",
@@ -1694,7 +1705,7 @@ export const BELEGE: Beleg[] = [
 
   /* ── Zusammenbruch der Sowjetunion ───────────────────────────────────── */
   {
-    id: "PP-dea58d",
+    id: "PP-468d66",
     anker: "scheiterte in Moskau ein Putsch der alten Garde",
     url: "https://de.wikipedia.org/wiki/Zerfall_der_Sowjetunion",
     titel: "Zerfall der Sowjetunion (Wikipedia)",
@@ -1754,7 +1765,7 @@ export const BELEGE: Beleg[] = [
 
   /* ── Gewürz- und Seidenhandel ────────────────────────────────────────── */
   {
-    id: "PP-c9ffe5",
+    id: "PP-8c4b59",
     /* Ohne das Wort «Pest» im Anker: Das trägt den neuen Glossar-Hover und
        kommt im Block nur einmal vor. */
     anker: "1347 erreichte über die Handelswege",
@@ -1778,7 +1789,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-11",
   },
   {
-    id: "PP-0ca4a1",
+    id: "PP-7b63b7",
     /* Nicht «Hier arbeitete al-Chwarizmi»: «al-Chwarizmi» trägt den
        Glossar-Hover und kommt im Block nur dort frei vor. */
     anker: "der Algebra den Namen gab",
@@ -1789,7 +1800,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-11",
   },
   {
-    id: "PP-0ca4a1",
+    id: "PP-7b63b7",
     /* Ohne «die Mongolen» im Anker: Der Begriff trägt den Glossar-Hover und
        kommt im Block nur an dieser Stelle vor. */
     anker: "Bagdad 1258 eroberten",
@@ -1811,7 +1822,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-11",
   },
   {
-    id: "PP-1aae8d",
+    id: "PP-2d6b7e",
     anker: "In Bologna hatten sogar die Studenten das Sagen",
     url: "https://de.wikipedia.org/wiki/Universit%C3%A4t_Bologna",
     titel: "Universität Bologna (Wikipedia)",
@@ -1820,7 +1831,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-11",
   },
   {
-    id: "PP-1aae8d",
+    id: "PP-2d6b7e",
     anker: "ihre erste Universität 1460 in Basel",
     url: "https://de.wikipedia.org/wiki/Universit%C3%A4t_Basel",
     titel: "Universität Basel (Wikipedia)",
@@ -1853,11 +1864,13 @@ export const BELEGE: Beleg[] = [
   {
     id: "PP-122a06",
     anker: "China trat 2001 bei",
-    url: "https://de.wikipedia.org/wiki/China-Schock",
-    titel: "China-Schock (Wikipedia)",
+    // Bis 2026-12-05 stand hier der Artikel «China-Schock», den es in der
+    // deutschen Wikipedia nicht mehr gibt.
+    url: "https://de.wikipedia.org/wiki/Wirtschaft_der_Volksrepublik_China",
+    titel: "Wirtschaft der Volksrepublik China (Wikipedia)",
     stelle:
-      "«… nach dem Beitritt Chinas zur Welthandelsorganisation (WTO) im Dezember 2001.» Und zur Folge: «Der erste China-Schock entstand aus der Verbindung von Chinas WTO-Beitritt 2001, niedrigen Produktionskosten, einer rasch wachsenden Exportindustrie und der Öffnung westlicher Märkte.»",
-    geprueft: "2026-08-11",
+      "«Der Beitritt zur Welthandelsorganisation im Jahr 2001 beschleunigte die Integration Chinas in die Weltwirtschaft und trug zu einer Phase anhaltend hoher Wachstumsraten bei.»",
+    geprueft: "2026-12-05",
   },
   {
     id: "PP-122a06",
@@ -2385,7 +2398,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-16",
   },
   {
-    id: "PP-3a11c2",
+    id: "PP-052deb",
     anker: "65,7 Prozent",
     url: "https://www.srf.ch/radio-srf-3/50-jahre-frauenstimmrecht-15-fakten-zur-gleichstellung-in-der-schweiz",
     titel: "SRF, 29. Januar 2021: «15 Fakten zur Gleichstellung in der Schweiz»",
@@ -2394,7 +2407,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-16",
   },
   {
-    id: "PP-3a11c2",
+    id: "PP-052deb",
     anker: "Finnland lässt 1906",
     url: "https://de.wikipedia.org/wiki/Frauenwahlrecht",
     titel: "Frauenwahlrecht (Wikipedia)",
@@ -2403,7 +2416,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-16",
   },
   {
-    id: "PP-3a11c2",
+    id: "PP-052deb",
     anker: "Civil Rights Act",
     url: "https://de.wikipedia.org/wiki/Civil_Rights_Act_von_1964",
     titel: "Civil Rights Act von 1964 (Wikipedia)",
@@ -2412,7 +2425,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-16",
   },
   {
-    id: "PP-3a11c2",
+    id: "PP-052deb",
     anker: "Afrikanischen Jahr 1960",
     url: "https://de.wikipedia.org/wiki/Afrikanisches_Jahr",
     titel: "Afrikanisches Jahr (Wikipedia)",
@@ -2486,7 +2499,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-16",
   },
   {
-    id: "PP-31331c",
+    id: "PP-b8afb8",
     anker: "zwischen 290 und 282 v. Chr.",
     url: "https://de.wikipedia.org/wiki/Bibliothek_von_Alexandria",
     titel: "Bibliothek von Alexandria (Wikipedia)",
@@ -2495,7 +2508,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-16",
   },
   {
-    id: "PP-31331c",
+    id: "PP-b8afb8",
     anker: "400'000 bis 500'000 Rollen",
     url: "https://de.wikipedia.org/wiki/Bibliothek_von_Alexandria",
     titel: "Bibliothek von Alexandria (Wikipedia)",
@@ -2504,7 +2517,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-16",
   },
   {
-    id: "PP-31331c",
+    id: "PP-b8afb8",
     anker: "150 bis 180 Koranschulen",
     url: "https://de.wikipedia.org/wiki/Timbuktu",
     titel: "Timbuktu (Wikipedia)",
@@ -2513,7 +2526,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-16",
   },
   {
-    id: "PP-31331c",
+    id: "PP-b8afb8",
     anker: "Seit 1988",
     url: "https://de.wikipedia.org/wiki/Timbuktu",
     titel: "Timbuktu (Wikipedia)",
@@ -2675,7 +2688,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-17",
   },
   {
-    id: "PP-31331c",
+    id: "PP-b8afb8",
     anker: "vor dem Jahr 1100",
     url: "https://de.wikipedia.org/wiki/Timbuktu",
     titel: "Timbuktu (Wikipedia)",
@@ -2684,7 +2697,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-17",
   },
   {
-    id: "PP-31331c",
+    id: "PP-b8afb8",
     anker: "Leo Africanus",
     url: "https://tombouctoumanuscripts.uct.ac.za/overview/timbuktus-history",
     titel: "Tombouctou Manuscripts Project, Universität Kapstadt (englisch)",
@@ -2693,7 +2706,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-17",
   },
   {
-    id: "PP-31331c",
+    id: "PP-b8afb8",
     anker: "über 20'000 Manuskripte",
     url: "https://www.srf.ch/kultur/gesellschaft-religion/wahrer-thriller-wie-drei-bibliothekare-die-manuskripte-von-timbuktu-retteten",
     titel: "SRF, 23. Mai 2018: «Wie drei Bibliothekare die Manuskripte von Timbuktu retteten»",
@@ -2702,7 +2715,7 @@ export const BELEGE: Beleg[] = [
     geprueft: "2026-08-17",
   },
   {
-    id: "PP-31331c",
+    id: "PP-b8afb8",
     anker: "rund 350'000",
     url: "https://en.wikipedia.org/wiki/Timbuktu_Manuscripts",
     titel: "Timbuktu Manuscripts (Wikipedia, englisch)",

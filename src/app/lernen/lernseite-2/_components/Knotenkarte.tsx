@@ -50,7 +50,7 @@ const ANSICHTEN: { id: Ansicht; label: string; icon: string; hinweis: string }[]
     id: "weiter",
     label: "Weiterverfolgt",
     icon: "bookmark",
-    hinweis: "Inhalte, die alle am häufigsten weiterverfolgen möchten, dem könntest du nachgehen.",
+    hinweis: "Inhalte, die alle am häufigsten weiterverfolgen möchten, denen könntest du nachgehen.",
   },
   {
     id: "vertieft",
