@@ -11,6 +11,9 @@
  * und `node docs/belege-pruefen.js` meldet den Beleg als veraltet. Genau so ist
  * es gemeint, denn ein Beleg gilt für einen Wortlaut, nicht für ein Thema.
  *
+ * `stelle` nennt die Fundstelle in der Quelle, meist mit wörtlichem Zitat in
+ * « ». Ob es dort noch so steht, prüft `node docs/zitate-pruefen.js`.
+ *
  * `anker` ist die wörtliche Stelle im Text, an der der Link erscheint. Sie muss
  * im Block vorkommen und sollte so kurz wie möglich sein.
  *

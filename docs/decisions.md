@@ -10,6 +10,27 @@ Verzicht auf Features) — hier festhalten.
 
 ---
 
+## 2026-12-06 — Zitate der Belege lassen sich gegen die Quelle prüfen (Christof)
+
+`node docs/zitate-pruefen.js` holt jede Quelle aus `_data/belege.ts` neu und
+sucht die Zitate aus dem Feld `stelle` darin. `belege-pruefen.js` klärt weiter,
+ob ein Beleg noch am Text hängt, das neue Skript klärt, ob die Quelle noch sagt,
+was die Notiz zitiert. Anlass war der Kontrollgang vom 5.12., bei dem Wikipedia
+«Null» inzwischen 600 statt 500 n. Chr. nannte.
+
+Das Skript ist eine Lesehilfe und keine Schranke. Es endet immer mit Code 0,
+weil «leicht abweichend» und «offen» Aufträge zum Nachlesen sind. Eine
+umformulierte Quelle ist kein Fehler im Lernset. Stand beim ersten Lauf im Repo:
+271 Belege, 188 wörtlich, 6 über einen in der Stelle genannten Zweitartikel,
+37 leicht abweichend, 18 offen, 3 nicht abrufbar (zwei PDF, die Seite zu
+Timbuktu), 15 ohne Zitat, 4 Buchbelege.
+
+Nicht geprüft werden PDF, Buchbelege und Zweitquellen ausserhalb der deutschen
+Wikipedia. Der Zwischenspeicher liegt im Temp-Ordner des Systems, nicht im Repo.
+
+**Betroffen:** `docs/zitate-pruefen.js` (neu), Kopfkommentar in
+`src/app/lernen/lernseite-2/_data/belege.ts`.
+
 ## 2026-12-05 — Kontrollgang durch Lernseite 2, nur belegte Fehler korrigiert (Christof)
 
 **Vorgehen.** Zuerst gemeldet, erst nach Freigabe geändert. Korrigiert wurde
