@@ -435,6 +435,12 @@ Neben dem Traum vom künstlichen Wesen läuft eine zweite Linie, die des Rechnen
 **[VA-bf4fa3]** *(Bildgeschichte)*
 Der Gelehrte Gottfried Wilhelm Leibniz stellte 1673 der Royal Society eine Maschine für alle vier Grundrechenarten vor; ganz gebrauchsfähig wurde sie nie. Er träumte davon, Streitfragen künftig durch Rechnen zu entscheiden. Charles Babbage entwarf ab den 1830er-Jahren die «Analytical Engine», eine frei programmierbare Rechenmaschine, gebaut wurde sie zu seinen Lebzeiten nicht. Ada Lovelace übersetzte 1843 einen Aufsatz darüber und hängte Anmerkungen an, doppelt so lang wie der Text selbst. Darin führte sie vor, wie die Maschine die Bernoulli-Zahlen berechnen würde, und hielt fest, dass sie nichts von sich aus hervorbringt.
 
+> **Belegt** («ganz gebrauchsfähig wurde sie nie»): [Staffelwalze (Wikipedia)](https://de.wikipedia.org/wiki/Staffelwalze) — «Die erste Rechenmaschine nach dem Staffelwalzenprinzip entwickelte Gottfried Wilhelm Leibniz (1646–1716). Das Prinzip stellte er 1673 der Royal Society in London vor. Die daraus entwickelte Maschine war nahezu gebrauchsfähig, das heisst, auf ihr wurden einige Beispielaufgaben zur Funktionsprüfung gerechnet.» *(geprüft 2026-08-05)*
+
+> **Belegt** («Streitfragen künftig durch Rechnen zu entscheiden»): [Gottfried Wilhelm Leibniz (Wikipedia)](https://de.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz) — Leibniz wörtlich: «werden zwei Philosophen, die in einen Streit geraten, nicht anders argumentieren als zwei Rechenmeister. Es genügt, dass sie eine Feder in die Hand nehmen, sich vor ein Täfelchen setzen und zueinander sagen: ‹Calculemus!› (Rechnen wir!)» *(geprüft 2026-08-05)*
+
+> **Belegt** («hängte Anmerkungen an, doppelt so lang wie der Text selbst»): [Ada Lovelace (Wikipedia)](https://de.wikipedia.org/wiki/Ada_Lovelace) — «Das manifestierte sich 1843 in selbst hinzugefügten Notizen zu ihrer Übersetzung eines Artikels von Luigi Federico Menabrea über die Analytical Engine, die zweimal so lang waren wie der ursprüngliche Text. Sie legte in ihren Aufzeichnungen und in der Veröffentlichung auch ein konkretes Programm für die Maschine am Beispiel der Berechnung von Bernoulli-Zahlen vor.» *(geprüft 2026-08-05)*
+
 **[VA-803b94]** *(Vertiefung «Mehr lesen»)*
 Ein oft übersehener Beitrag von Leibniz ist das Zweiersystem, das er 1703 ausführlich beschrieb und das mit den Ziffern null und eins auskommt. Genau dieses Binärsystem bildet heute die Grundlage jedes Computers, seine eigene Rechenmaschine baute er allerdings dezimal, weil die Feinmechanik der Zeit nicht weiter reichte. Babbages Maschine sollte ihre Anweisungen von Lochkarten ablesen, eine Idee aus dem Weberhandwerk. Jacquards Webstuhl steuerte ab 1805 mit je einer Lochkarte pro Schuss die Musterung. Ada Lovelace war die Tochter des Dichters Lord Byron, der schon in der Entstehung von Frankenstein vorkommt. Ob ihre Bernoulli-Rechnung das erste Programm der Geschichte war, ist umstritten, denn Babbage selbst hatte Jahre zuvor Programmtabellen aufgeschrieben, ein Satz von 1837/38 ist erhalten. Lovelaces Leistung liegt ohnehin anderswo, im Blick über das Rechnen hinaus. Sie ahnte, dass eine solche Maschine eines Tages sogar Musik verarbeiten könnte, sofern man Töne in Zahlen fasst. Wie sehr das nachwirkt, zeigt ein später Gruss. 1980 wurde eine Programmiersprache nach Ada Lovelace benannt und ihre Normnummer MIL-STD-1815 nennt ihr Geburtsjahr.
 
@@ -456,6 +462,8 @@ Das Wort «Algorithmus» geht auf den Gelehrten al-Chwarizmi zurück, der um 820
 
 **[VA-2c3a7d]** *(Vertiefung «Mehr lesen»)*
 Ein greifbares Beispiel für den ausführbaren Algorithmus ist die Z3 des Berliner Ingenieurs Konrad Zuse von 1941, die als einer der ersten funktionsfähigen programmgesteuerten Rechner gilt. Sie arbeitete bereits mit dem Binärsystem und wurde über einen gelochten Streifen mit Befehlen versorgt. Der Name «Algorithmus» geht auf den Gelehrten al-Chwarizmi zurück, dessen Werk zugleich dem Wort «Algebra» seinen Namen gab. Turings gedankliches Modell von 1936 beschrieb eine Maschine mit einem endlosen Band, die durch einfache Schreib- und Leseschritte jedes berechenbare Problem lösen kann. Im Zweiten Weltkrieg half Turing dann, mit eigens gebauten Maschinen den deutschen Funkschlüssel Enigma zu knacken. So wurde aus einer reinen Denkfigur in wenigen Jahren eine wirklich arbeitende Maschine. Damit war die Grundlage gelegt, auf der jede spätere KI aufbaut.
+
+> **Belegt** («Z3 des Berliner Ingenieurs Konrad Zuse von 1941»): [Zuse Z3 (Wikipedia)](https://de.wikipedia.org/wiki/Zuse_Z3) — «Die Z3 war einer der ersten funktionsfähigen Digitalrechner weltweit und wurde am 12. Mai 1941 von Konrad Zuse in seiner Werkstatt in der Methfesselstraße 7 in Berlin-Kreuzberg vorgestellt.» Der Text sagte vorher «als erster funktionsfähiger programmgesteuerter Rechner»; die Quelle formuliert vorsichtiger, darum jetzt «einer der ersten». *(geprüft 2026-08-10)*
 
 ### Geburt der KI
 
@@ -629,6 +637,12 @@ Ab 2023 und 2024 wurden führende Systeme multimodal, verstanden also mehrere Ar
 **[VA-ebf1b8]** *(Vertiefung «Mehr lesen»)*
 Besonders sichtbar wurde die erzeugende Seite ab 2022, als Programme wie DALL·E, Midjourney und das offene Stable Diffusion aus einer blossen Textbeschreibung fertige Bilder malten. Kurz darauf folgte die Videoerzeugung, etwa als OpenAI 2024 sein System Sora vorstellte, das aus wenigen Sätzen kurze Filmszenen erzeugt. Umgekehrt kann eine multimodale KI auch Bestehendes deuten, also ein Foto beschreiben, eine Grafik erklären oder eine handschriftliche Notiz entziffern. Ein Beispiel dafür ist Be My Eyes, eine App für blinde Menschen: Seit 2023 beschreibt ein solches Modell dort Gegenstände, die die Handykamera aufnimmt. Grundlage ist, dass die Systeme Bild, Text und Ton in derselben inneren Sprache aus Zahlen darstellen. Dadurch lassen sich die verschiedenen Kanäle in einem einzigen Modell verbinden, statt für jede Aufgabe ein eigenes Programm zu brauchen.
 
+> **Belegt** («das offene Stable Diffusion»): [Stable Diffusion (Wikipedia)](https://de.wikipedia.org/wiki/Stable_Diffusion) — «Stable Diffusion ist ein Deep-Learning-Text-zu-Bild-Generator. Die Open-Source-Software wird hauptsächlich zur Generierung detaillierter Bilder auf der Grundlage von Textbeschreibungen verwendet.» Daher im Text «das offene»: Der Quelltext ist frei verfügbar, anders als bei DALL-E und Midjourney. *(geprüft 2026-08-10)*
+
+> **Belegt** («sein System Sora vorstellte»): [Sora (Wikipedia)](https://de.wikipedia.org/wiki/Sora_(k%C3%BCnstliche_Intelligenz)) — «Sora ist eine von OpenAI entwickelte und 2024 veröffentlichte generative künstliche Intelligenz, die auf die Erstellung von Videos aus Texteingaben spezialisiert ist. Das Modell akzeptiert Textbeschreibungen (Prompts) und generiert daraus kurze Videoclips in fotorealistischer Qualität.» *(geprüft 2026-08-10)*
+
+> **Belegt** («Be My Eyes, eine App für blinde Menschen»): [Be My Eyes (Wikipedia)](https://de.wikipedia.org/wiki/Be_My_Eyes) — «Be My Eyes ist eine Mobile App, die Blinden und sehbehinderten Menschen dabei helfen soll, Gegenstände zu erkennen und Situationen des Alltags zu meistern.» Zur Jahresangabe und zum Modell: «Im Jahr 2023 wurde eine Funktion in die App integriert, die dem Nutzer eine automatische Beschreibung von Gegenständen liefert. … Diese Beschreibung wird mit Hilfe von künstlicher Intelligenz in Form eines GPT-4 Sprachmodells erstellt.» *(geprüft 2026-08-10)*
+
 ### Bilder zur KI-Story
 
 **[VA-4cceaa]** *(Fliesstext)*
@@ -793,6 +807,10 @@ Die stärkste KI wird fast nur von grossen privaten Technologiekonzernen entwick
 **[VA-d00d21]** *(Fallbeispiel)*
 Microsoft steckte zwischen 2019 und 2023 rund 13 Milliarden Dollar in OpenAI, die Firma hinter ChatGPT, und blieb ihr grösster Einzelinvestor. Im Oktober 2025 baute sich OpenAI um: Der gewinnorientierte Teil heisst jetzt «OpenAI Group PBC», die gemeinnützige «OpenAI Foundation» hält 26 Prozent daran. Formal hat Microsoft keine Kontrollrechte, den Beobachtersitz im Verwaltungsrat gab der Konzern im Juli 2024 ab. Die Abhängigkeit bleibt trotzdem: Geld, Rechenzentren und Vertriebswege kommen zu einem grossen Teil von einem einzigen Konzern. So bündelt sich viel Macht bei wenigen Unternehmen. (Stand Mitte 2026)
 
+> **Belegt** («OpenAI Group PBC»): [OpenAI (Wikipedia)](https://de.wikipedia.org/wiki/OpenAI) — Umstrukturierung im Oktober 2025: «OpenAI Group PBC», die in «OpenAI Foundation» umbenannte Non-Profit hält 26 Prozent der Anteile. Microsoft ist grösster Einzelinvestor und hat «keinerlei Kontrollrechte». *(geprüft 2026-12-05)*
+
+> **Belegt** («Beobachtersitz»): [TechCrunch, 10. Juli 2024: Microsoft gibt den Beobachtersitz bei OpenAI ab (englisch)](https://techcrunch.com/2024/07/10/as-microsoft-leaves-its-observer-seat-openai-says-it-wont-have-any-more-observers/) — «While Microsoft has left the observer seat, the company still owns 49% of the for-profit OpenAI after investing nearly $13 billion.» Den Sitz hatte Microsoft nach der Entlassung und Rückkehr von Sam Altman Ende 2023 übernommen. *(geprüft 2026-12-05)*
+
 ### Zugang
 
 **[VA-e5b5c3]** *(Kartentext)*
@@ -942,6 +960,8 @@ Rom wird 410 geplündert, 476 endet das weströmische Reich. Für die Zeitgenoss
 **[PP-522494]** *(Vertiefung «Mehr lesen»)*
 Rom galt als die ewige Stadt, seit rund achthundert Jahren hatte kein Feind sie eingenommen, dann plünderten 410 die Westgoten unter Alarich drei Tage lang in ihren Strassen. Die Nachricht lief durch das ganze Reich, der Gelehrte Hieronymus schrieb aus Bethlehem, eingenommen sei die Stadt, die zuvor die ganze Welt besiegt hatte. Der eigentliche Schlusspunkt kam leise: 476 setzte der Heerführer Odoaker den letzten weströmischen Kaiser ab, einen Jungen namens Romulus Augustulus, und schickte die Kaiserinsignien nach Konstantinopel. Viele Menschen merkten zunächst kaum einen Unterschied, doch über die Jahrzehnte zerfielen Strassen, Wasserleitungen und Verwaltung, Städte schrumpften, Wissen ging verloren. Der Fall Roms zeigt, dass grosse Ordnungen selten mit einem Knall enden, sondern in einem langen Ausfransen, das die Menschen erst im Rückblick als Epochenbruch erkennen.
 
+> **Belegt** («seit rund achthundert Jahren hatte kein Feind sie eingenommen»): [Plünderung Roms (410) (Wikipedia)](https://de.wikipedia.org/wiki/Pl%C3%BCnderung_Roms_(410)) — «Dies war die erste Einnahme Roms seit dem Einfall der Kelten rund 800 Jahre zuvor.» Die Plünderung selbst datiert der Artikel auf den 24. bis 27. August 410. Dort steht auch das Hieronymus-Zitat aus Brief 127,12, dem der Schlusssatz dieses Blocks folgt. *(geprüft 2026-08-05)*
+
 **[PP-17da5c]** *(Verunsicherungs-Stopp)*
 Mit Rom fällt für die Zeitgenossen die Ordnung der Welt. In den Epochen unten zeigt «Zerbrechen der Ordnung», wie Augustinus den Halt vom äusseren Reich nach innen verlegt: Glaube, Gewissen, Erinnerung.
 
@@ -1024,6 +1044,8 @@ Der Ostblock zerfällt, der Kalte Krieg endet. Im selben Jahr geht die erste Web
 **[PP-468d66]** *(Vertiefung «Mehr lesen»)*
 Jahrzehntelang war die Welt in zwei bewaffnete Lager geteilt, mit Zehntausenden Atomsprengköpfen, geteilten Städten und Stellvertreterkriegen. Dann reformierte Michail Gorbatschow die Sowjetunion mit «Glasnost» und «Perestroika», also Offenheit und Umbau, und löste damit mehr aus, als er wollte. Im November 1989 genügte eine missverständliche Pressekonferenz in Ost-Berlin und noch in derselben Nacht tanzten Menschen auf der Mauer, die 28 Jahre lang eine tödliche Grenze gewesen war. Zwei Jahre später scheiterte in Moskau ein Putsch der alten Garde, die Teilrepubliken erklärten sich unabhängig und am 25. Dezember 1991 wurde die rote Fahne über dem Kreml eingeholt. Eine Supermacht verschwand ohne Krieg, einfach durch Auflösung, das hatte kaum jemand für möglich gehalten. Wer damals jung war, erlebte, wie schnell eine scheinbar ewige Weltordnung enden kann.
 
+> **Belegt** («scheiterte in Moskau ein Putsch der alten Garde»): [Zerfall der Sowjetunion (Wikipedia)](https://de.wikipedia.org/wiki/Zerfall_der_Sowjetunion) — «Deren Zerfall in fünfzehn unabhängige Staaten begann mit der Unabhängigkeitserklärung Litauens am 11. März 1990, beschleunigte sich nach dem gescheiterten Augustputsch in Moskau 1991 und endete am 8. Dezember 1991 mit den Belowescher Vereinbarungen.» Zum Datum im Text: «Nach dem Rücktritt des letzten Präsidenten der UdSSR Michail Gorbatschow am 25. Dezember 1991 endete ihre Existenz am 26. Dezember.» *(geprüft 2026-08-11)*
+
 ### Der Pflug
 
 **[PP-070b05]** *(Kartentext)*
@@ -1060,6 +1082,10 @@ In Mesopotamien entsteht die Schrift, zuerst für Buchhaltung und Vorräte. Geda
 **[PP-2b090e]** *(Vertiefung «Mehr lesen»)*
 Am Anfang standen Zählsteine und Ritzzeichen, mit denen Tempelverwalter in Uruk festhielten, wer wie viel Gerste oder wie viele Schafe abgeliefert hatte. Aus den Bildzeichen wurde die Keilschrift, in feuchten Ton gedrückt, und mit ihr entstand ein neuer Beruf, der Schreiber, der seine Kunst in jahrelanger Schule lernte und damit zu einer kleinen Elite gehörte. Bald speicherte die Schrift nicht mehr nur Vorräte, sondern Verträge, Gesetze wie die Stele des Hammurabi und Geschichten wie das Gilgamesch-Epos, das älteste grosse Erzählwerk der Menschheit. Interessant ist, dass schon damals gewarnt wurde: Platon überliefert die Sorge, wer schreibe, verlasse sich auf tote Zeichen und übe sein Gedächtnis nicht mehr. Die Klage klingt vertraut, sie begleitet seither jede Technik, die dem Kopf Arbeit abnimmt, vom Taschenrechner bis zur KI.
 
+> **Belegt** («die Stele des Hammurabi»): [Codex Hammurapi (Wikipedia)](https://de.wikipedia.org/wiki/Codex_Hammurapi) — «Als Codex Hammurapi … bezeichnet man eine babylonische Sammlung von Rechtssprüchen aus dem 18. Jahrhundert v. Chr. Sie gilt zugleich als eines der wichtigsten und bekanntesten literarischen Werke des antiken Mesopotamiens und als bedeutende Quelle keilschriftlich überlieferter Rechtsordnungen.» *(geprüft 2026-08-10)*
+
+> **Belegt** («das Gilgamesch-Epos, das älteste grosse Erzählwerk»): [Gilgamesch-Epos (Wikipedia)](https://de.wikipedia.org/wiki/Gilgamesch-Epos) — «Das Gilgamesch-Epos … ist der Inhalt einer Gruppe literarischer Werke, die vor allem aus dem babylonischen Raum stammt und eine der ältesten überlieferten, schriftlich fixierten Dichtungen enthält.» Die Quelle sagt «eine der ältesten», nicht «das älteste»; im Text steht darum «das älteste grosse Erzählwerk», bezogen auf den Umfang. *(geprüft 2026-08-10)*
+
 ### Papyrus und Papier
 
 **[PP-e4db8c]** *(Kartentext)*
@@ -1069,6 +1095,10 @@ In Ägypten wird aus Schilf Papyrus (~3000 v. Chr.), in China erfindet Cai Lun d
 
 **[PP-af6b03]** *(Vertiefung «Mehr lesen»)*
 Der Beamte Cai Lun am chinesischen Kaiserhof soll Rinde, Hanf, Lumpen und alte Fischernetze zerstampft und daraus einen glatten, billigen Beschreibstoff geschöpft haben. China hütete das Verfahren lange, der Überlieferung nach gelangte es nach einer verlorenen Schlacht im Jahr 751 mit gefangenen Papiermachern nach Samarkand und von dort in die islamische Welt. In Europa schrieb man derweil auf Pergament aus Tierhaut, für eine einzige grosse Bibel brauchte es die Häute einer ganzen Herde, Bücher waren entsprechend Schätze. Erst ab dem Spätmittelalter klapperten auch hier Papiermühlen, in Basel etwa ab dem 15. Jahrhundert, und der Preis des geschriebenen Worts sank Stufe um Stufe. Jede dieser Stufen entschied mit, wer sich Wissen leisten konnte. Billiges Speichermaterial war die stille Voraussetzung jeder Medienrevolution, vom Papier bis zu den Datenspeichern der Gegenwart.
+
+> **Belegt** («in Basel etwa ab dem 15. Jahrhundert»): [St. Alban-Teich, Basel (Wikipedia)](https://de.wikipedia.org/wiki/St._Alban-Teich) — «Während des Basler Konzils (1431–1448) wurde für den intensiven Brief- und Schriftenverkehr mit zehn bereits vorhandenen Mühlen am St. Alban-Teich eine hochqualitative Papierproduktion aufgebaut, die das spätestens ab 1468 in Basel belegte Buchdruckgewerbe weiternutzen konnte.» *(geprüft 2026-08-10)*
+
+> **Belegt** («für eine einzige grosse Bibel brauchte es die Häute einer ganzen Herde»): [Pergament (Wikipedia)](https://de.wikipedia.org/wiki/Pergament) — «Pergament ist eine nicht gegerbte, nur leicht bearbeitete Tierhaut, die seit dem Altertum unter anderem als Beschreibstoff verwendet wird. Pergament ist damit ein Vorläufer des Papiers und wird meist aus Häuten von Kälbern, Ziegen oder Schafen hergestellt.» *(geprüft 2026-08-10)*
 
 ### Kompass und Schiesspulver
 
@@ -1238,6 +1268,14 @@ Neuseeland führt 1893 als erstes das allgemeine Frauenwahlrecht ein, Land um La
 **[PP-052deb]** *(Vertiefung «Mehr lesen»)*
 Finnland lässt 1906 als erstes Land Europas Frauen wählen und auch gewählt werden. In der Schweiz, einem der letzten Länder Europas, sagen die stimmberechtigten Männer am 7. Februar 1971 mit 65,7 Prozent Ja. In Appenzell Innerrhoden führt erst 1991 ein Bundesgerichtsentscheid das Frauenstimmrecht ein, gegen den Mehrheitsentscheid der Landsgemeinde vom April 1990. Im selben Jahrhundert kämpfen andere um volle Zugehörigkeit, der Civil Rights Act verbietet 1964 in den USA die Diskriminierung nach Hautfarbe, Religion, Geschlecht und Herkunft. Im Afrikanischen Jahr 1960 werden achtzehn Kolonien unabhängig. Der Bogen zur Landsgemeinde von Glarus im Kant-Fallbeispiel liegt nahe, wo die Grenze des Mitentscheidens verläuft, wird gesetzt und bleibt verhandelbar.
 
+> **Belegt** («65,7 Prozent»): [SRF, 29. Januar 2021: «15 Fakten zur Gleichstellung in der Schweiz»](https://www.srf.ch/radio-srf-3/50-jahre-frauenstimmrecht-15-fakten-zur-gleichstellung-in-der-schweiz) — «Am 7. Februar 1971 stimmten die Schweizer Männer an der Urne mit 65,7 Prozent einer Verfassungsänderung zu», die Schweiz als eines der letzten Länder Europas. Und «1991 im Kanton Appenzell Innerrhoden per Bundesgerichtsentscheid das Frauenstimmrecht eingeführt. Dies entgegen einem Mehrheitsentscheid der Männer an der Landsgemeinde im April 1990.» *(geprüft 2026-08-16)*
+
+> **Belegt** («Finnland lässt 1906»): [Frauenwahlrecht (Wikipedia)](https://de.wikipedia.org/wiki/Frauenwahlrecht) — Finnland war 1906 das erste Land Europas, in dem Frauen wählen durften und auch tatsächlich ins Parlament gewählt wurden. *(geprüft 2026-08-16)*
+
+> **Belegt** («Civil Rights Act»): [Civil Rights Act von 1964 (Wikipedia)](https://de.wikipedia.org/wiki/Civil_Rights_Act_von_1964) — Das Gesetz verbietet «Diskriminierung aufgrund von Rasse, Hautfarbe, Religion, Geschlecht oder nationaler Herkunft», unterzeichnet am 2. Juli 1964 nach den Protesten der Bürgerrechtsbewegung. *(geprüft 2026-08-16)*
+
+> **Belegt** («Afrikanischen Jahr 1960»): [Afrikanisches Jahr (Wikipedia)](https://de.wikipedia.org/wiki/Afrikanisches_Jahr) — 1960 erlangten 18 Kolonien in Afrika die Unabhängigkeit (14 französische, 2 britische, 1 belgische, 1 italienische); weil sich die beiden Somaliland-Gebiete sofort vereinigten, ist oft von 17 neuen Staaten die Rede. Darum heisst 1960 das «Afrikanische Jahr». *(geprüft 2026-08-16)*
+
 **[PP-3c741b]** *(Verunsicherungs-Stopp)*
 Bis 1971 war die Hälfte der Schweizer Bevölkerung vom eidgenössischen Entscheiden ausgeschlossen und den meisten galt das als selbstverständlich. Verunsichernd ist im Rückblick weniger der Wandel als die Frage, welcher heutige Ausschluss uns einmal genauso unverständlich sein wird.
 
@@ -1313,7 +1351,7 @@ Eratosthenes leitete die berühmte Bibliothek von Alexandria und trug den Spitzn
 **[PP-e898ee]** *(Kartentext)*
 Indische Gelehrte machen die Null zur Zahl und schaffen das Stellenwertsystem, unsere heutigen Ziffern. Rechnen wird einfach genug für alle.
 
-> **Belegt** («Indische Gelehrte machen die Null zur Zahl»): [Null (Wikipedia), Abschnitt «Indien und Südostasien»](https://de.wikipedia.org/wiki/Null) — «Vermutlich beeinflusst durch das babylonische Sexagesimalsystem sowie durch Astronomie und Kalenderrechnung entstand zwischen 300 v. Chr. und 500 n. Chr. in Indien das dezimale Stellenwertsystem mit 0 und Zahlzeichen für 1, …, 9.» Der Abschnitt belegt auch das Wort «shunya» für die Null «spätestens seit dem 5.» Jahrhundert. *(geprüft 2026-08-11)*
+> **Belegt** («Indische Gelehrte machen die Null zur Zahl»): [Null (Wikipedia), Abschnitt «Indien und Südostasien»](https://de.wikipedia.org/wiki/Null) — «Vermutlich beeinflusst durch das babylonische Sexagesimalsystem sowie durch Astronomie und Kalenderrechnung entstand zwischen 300 v. Chr. und 600 n. Chr. in Indien das dezimale Stellenwertsystem mit 0 und Zahlzeichen für 1, …, 9.» Der Abschnitt belegt auch das Wort «shunya» für die Null «spätestens seit dem 5.» Jahrhundert. *(geprüft 2026-12-05)*
 
 **[PP-3a1b29]** *(Vertiefung «Mehr lesen»)*
 Der indische Gelehrte Brahmagupta beschrieb im Jahr 628 Regeln, wie man mit der Null rechnet. Damit war das Nichts zur vollwertigen Zahl geworden, eine Idee, auf die weder die Griechen noch die Römer gekommen waren. Wie stark sie ist, zeigt ein Vergleich: Die Jahreszahl 1888 braucht in römischer Schreibweise dreizehn Zeichen, im Stellenwertsystem vier. Mit römischen Zahlen konnte kaum jemand schriftlich multiplizieren, man schob Steinchen auf Rechenbrettern; mit den neuen Ziffern genügten Feder und Papier. Der Kaufmannssohn Leonardo Fibonacci lernte das System im Mittelmeerhandel kennen und warb 1202 in seinem «Liber Abaci» dafür. Es dauerte trotzdem Jahrhunderte. Florenz etwa verbot die neuen Ziffern zeitweise in Kontobüchern, weil man Fälschungen fürchtete. Am Ende setzte sich die Schreibweise durch, mit der heute alle Welt rechnet und ohne die kein Computer Daten in Nullen und Einsen speichern würde.
@@ -1390,6 +1428,8 @@ Karawanen und Schiffe verbinden China, Indien, Arabien und Europa: Seide, Pfeffe
 **[PP-8c4b59]** *(Vertiefung «Mehr lesen»)*
 Kaum ein Händler reiste je die ganze Strecke von China ans Mittelmeer. Die Waren wanderten in Etappen und wechselten in Oasenstädten wie Samarkand von Karawane zu Karawane. Unterwegs vervielfachte sich der Preis, in Rom klagte der Gelehrte Plinius, wie viel Gold das Reich Jahr für Jahr für Seide, Pfeffer und Weihrauch nach Osten abfliessen lasse. Wie kostbar Gewürze waren, zeigt das Jahr 408, als die Westgoten von Rom neben Gold und Silber auch dreitausend Pfund Pfeffer als Tribut verlangten. China hütete das Geheimnis der Seide über Jahrhunderte, der Legende nach schmuggelten schliesslich Mönche Seidenraupeneier in hohlen Wanderstäben nach Byzanz. Doch die Routen transportierten nicht nur kostbare Waren, 1347 erreichte über die Handelswege auch die Pest Europa und tötete binnen weniger Jahre einen grossen Teil der Bevölkerung. Vernetzung bringt Reichtum und Risiko in einem, diese Erfahrung ist viel älter als unsere Zeit.
 
+> **Belegt** («1347 erreichte über die Handelswege»): [Seidenstrasse (Wikipedia)](https://de.wikipedia.org/wiki/Seidenstra%C3%9Fe) — «Das in Europa wohl bekannteste und folgenreichste Beispiel für die Verbreitung von Krankheiten entlang der Seidenstrasse ist die Ausbreitung der Pest im 14. Jahrhundert. … Durch diesen regen Austausch wurden auch Pestbakterien, die vor allem in wild lebenden Nagetierpopulationen Asiens vorkommen, nach Europa gebracht.» Die Quelle datiert die Welle ins 14. Jahrhundert; 1347 ist das übliche Jahr ihrer Ankunft in Europa. *(geprüft 2026-08-11)*
+
 ### Das Haus der Weisheit
 
 **[PP-08e272]** *(Kartentext)*
@@ -1400,6 +1440,10 @@ Im Bagdader «Haus der Weisheit» übersetzen, sammeln und erweitern Gelehrte da
 **[PP-7b63b7]** *(Vertiefung «Mehr lesen»)*
 Bagdad war um das Jahr 800 eine der grössten und reichsten Städte der Welt und seine Kalifen sammelten Bücher mit demselben Ehrgeiz wie Gold. Gesandte reisten bis nach Byzanz, um griechische Handschriften zu holen, und berühmte Übersetzer sollen für ihre Arbeit mit dem Gewicht der Bücher in Gold entlohnt worden sein. Hier arbeitete al-Chwarizmi, dessen Lehrbuch über das «al-dschabr» genannte Umformen von Gleichungen der Algebra den Namen gab, und aus seinem eigenen Namen wurde später das Wort «Algorithmus». Möglich machte den Betrieb auch das Papier, das über Samarkand in die Stadt gekommen war und Bücher erschwinglich machte. Als die Mongolen Bagdad 1258 eroberten, sollen die hineingeworfenen Bücher den Tigris dunkel gefärbt haben, so erzählten es die Chronisten. Wissenszentren sind kostbar und verletzlich zugleich, beides gehört zu ihrer Geschichte.
 
+> **Belegt** («der Algebra den Namen gab»): [Al-Chwarizmi (Wikipedia)](https://de.wikipedia.org/wiki/Al-Chwarizmi) — «Chwarizmi, der vor allem als einer der Begründer der Algebra bekannt ist, gilt als einer der bedeutendsten Mathematiker.» Und zur zweiten Behauptung des Satzes: «Von seinem Namen leitet sich der Begriff Algorithmus ab.» *(geprüft 2026-08-11)*
+
+> **Belegt** («Bagdad 1258 eroberten»): [Eroberung von Bagdad (Wikipedia)](https://de.wikipedia.org/wiki/Eroberung_von_Bagdad) — «Die mongolische Eroberung Bagdads fand am 10. Februar 1258 statt. Die Mongolen unter Hülegü eroberten und zerstörten die Hauptstadt der abbasidischen Kalifen.» Die Tigris-Erzählung führt der Text selbst als Chronisten-Bericht, nicht als Tatsache. *(geprüft 2026-08-11)*
+
 ### Die Universität
 
 **[PP-d94a91]** *(Kartentext)*
@@ -1409,6 +1453,10 @@ In Bologna, Paris und Oxford entsteht eine neue Praxis: gemeinsames, geregeltes 
 
 **[PP-2d6b7e]** *(Vertiefung «Mehr lesen»)*
 Das Wort «universitas» bezeichnete ursprünglich keine Gebäude, sondern eine Genossenschaft. Lehrende und Lernende schlossen sich zusammen wie Handwerker in einer Zunft. Die Parallele war ernst gemeint, wer fertig war, wurde «Magister», also Meister, so wie in der Werkstatt auf den Lehrling der Geselle und der Meister folgte. In Bologna hatten sogar die Studenten das Sagen, sie stellten die Professoren an und belegten sie mit Bussen, wenn eine Vorlesung zu spät begann oder der Stoff nicht durchgenommen war. Kaiser und Päpste gewährten den Universitäten eigene Rechte, und weil überall auf Latein gelehrt wurde, zogen Studenten quer durch Europa von Schule zu Schule. Die Schweiz bekam ihre erste Universität 1460 in Basel. Dass Wissen dort entsteht, wo man fragt, streitet und prüft, ist seither die Grundidee geblieben, egal wie sehr sich die Werkzeuge ändern.
+
+> **Belegt** («In Bologna hatten sogar die Studenten das Sagen»): [Universität Bologna (Wikipedia)](https://de.wikipedia.org/wiki/Universit%C3%A4t_Bologna) — «Um 1350 begann die Stadt auch, die Professoren zu besolden. Davor waren sie von den Studenten bezahlt worden.» Der Artikel beschreibt die frühe Universität als Zusammenschluss der Studentenschaft mit eigener Gerichtsbarkeit. *(geprüft 2026-08-11)*
+
+> **Belegt** («ihre erste Universität 1460 in Basel»): [Universität Basel (Wikipedia)](https://de.wikipedia.org/wiki/Universit%C3%A4t_Basel) — «Die Universität Basel … wurde im Jahr 1460 gegründet und ist somit die älteste Universität der Schweiz.» *(geprüft 2026-08-11)*
 
 ### Kaffeehaus-Öffentlichkeit
 
@@ -1432,7 +1480,7 @@ Den Anstoss gab ein amerikanischer Spediteur. Malcom McLean liess 1956 erstmals 
 
 > **Belegt** («die Welthandelsorganisation entstand 1995»): [Welthandelsorganisation (Wikipedia)](https://de.wikipedia.org/wiki/Welthandelsorganisation) — «Die Welthandelsorganisation … ist eine internationale Organisation mit Sitz in Genf, die sich mit der Regelung von Handels- und Wirtschaftsbeziehungen beschäftigt.» Gegründet wurde sie im April 1994, und: «Januar 1995 nahm sie ihre Arbeit in Genf auf.» Das «entstand 1995» im Text meint diese Arbeitsaufnahme. *(geprüft 2026-08-11)*
 
-> **Belegt** («China trat 2001 bei»): [China-Schock (Wikipedia)](https://de.wikipedia.org/wiki/China-Schock) — «… nach dem Beitritt Chinas zur Welthandelsorganisation (WTO) im Dezember 2001.» Und zur Folge: «Der erste China-Schock entstand aus der Verbindung von Chinas WTO-Beitritt 2001, niedrigen Produktionskosten, einer rasch wachsenden Exportindustrie und der Öffnung westlicher Märkte.» *(geprüft 2026-08-11)*
+> **Belegt** («China trat 2001 bei»): [Wirtschaft der Volksrepublik China (Wikipedia)](https://de.wikipedia.org/wiki/Wirtschaft_der_Volksrepublik_China) — «Der Beitritt zur Welthandelsorganisation im Jahr 2001 beschleunigte die Integration Chinas in die Weltwirtschaft und trug zu einer Phase anhaltend hoher Wachstumsraten bei.» *(geprüft 2026-12-05)*
 
 > **Belegt** («quer stehendes Containerschiff im Suezkanal»): [Ever Given (Wikipedia)](https://de.wikipedia.org/wiki/Ever_Given) — Die Ever Given wurde bekannt, als sie «am 23. März 2021 im Suezkanal bei starkem Wind an einer Uferböschung des Kanals auf Grund lief, sich schräg stellte und dadurch die Schifffahrtsrinne des Kanals sechs Tage lang blockierte.» *(geprüft 2026-08-11)*
 
@@ -1463,6 +1511,22 @@ Wissen sammeln, ordnen und weitergeben ist eine Praxis, die in Afrika lange vor 
 
 **[PP-b8afb8]** *(Vertiefung «Mehr lesen»)*
 Ptolemaios I. errichtete die Bibliothek von Alexandria vermutlich zwischen 290 und 282 v. Chr. und sie sollte alle Wissensgebiete umfassen; moderne Schätzungen sprechen von 400'000 bis 500'000 Rollen, umstritten sind diese Zahlen bis heute. Timbuktu wurde vor dem Jahr 1100 an einer Wasserstelle gegründet, der Aufschwung kam mit dem Handel im 14. und 15. Jahrhundert und unter der Herrschaft der Songhai lebten 15'000 bis 25'000 Menschen in der Stadt. An der Sankoré-Moschee stand «eine Madrasa, vergleichbar einer mittelalterlichen Universität», dazu kamen 150 bis 180 Koranschulen. Eigene Bibliotheken galten als Zeichen der Gelehrtenelite, Familien bewahrten die Bände über Jahrhunderte zu Hause auf und der Buchhandel blühte, Leo Africanus rühmte ihn nach seinem Besuch Anfang des 16. Jahrhunderts. Die Handschriften reichen vom späten 13. bis ins 20. Jahrhundert und handeln von Astronomie, Medizin, Recht und Poesie. Als 2012 Islamisten die Stadt besetzten, schmuggelten Bibliothekare die über 20'000 Manuskripte des Ahmed-Baba-Zentrums und zigtausende aus Privatbibliotheken nach Bamako, rund 350'000 wurden in Sicherheit gebracht. Seit 1988 gehört die Stadt zum UNESCO-Welterbe. Der Traum, alles Wissen an einem Ort zu haben, ist also alt und er lebt in den Datensammlungen weiter, aus denen eine KI heute lernt.
+
+> **Belegt** («zwischen 290 und 282 v. Chr.»): [Bibliothek von Alexandria (Wikipedia)](https://de.wikipedia.org/wiki/Bibliothek_von_Alexandria) — Ptolemaios I. liess die Bibliothek «vermutlich zwischen 290 und 282 v. Chr.» errichten. *(geprüft 2026-08-16)*
+
+> **Belegt** («400'000 bis 500'000 Rollen»): [Bibliothek von Alexandria (Wikipedia)](https://de.wikipedia.org/wiki/Bibliothek_von_Alexandria) — Moderne Schätzungen des Bestands reichen von 400'000 bis 500'000 Rollen; die überlieferten Zahlen sind in der Forschung umstritten. Darum steht die Einschränkung im Text. *(geprüft 2026-08-16)*
+
+> **Belegt** («150 bis 180 Koranschulen»): [Timbuktu (Wikipedia)](https://de.wikipedia.org/wiki/Timbuktu) — Neben der Madrasa an der Sankoré-Moschee gab es in der Stadt «150 bis 180 Koranschulen». Die Blütezeit fällt in die Herrschaft der Songhai. Eine Gesamtzahl der erhaltenen Handschriften nennt der Artikel nicht, darum steht im Text keine. *(geprüft 2026-08-16)*
+
+> **Belegt** («Seit 1988»): [Timbuktu (Wikipedia)](https://de.wikipedia.org/wiki/Timbuktu) — Timbuktu gehört seit 1988 zum UNESCO-Welterbe. *(geprüft 2026-08-16)*
+
+> **Belegt** («vor dem Jahr 1100»): [Timbuktu (Wikipedia)](https://de.wikipedia.org/wiki/Timbuktu) — Gründung «vor dem Jahr 1100 n. Chr.» an einer Wasserstelle; unter der Herrschaft der Songhai hatte die Stadt «geschätzte 15.000 bis 25.000 Einwohner». Der Aufschwung kam mit dem Handel im 14. und 15. Jahrhundert. *(geprüft 2026-08-17)*
+
+> **Belegt** («Leo Africanus»): [Tombouctou Manuscripts Project, Universität Kapstadt (englisch)](https://tombouctoumanuscripts.uct.ac.za/overview/timbuktus-history) — Das Forschungsprojekt hält fest, Leo Africanus habe bei seinem Besuch Anfang des 16. Jahrhunderts ein glänzendes Bild des Buchhandels gezeichnet («a glowing account of the book trade»), und eigene Bibliotheken seien ein Kennzeichen der Gelehrtenelite gewesen. Eine deutschsprachige freie Quelle mit dieser Aussage haben wir nicht gefunden. *(geprüft 2026-08-17)*
+
+> **Belegt** («über 20'000 Manuskripte»): [SRF, 23. Mai 2018: «Wie drei Bibliothekare die Manuskripte von Timbuktu retteten»](https://www.srf.ch/kultur/gesellschaft-religion/wahrer-thriller-wie-drei-bibliothekare-die-manuskripte-von-timbuktu-retteten) — Im Ahmed-Baba-Zentrum lagerten «über 20'000 Manuskripte», dazu kamen «zigtausende weitere aus privaten Bibliotheken». Als Islamisten die Stadt besetzten, schafften Bibliothekare die Bestände in Metallkisten heimlich nach Bamako. *(geprüft 2026-08-17)*
+
+> **Belegt** («rund 350'000»): [Timbuktu Manuscripts (Wikipedia, englisch)](https://en.wikipedia.org/wiki/Timbuktu_Manuscripts) — «Some 350,000 manuscripts were transported to safety» (2012/2013). Die Handschriften wurden über Jahrhunderte in Privathäusern bewahrt («preserved in the homes of Timbuktu locals»), datieren «between the late 13th and the early 20th centuries» und behandeln unter anderem Medizin, Astronomie, Recht, Philosophie und Poesie. Einen deutschen Artikel gab es bei der Prüfung nicht. *(geprüft 2026-08-17)*
 
 ### Selbstbestimmte Liebe
 
@@ -1552,8 +1616,8 @@ Der Tod des Sokrates zeigt die Verunsicherung der Antike in einem einzigen Bild,
 **[EP-c6a28b]** *(Kartentext)*
 Noch im Sterben unterrichtet Sokrates weiter. Mit der einen Hand greift er nach dem Becher, mit der anderen hebt er den Finger nach oben, zu dem, was grösser ist als der eigene Tod, das Argument, die Wahrheit. Selbst die Hinrichtung wird zur letzten philosophischen Lektion.
 
-**[EP-a6ca7a]** *(Kartentext)*
-Fast beiläufig, ohne hinzusehen, greift Sokrates nach dem Schierlingsbecher. Der Vollstrecker im roten Gewand wendet das Gesicht ab und fasst sich an den Kopf. Er kann nicht mit ansehen, was er tun muss. Der Kontrast macht die Fassung des Verurteilten umso grösser.
+**[EP-947a4a]** *(Kartentext)*
+Fast beiläufig, ohne hinzusehen, greift Sokrates nach dem Schierlingsbecher. Der Vollstrecker im roten Gewand wendet das Gesicht ab und bedeckt die Augen. Er kann nicht mit ansehen, was er tun muss. Der Kontrast macht die Fassung des Verurteilten umso grösser.
 
 **[EP-d83539]** *(Kartentext)*
 Gefasst, in sich gekehrt sitzt am Fussende der greise Platon, obwohl er an jenem Tag historisch gar nicht anwesend war. David setzt ihn bewusst dazu, denn er wird das Gespräch aufschreiben und über zwei Jahrtausende weitertragen. Ohne diese Überlieferung wüssten wir von Sokrates fast nichts.
@@ -1576,11 +1640,19 @@ Zwei Erfindungen treiben den Wandel. Um 800 v. Chr. übernehmen die Griechen von
 **[EP-a6e85e]** *(Vertiefung «Mehr lesen»)*
 Wie das im Alltag aussah, zeigt Athen. Solons Gesetze standen auf hölzernen Tafeln, die drehbar an Pflöcken befestigt waren, etwa wie ein Kartenständer, und jeder konnte sie einsehen. Wer lesen konnte, war nicht mehr darauf angewiesen, dass ihm jemand vorlas und dabei die Wahrheit sagte, sondern konnte selber nachschauen, was gilt. Auf der Agora wurde dann darüber gestritten. Im Hafen Piräus prüften Händler Verträge und zahlten mit den silbernen «Eulen», wie man Athens Münzen nach ihrem Münzbild nannte. Das Silber dafür kam aus den Bergwerken von Laurion. Als dort ab 483 v. Chr. mehr Silber anfiel, wollten die Athener den Überschuss unter sich aufteilen. Themistokles überzeugte sie, davon Kriegsschiffe zu bauen. Wenige Jahre später retteten genau diese Schiffe die Stadt gegen die Perser. Und noch etwas verschob sich: Wer schreiben und rechnen konnte, kam voran, auch ohne vornehme Familie. Nicht mehr nur die Herkunft zählte, sondern das Können.
 
+> **Belegt** («drehbar an Pflöcken befestigt waren»): [Solon (Wikipedia)](https://de.wikipedia.org/wiki/Solon) — Abschnitt «Solons Gesetzgebung»: Das Gesetzeswerk wurde auf Holztafeln (Axones) gesichert, «in der Art heutiger Postkartenständer drehbar an Pflöcken befestigt». Aufbewahrt wurden sie im Prytaneion. Darum nennt der Lernset-Text keinen Ort. *(geprüft 2026-07-29)*
+
+> **Belegt** («nach ihrem Münzbild nannte»): [Altgriechische Münzen (Wikipedia)](https://de.wikipedia.org/wiki/Altgriechische_M%C3%BCnzen) — Zu den Münzbildern: «Lange blieben die Münzen aus Aigina («Schildkröten» genannt) sowie die aus Korinth («Fohlen») und Athen («Eulen»)» die beherrschenden Zahlungsmittel des frühen Griechenland. *(geprüft 2026-07-29)*
+
+> **Belegt** («wollten die Athener den Überschuss unter sich aufteilen»): [Perserkriege (Wikipedia)](https://de.wikipedia.org/wiki/Perserkriege) — Zur Vorgeschichte von Salamis: «man sich von Themistokles überzeugen liess, Überschusseinnahmen aus dem Silberabbau in Laurion von 483 v. Chr. an nicht unter die Bürger zu verteilen, sondern in den Schiffsbau zu investieren». *(geprüft 2026-07-29)*
+
 **[EP-94e98f]** *(Kartentext)*
 Wer seine Stellung von Geburt hatte, verliert den Boden. In Athen (ab etwa 500 v. Chr.) und in Rom entscheiden Abstimmungen, Ämter und öffentliche Reden, nicht mehr allein die Familie. Wer gut reden kann, kommt nach oben. Genau da setzen die Sophisten an. Sie ziehen von Stadt zu Stadt und bringen jungen Männern gegen Bezahlung bei, wie man eine Rede aufbaut und ein Publikum überzeugt. Ihre Kernbotschaft ist heikel: Zu jeder Sache lässt sich genauso gut das Gegenteil begründen. Damit steht eine unangenehme Frage im Raum: Wenn sich alles begründen lässt, gilt dann überhaupt noch etwas? Der Prozess gegen Sokrates (399 v. Chr.), der mit dem Todesurteil endet, zeigt, wie nervös eine verunsicherte Stadt reagiert.
 
 **[EP-eb4327]** *(Vertiefung «Mehr lesen»)*
 Der Redelehrer Protagoras brachte die neue Lage auf einen Satz: Der Mensch sei «das Mass aller Dinge». Gemeint ist, dass nicht die Götter festlegen, was wahr und richtig ist, sondern die Menschen selbst. Protagoras war ein gefragter Lehrer und nahm hohe Honorare. Für viele Athener klang das nach Freiheit, für andere so, als würde der Boden unter ihren Füssen weich. Wie gereizt die Stimmung war, zeigt der Prozess von 399 v. Chr. Rund 500 ausgeloste Bürger sassen als Gericht zusammen und vor ihnen verteidigte sich der siebzigjährige Sokrates. Als er nach dem Schuldspruch selber eine Strafe vorschlagen sollte, schlug er zuerst allen Ernstes eine Belohnung vor, Gratisessen auf Staatskosten, und liess sich dann nur zu einer Geldbusse herab. Das Gericht entschied auf den Giftbecher. Dazu muss man wissen, dass Athen kurz zuvor einen langen Krieg verloren und die Gewaltherrschaft der Dreissig Tyrannen erlebt hatte. Eine erschöpfte Stadt erträgt es schlecht, wenn jemand ihre letzten Gewissheiten in Frage stellt. Diese Angst, dass am Ende gar nichts mehr sicher ist, kehrt in jeder Umbruchszeit wieder.
+
+> **Belegt** («nur zu einer Geldbusse herab»): [Sokrates (Wikipedia)](https://de.wikipedia.org/wiki/Sokrates) — Nach dem Vorschlag der Speisung im Prytaneion nannte Sokrates laut Platons Apologie doch noch eine Geldstrafe (eine Mine, von Freunden auf dreissig aufgestockt); im «Phaidon»-Artikel: «bot Kriton vergeblich an, sich bei Verhängung einer Geldstrafe für deren Zahlung zu verbürgen». Vorher fehlte dieser Zwischenschritt. *(geprüft 2026-08-05)*
 
 **[EP-8c3a46]** *(Kartentext)*
 Aristoteles (384–322 v. Chr.) setzt dem etwas anderes entgegen: genau hinschauen, unterscheiden, ordnen und dann Schritt für Schritt weiterdenken. Wer den ersten Satz annimmt, muss auch den nächsten annehmen, sonst widerspricht er sich selbst. Diese Kunst des sauberen Schliessens heisst Logik. Nicht wer am besten redet, soll recht haben, sondern wer am besten begründet. Davon lebt die Schule heute noch: Jedes «beweis es» und jede Aufgabe, die eine Begründung verlangt, kommt von hier. Auch dass ein Widerspruch ein Fehler ist und nicht Geschmackssache, ist diese Idee.
@@ -1638,6 +1710,8 @@ Hier verunsichert nicht neue, sondern verlorene Technik. Mit dem Weströmischen 
 **[EP-9e1d0c]** *(Vertiefung «Mehr lesen»)*
 Rom selbst zeigt den Absturz in Zahlen: Die Stadt zählte auf ihrem Höhepunkt gegen eine Million Einwohnerinnen und Einwohner und schrumpfte nach Kriegen und Plünderungen auf wenige Zehntausend. Als die Ostgoten die Stadt 537 belagerten, zerstörten sie die Wasserleitungen. Brunnen und Thermen versiegten und das Leben zog sich auf Dauer ans Ufer des Tibers zurück, wo man Wasser holen konnte. Die gewaltige Betonkuppel des Pantheons blieb über tausend Jahre unübertroffen: Niemand hätte sie mehr bauen können. Zur gleichen Zeit begann die Rettung im Kleinen. Der Gelehrte Cassiodorus gründete um 550 in Süditalien das Kloster Vivarium, in dem Mönche antike Handschriften abschrieben, und bald gehörte dieses Kopieren in vielen Klöstern zum Tagewerk. Was wir heute von Cicero oder Vergil lesen, ist fast ausnahmslos durch solche Schreibstuben gegangen. Eine Zivilisation kann eben nicht nur Neues erfinden, sie kann Können auch wieder verlieren.
 
+> **Belegt** («zerstörten sie die Wasserleitungen»): [Wasserversorgung im Römischen Reich (Wikipedia)](https://de.wikipedia.org/wiki/Wasserversorgung_im_R%C3%B6mischen_Reich) — Zur Belagerung Roms: «Bei der vorangegangenen Belagerung wurden die in die Stadt führenden Aquädukte zerstört», worauf der Betrieb der grossen Thermen endgültig zum Erliegen kam und auch die städtischen Mühlen ausfielen. Datierung und Zuordnung zu den Ostgoten (Januar 537 bis März 538) über den Artikel «Gotenkrieg (535–554)». *(geprüft 2026-07-29)*
+
 **[EP-9d34d6]** *(Kartentext)*
 Betroffen sind alle, besonders die städtischen Eliten: Wer sich auf Rom und seine Ordnung verlassen hatte, steht plötzlich ohne Schutz da. Nach der Plünderung Roms 410 durch die Westgoten geben viele den Christen die Schuld. Sie hätten mit dem Abfall von den alten Göttern das Unglück heraufbeschworen.
 
@@ -1668,8 +1742,8 @@ Pieter Bruegel der Ältere war einer der bedeutendsten niederländischen Maler d
 **[EP-9bd6f4]** *(Im Kontext der Zeit)*
 Der Turmbau zu Babel ist das Bild der Renaissance-Verunsicherung. Eine Epoche, die mit Buchdruck, Seefahrt und Kapital alles zu können scheint und gleichzeitig ahnt, dass der Ehrgeiz das Fundament überfordern könnte. Die biblische Strafe für den Turm war die Sprachverwirrung. Bruegels Zeit erlebte ihre eigene, die Glaubensspaltung, die Europa in Lager teilte.
 
-**[EP-91bdce]** *(Kartentext)*
-Der Turm füllt das Bild wie ein Gebirge, unten fertig und bewohnt, oben rohes Gestein, eine Baustelle, die in die Wolken wächst. Bruegel malt die biblische Geschichte als Panorama seiner eigenen Zeit, mit Hunderten winziger Arbeiter.
+**[EP-5aee77]** *(Kartentext)*
+Der Turm füllt das Bild wie ein Gebirge, unten fertig und bewohnt, oben rohes Mauerwerk, eine Baustelle, die in die Wolken wächst. Bruegel malt die biblische Geschichte als Panorama seiner eigenen Zeit, mit Hunderten winziger Arbeiter.
 
 **[EP-b805da]** *(Kartentext)*
 Die obersten Stockwerke stossen buchstäblich in die Wolke und schon zeigt sich die Schieflage. Die Ebenen stehen schräg, das rote Mauerwerk bleibt roh. Der Ehrgeiz wächst schneller, als das Fundament trägt. Das ist ein Bild für Technik-Hybris.
@@ -1709,6 +1783,8 @@ Getroffen werden mehrere Gruppen zugleich. Die Deutungshüter (Klerus und Handsc
 
 **[EP-9d10fe]** *(Vertiefung «Mehr lesen»)*
 Im Frühjahr 1525 beschlossen aufständische Bauern in Memmingen zwölf Artikel und beriefen sich darin auf das Evangelium, das nun jeder gedruckt lesen konnte: Wenn Christus alle Menschen erlöst habe, warum seien sie dann Leibeigene? Die Fürsten antworteten mit Heeren, Zehntausende Bauern starben, der Prediger Thomas Müntzer wurde nach der Schlacht bei Frankenhausen hingerichtet. Jenseits des Atlantiks war vier Jahre zuvor Tenochtitlan gefallen, eine Stadt, grösser als die meisten Städte Europas, und eingeschleppte Seuchen töteten dort mehr Menschen als alle Waffen. 1543 schliesslich soll der sterbende Kopernikus das erste gedruckte Exemplar seines Buches noch in Händen gehalten haben, des Buches, das die Erde zu einem Planeten unter Planeten machte. Aufstieg für die einen bedeutete Enteignung, Eroberung oder Kränkung für die anderen. Verunsicherung ist selten gerecht verteilt, damals so wenig wie heute.
+
+> **Belegt** («beschlossen aufständische Bauern in Memmingen»): [Historisches Lexikon Bayerns: Zwölf Artikel](https://www.historisches-lexikon-bayerns.de/Lexikon/Zw%C3%B6lf_Artikel) — Memmingen ist der Ort der Beratung und Verabschiedung («verfassunggebende Bauernversammlung», Peter Blickle), gedruckt wurde «in der Augsburger Druckerei des Melchior Ramminger». Vorher stand hier «druckten … in Memmingen». *(geprüft 2026-08-05)*
 
 **[EP-2e7bfd]** *(Kartentext)*
 Pico della Mirandola (1463–1494) formuliert in seiner «Rede über die Würde des Menschen», der Mensch sei nicht auf eine feste Natur festgelegt, sondern forme sich selbst. Montaigne (1533–1592) setzt die skeptische Frage dagegen: «Que sais-je?» («Was weiss ich schon?»). Alltagssprachlich lebt beides fort in «jeder ist seines Glückes Schmied» und im Bekenntnis, etwas zu hinterfragen.
@@ -1997,6 +2073,8 @@ Zwei Umbrüche fallen zusammen: die ökologische Krise (Klima, Artensterben, Res
 **[EP-7b2472]** *(Hintergrund zum Bild)*
 Dieses Bild ist kein Gemälde, sondern eine Fotografie, die am 7. Dezember 1972 aus rund 29'000 km Entfernung entstand. Aufgenommen hat sie die Besatzung von Apollo 17, der bislang letzten bemannten Mondlandung. Zu sehen ist die Erde als ganze, runde Kugel, mit Wolkenwirbeln, Ozeanen und Kontinenten in einem einzigen Blick. Von hier oben sind keine Nationen und keine Grenzen erkennbar, nur ein einziger, verletzlicher Planet im schwarzen All. «Blue Marble» wurde zu einem der meistreproduzierten Fotos der Geschichte und zu einer Ikone der Umweltbewegung.
 
+> **Belegt** («letzten bemannten Mondlandung»): [Apollo 17 (Wikipedia)](https://de.wikipedia.org/wiki/Apollo_17) — «Mit Apollo 17 landeten zum sechsten und vorerst letzten Mal Menschen auf dem Mond.» Als letzte bemannte MondMISSION gilt sie seit April 2026 nicht mehr: «Apollo 17 blieb bis zur Mission Artemis 2 im Jahr 2026 der letzte bemannte Mondflug». Artemis 2 umrundete den Mond, landete aber nicht. *(geprüft 2026-08-05)*
+
 **[EP-4a11f9]** *(Im Kontext der Zeit)*
 Der «Blue Marble» ist das Bild vom einen, gemeinsamen «Wir», die Erde als ein einziger, grenzenloser Planet. Genau dieses «Wir» steht heute unter doppeltem Druck, Klimakrise und eine Technik, die Wirklichkeit täuschend echt erzeugen kann. Wie sich aus lauter vernetzten Individuen wieder ein tragfähiges Wir bildet, ist die offene Frage, an der die Philosophie der Gegenwart arbeitet.
 
@@ -2062,6 +2140,12 @@ Bruno Latour (1947–2022) liefert mit der Akteur-Netzwerk-Theorie eine neue Sic
 
 **[EP-b4107d]** *(Vertiefung «Mehr lesen»)*
 Latour begann als eine Art Feldforscher unter Wissenschaftlern: In den 1970er-Jahren beobachtete er zwei Jahre lang ein kalifornisches Labor, so wie Ethnologen ein fremdes Dorf beobachten, und beschrieb, wie Fakten nicht einfach gefunden, sondern in einem Geflecht aus Menschen, Geräten und Texten hergestellt werden. Später schlug er ein «Parlament der Dinge» vor, eine Politik, in der auch Flüsse, Klima und Techniken vertreten wären, weil sie längst mithandeln. Was einst exzentrisch klang, liest sich heute fast wie eine Alltagsbeschreibung: Ein Virus legt den Planeten still, ein Algorithmus entscheidet über Kredite mit, ein Fluss erhält in Neuseeland eine Rechtspersönlichkeit. Latour starb im Oktober 2022, wenige Wochen bevor ChatGPT erschien, die Debatte darüber, wie viel «Akteur» in einer solchen Maschine steckt, erlebte er nicht mehr. Seine Denkfigur aber liegt bereit: Verantwortung verschwindet nicht, wenn viele mithandeln, sie muss neu verteilt und benannt werden. Diese Linie führt weiter: Der Kyotoer Philosoph Yasuo Deguchi verschiebt das Handeln vom «Ich» auf ein «Wir», das Menschen, andere Lebewesen und Artefakte einschliesst, und schlägt vor, KI als Gefährtin zu behandeln statt als Dienerin. Gegen diese Ausweitung lässt sich Hannah Arendt stellen: Sie führte 1958 die Natalität in ihre Theorie des Handelns ein, weil dem Neuankömmling «die Fähigkeit zukommt, selbst einen neuen Anfang zu machen». Arendt schrieb lange vor der KI, doch genau hier liegt die offene Frage dieser Epoche: Heisst Handeln, in einem Geflecht mitzuwirken, oder heisst es, von selbst anzufangen? Vielleicht beginnt genau hier die Schablone, die dieser Epoche noch fehlt.
+
+> **Belegt** («ein Fluss erhält in Neuseeland eine Rechtspersönlichkeit»): [Whanganui River (Wikipedia)](https://de.wikipedia.org/wiki/Whanganui_River) — Abschnitt «Juristische Person»: «Im Jahr 2017 wurde dem Whanganui River, zusammen mit den ihn umgebenden Gebieten, aufgrund seiner kulturellen Bedeutung für das Volk der Māori, der Status einer juristischen Person zuerkannt.» Der Artikel «Recht der Natur» fasst es so: «der Fluss gehört sich nun selbst». *(geprüft 2026-08-05)*
+
+> **Belegt** («selbst einen neuen Anfang zu machen»): [Natalität (Wikipedia), zu Hannah Arendt](https://de.wikipedia.org/wiki/Natalit%C3%A4t) — «Hannah Arendt führte 1958 den Begriff ‹Natalität› in ihre Theorie des Handelns ein.» Die Begründung wörtlich, mit Verweis auf «Vita activa», 10. Auflage 1998, S. 18: «dem Neuankömmling die Fähigkeit zukommt, selbst einen neuen Anfang zu machen, d. h. zu handeln». *(geprüft 2026-08-05)*
+
+> **Belegt** («als Gefährtin zu behandeln statt als Dienerin»): [Yasuo Deguchi, «WE-turn and Its Implications» (JSPS Bonn, Kolloquium 2023)](https://jsps-bonn.de/wp-content/uploads/veranstaltungen/kolloquien/2023_17.German-Japanese_Colloquium_Abstracts_new.pdf) — Deguchi selbst zur Verschiebung: «the turn of the subject or the unit of any somatic action from an individual or ‹I› to a multiagent system or ‹We›, that includes the ‹I›». Und zum Verhältnis zur Technik: «the third section proposes the fellowship model for the ideal relationship among all members of the We, which includes humans, non-human lives, and non-lives (natural things and artifacts) … The fellowship model is an alternative to … the master-slave model.» Daher im Lernset «Gefährtin statt Dienerin». *(geprüft 2026-08-08)*
 
 ## Thema 02 · Wege der Orientierung
 

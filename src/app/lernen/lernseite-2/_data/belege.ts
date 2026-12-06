@@ -1493,8 +1493,8 @@ export const BELEGE: Beleg[] = [
     url: "https://de.wikipedia.org/wiki/Null",
     titel: "Null (Wikipedia), Abschnitt «Indien und Südostasien»",
     stelle:
-      "«Vermutlich beeinflusst durch das babylonische Sexagesimalsystem sowie durch Astronomie und Kalenderrechnung entstand zwischen 300 v. Chr. und 500 n. Chr. in Indien das dezimale Stellenwertsystem mit 0 und Zahlzeichen für 1, …, 9.» Der Abschnitt belegt auch das Wort «shunya» für die Null «spätestens seit dem 5.» Jahrhundert.",
-    geprueft: "2026-08-11",
+      "«Vermutlich beeinflusst durch das babylonische Sexagesimalsystem sowie durch Astronomie und Kalenderrechnung entstand zwischen 300 v. Chr. und 600 n. Chr. in Indien das dezimale Stellenwertsystem mit 0 und Zahlzeichen für 1, …, 9.» Der Abschnitt belegt auch das Wort «shunya» für die Null «spätestens seit dem 5.» Jahrhundert.",
+    geprueft: "2026-12-05",
   },
 
   /* ── Amerika, die Welt wird grösser ──────────────────────────────────── */

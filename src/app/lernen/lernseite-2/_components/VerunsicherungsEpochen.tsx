@@ -189,7 +189,7 @@ const EPOCHEN: Epoche[] = [
             y: 47,
             zoom: 2.8,
             title: "Der Becher",
-            text: "Fast beiläufig, ohne hinzusehen, greift Sokrates nach dem Schierlingsbecher. Der Vollstrecker im roten Gewand wendet das Gesicht ab und fasst sich an den Kopf. Er kann nicht mit ansehen, was er tun muss. Der Kontrast macht die Fassung des Verurteilten umso grösser.",
+            text: "Fast beiläufig, ohne hinzusehen, greift Sokrates nach dem Schierlingsbecher. Der Vollstrecker im roten Gewand wendet das Gesicht ab und bedeckt die Augen. Er kann nicht mit ansehen, was er tun muss. Der Kontrast macht die Fassung des Verurteilten umso grösser.",
           },
           {
             x: 18,
@@ -355,7 +355,7 @@ const EPOCHEN: Epoche[] = [
             y: 45,
             zoom: 1,
             title: "Bruegel, 1563",
-            text: "Der Turm füllt das Bild wie ein Gebirge, unten fertig und bewohnt, oben rohes Gestein, eine Baustelle, die in die Wolken wächst. Bruegel malt die biblische Geschichte als Panorama seiner eigenen Zeit, mit Hunderten winziger Arbeiter.",
+            text: "Der Turm füllt das Bild wie ein Gebirge, unten fertig und bewohnt, oben rohes Mauerwerk, eine Baustelle, die in die Wolken wächst. Bruegel malt die biblische Geschichte als Panorama seiner eigenen Zeit, mit Hunderten winziger Arbeiter.",
           },
           {
             x: 57,

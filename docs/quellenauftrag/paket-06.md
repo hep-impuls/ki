@@ -184,3 +184,5 @@ Klimakrise und Künstliche Intelligenz zugleich: Der Individualismus allein trä
 
 **[EP-7b2472]** *(Hintergrund zum Bild · Jetzt: Umwelt & KI)*
 Dieses Bild ist kein Gemälde, sondern eine Fotografie, die am 7. Dezember 1972 aus rund 29'000 km Entfernung entstand. Aufgenommen hat sie die Besatzung von Apollo 17, der bislang letzten bemannten Mondlandung. Zu sehen ist die Erde als ganze, runde Kugel, mit Wolkenwirbeln, Ozeanen und Kontinenten in einem einzigen Blick. Von hier oben sind keine Nationen und keine Grenzen erkennbar, nur ein einziger, verletzlicher Planet im schwarzen All. «Blue Marble» wurde zu einem der meistreproduzierten Fotos der Geschichte und zu einer Ikone der Umweltbewegung.
+
+> **Belegt** («letzten bemannten Mondlandung»): [Apollo 17 (Wikipedia)](https://de.wikipedia.org/wiki/Apollo_17) — «Mit Apollo 17 landeten zum sechsten und vorerst letzten Mal Menschen auf dem Mond.» Als letzte bemannte MondMISSION gilt sie seit April 2026 nicht mehr: «Apollo 17 blieb bis zur Mission Artemis 2 im Jahr 2026 der letzte bemannte Mondflug». Artemis 2 umrundete den Mond, landete aber nicht. *(geprüft 2026-08-05)*
