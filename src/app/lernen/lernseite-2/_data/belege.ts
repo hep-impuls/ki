@@ -419,8 +419,8 @@ export const BELEGE: Beleg[] = [
     url: "https://www.historisches-lexikon-bayerns.de/Lexikon/Zw%C3%B6lf_Artikel",
     titel: "Historisches Lexikon Bayerns: Zwölf Artikel",
     stelle:
-      "Memmingen ist der Ort der Beratung und Verabschiedung («verfassunggebende Bauernversammlung», Peter Blickle), gedruckt wurde «in der Augsburger Druckerei des Melchior Ramminger». Vorher stand hier «druckten … in Memmingen».",
-    geprueft: "2026-08-05",
+      "Das Lexikon nennt sie die «in Memmingen entstandenen Artikel» und belegt den Erstdruck «in der Augsburger Druckerei des Melchior Ramminger». Ob die Artikel in Memmingen auch «formell beschlossen wurden», nennt es umstritten, sicher beschlossen wurde dort die Bundesordnung. Den Beschluss trägt der Wikipedia-Artikel «Zwölf Artikel»: Am 15. und am 20. März 1525 trafen sich die Bauern wieder in Memmingen und «verabschiedeten nach weiteren Beratungen die Zwölf Artikel», Peter Blickle spricht von einer «verfassunggebenden Bauernversammlung». Vorher stand hier «druckten … in Memmingen».",
+    geprueft: "2026-12-06",
   },
   {
     id: "EP-8aaf1a",
@@ -1905,8 +1905,8 @@ export const BELEGE: Beleg[] = [
     url: "https://de.wikipedia.org/wiki/Sonnenfinsternis_vom_12._August_2026",
     titel: "Sonnenfinsternis vom 12. August 2026 (Wikipedia)",
     stelle:
-      "Zur Schweiz: In der Region Genf wurde mit 93 Prozent der grösste Bedeckungsgrad erreicht, in Bern und Basel je 91 Prozent. Total war die Finsternis nur über Grönland, Island, Spanien und dem Nordatlantik. «Über 90 Prozent» deckt beide Zahlen; die Vorschau von 20 Minuten hatte «bis zu 91 Prozent» genannt.",
-    geprueft: "2026-08-13",
+      "Zur Schweiz: Die stärkste Verfinsterung wurde «in der Region Leuk in der Schweiz mit maximal zu 92 Prozent Bedeckung erreicht», die Tabelle nennt Bern und Basel mit je 91 Prozent. Total war die Finsternis nur über Grönland, Island, Spanien und dem Nordatlantik. «Über 90 Prozent» deckt alle drei Zahlen; die Vorschau von 20 Minuten hatte «bis zu 91 Prozent» genannt. Bis zum 6.12.2026 stand hier Genf mit 93 Prozent, so führt es der Artikel nicht mehr.",
+    geprueft: "2026-12-06",
   },
   {
     id: "DW-cec7c7",
@@ -2115,8 +2115,8 @@ export const BELEGE: Beleg[] = [
     url: "https://de.wikipedia.org/wiki/Ocean_Eyes",
     titel: "Ocean Eyes (Wikipedia)",
     stelle:
-      "Finneas O'Connell schrieb und produzierte den Song, ursprünglich für seine eigene Band; Billie Eilish war 13, als er ihn ihr gab. Der Tanzlehrer Fred Diaz hatte einen Song für eine Tanzübung erbeten; die Aufnahme wurde am 18. November 2015 mit kostenlosem Download-Link auf SoundCloud gestellt, «damit ihr Lehrer darauf zugreifen konnte». «Über Nacht hörten es etliche Menschen», danach meldete sich Interscope Records.",
-    geprueft: "2026-08-13",
+      "Finneas O'Connell schrieb und produzierte den Song, ursprünglich für seine eigene Band; Billie Eilish war 13, als er ihn ihr gab. Der Tanzlehrer Fred Diaz hatte einen Song für eine Tanzübung erbeten; die Aufnahme wurde am 18. November 2015 mit kostenlosem Download-Link auf SoundCloud gestellt, in Billie Eilishs Worten «damit mein Tanzlehrer darauf zugreifen konnte». «Über Nacht hörten es etliche Menschen», danach meldete sich Interscope Records.",
+    geprueft: "2026-12-06",
   },
   {
     id: "DW-d433a2",
@@ -2316,8 +2316,8 @@ export const BELEGE: Beleg[] = [
     url: "https://de.wikipedia.org/wiki/Dunant_(Seekabel)",
     titel: "Dunant (Seekabel) (Wikipedia)",
     stelle:
-      "Das Kabel wurde «im September 2020 in Betrieb genommen», hat «zwölf Glasfaserpaare» und der Artikel nennt «knack 250 Terabit pro Sekunde» (so im Original, gemeint ist offenkundig knapp). Die englische Ausgabe schreibt «The design capacity is 250 terabits per second», darum steht im Text «rund 250 Terabit pro Sekunde». Pro Faserpaar sind das gut zwanzig Terabit, also ein Vielfaches der älteren Angabe im Seekabel-Artikel.",
-    geprueft: "2026-08-17",
+      "Das Kabel wurde «im September 2020 in Betrieb genommen», hat «zwölf Glasfaserpaare» und der Artikel nennt «knapp 250 Terabit pro Sekunde». Die englische Ausgabe schreibt «The design capacity is 250 terabits per second», darum steht im Text «rund 250 Terabit pro Sekunde». Pro Faserpaar sind das gut zwanzig Terabit, also ein Vielfaches der älteren Angabe im Seekabel-Artikel.",
+    geprueft: "2026-12-06",
   },
   {
     id: "PP-3e54ff",

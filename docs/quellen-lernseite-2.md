@@ -683,8 +683,8 @@ ist ein Hash des Textes. Ändert sich der Text, passt der Beleg nicht mehr, und
 
 - **Kennung:** `PP-3e54ff` (Vertiefung «Mehr lesen»)
 - **Quelle:** [Dunant (Seekabel) (Wikipedia)](https://de.wikipedia.org/wiki/Dunant_(Seekabel))
-- **Fundstelle:** Das Kabel wurde «im September 2020 in Betrieb genommen», hat «zwölf Glasfaserpaare» und der Artikel nennt «knack 250 Terabit pro Sekunde» (so im Original, gemeint ist offenkundig knapp). Die englische Ausgabe schreibt «The design capacity is 250 terabits per second», darum steht im Text «rund 250 Terabit pro Sekunde». Pro Faserpaar sind das gut zwanzig Terabit, also ein Vielfaches der älteren Angabe im Seekabel-Artikel.
-- **Geprüft:** 2026-08-17
+- **Fundstelle:** Das Kabel wurde «im September 2020 in Betrieb genommen», hat «zwölf Glasfaserpaare» und der Artikel nennt «knapp 250 Terabit pro Sekunde». Die englische Ausgabe schreibt «The design capacity is 250 terabits per second», darum steht im Text «rund 250 Terabit pro Sekunde». Pro Faserpaar sind das gut zwanzig Terabit, also ein Vielfaches der älteren Angabe im Seekabel-Artikel.
+- **Geprüft:** 2026-12-06
 
 > Erfunden wurde die Technik 1837 doppelt, von Samuel Morse in den USA und von William Cooke und Charles Wheatstone in England. Bis zur ersten langen Linie dauerte es dann sieben Jahre. Am 24. Mai 1844 übertrug Morse zwischen Washington und Baltimore die Worte «What hath God wrought?», das erste Telegramm der USA. Der erste Versuch, den Atlantik zu überbrücken, hielt 1858 nur rund drei Wochen, das Glückwunsch-Telegramm der Queen brauchte fast 16 Stunden für 98 Wörter, dann verstummte das Kabel. 1866 verlegte die Great Eastern, das damals grösste Schiff der Welt, das dauerhafte Kabel von Irland nach Neufundland. Vorher war eine Nachricht per Dampfschiff etwa zehn Tage unterwegs gewesen. Sprechen liess sich über solche Leitungen noch nicht, das begann 1876 in Boston mit Alexander Graham Bell. 1956 folgte mit TAT-1 das erste Telefonkabel durch den Atlantik, 36 Gespräche gleichzeitig, 1988 brachte TAT-8 als erstes Glasfaserkabel 40'000 Gespräche unter. Heute liegen Glasfaserkabel auf demselben Meeresgrund, 2014 liefen 95 Prozent des Internetverkehrs zwischen den Weltregionen durch Seekabel. Ein einzelnes Kabel bündelt viele Faserpaare, das 2020 in Betrieb genommene Kabel Dunant schafft mit zwölf Paaren rund 250 Terabit pro Sekunde. Wenn du eine KI fragst, deren Rechenzentrum auf einem anderen Kontinent steht, nimmt deine Frage diesen Weg unter dem Meer.
 
@@ -1789,8 +1789,8 @@ ist ein Hash des Textes. Ändert sich der Text, passt der Beleg nicht mehr, und
 
 - **Kennung:** `EP-9d10fe` (Vertiefung «Mehr lesen»)
 - **Quelle:** [Historisches Lexikon Bayerns: Zwölf Artikel](https://www.historisches-lexikon-bayerns.de/Lexikon/Zw%C3%B6lf_Artikel)
-- **Fundstelle:** Memmingen ist der Ort der Beratung und Verabschiedung («verfassunggebende Bauernversammlung», Peter Blickle), gedruckt wurde «in der Augsburger Druckerei des Melchior Ramminger». Vorher stand hier «druckten … in Memmingen».
-- **Geprüft:** 2026-08-05
+- **Fundstelle:** Das Lexikon nennt sie die «in Memmingen entstandenen Artikel» und belegt den Erstdruck «in der Augsburger Druckerei des Melchior Ramminger». Ob die Artikel in Memmingen auch «formell beschlossen wurden», nennt es umstritten, sicher beschlossen wurde dort die Bundesordnung. Den Beschluss trägt der Wikipedia-Artikel «Zwölf Artikel»: Am 15. und am 20. März 1525 trafen sich die Bauern wieder in Memmingen und «verabschiedeten nach weiteren Beratungen die Zwölf Artikel», Peter Blickle spricht von einer «verfassunggebenden Bauernversammlung». Vorher stand hier «druckten … in Memmingen».
+- **Geprüft:** 2026-12-06
 
 > Im Frühjahr 1525 beschlossen aufständische Bauern in Memmingen zwölf Artikel und beriefen sich darin auf das Evangelium, das nun jeder gedruckt lesen konnte: Wenn Christus alle Menschen erlöst habe, warum seien sie dann Leibeigene? Die Fürsten antworteten mit Heeren, Zehntausende Bauern starben, der Prediger Thomas Müntzer wurde nach der Schlacht bei Frankenhausen hingerichtet. Jenseits des Atlantiks war vier Jahre zuvor Tenochtitlan gefallen, eine Stadt, grösser als die meisten Städte Europas, und eingeschleppte Seuchen töteten dort mehr Menschen als alle Waffen. 1543 schliesslich soll der sterbende Kopernikus das erste gedruckte Exemplar seines Buches noch in Händen gehalten haben, des Buches, das die Erde zu einem Planeten unter Planeten machte. Aufstieg für die einen bedeutete Enteignung, Eroberung oder Kränkung für die anderen. Verunsicherung ist selten gerecht verteilt, damals so wenig wie heute.
 
@@ -2063,8 +2063,8 @@ ist ein Hash des Textes. Ändert sich der Text, passt der Beleg nicht mehr, und
 
 - **Kennung:** `DW-cec7c7` (Fallbeispiel)
 - **Quelle:** [Sonnenfinsternis vom 12. August 2026 (Wikipedia)](https://de.wikipedia.org/wiki/Sonnenfinsternis_vom_12._August_2026)
-- **Fundstelle:** Zur Schweiz: In der Region Genf wurde mit 93 Prozent der grösste Bedeckungsgrad erreicht, in Bern und Basel je 91 Prozent. Total war die Finsternis nur über Grönland, Island, Spanien und dem Nordatlantik. «Über 90 Prozent» deckt beide Zahlen; die Vorschau von 20 Minuten hatte «bis zu 91 Prozent» genannt.
-- **Geprüft:** 2026-08-13
+- **Fundstelle:** Zur Schweiz: Die stärkste Verfinsterung wurde «in der Region Leuk in der Schweiz mit maximal zu 92 Prozent Bedeckung erreicht», die Tabelle nennt Bern und Basel mit je 91 Prozent. Total war die Finsternis nur über Grönland, Island, Spanien und dem Nordatlantik. «Über 90 Prozent» deckt alle drei Zahlen; die Vorschau von 20 Minuten hatte «bis zu 91 Prozent» genannt. Bis zum 6.12.2026 stand hier Genf mit 93 Prozent, so führt es der Artikel nicht mehr.
+- **Geprüft:** 2026-12-06
 
 > Am 12. August 2026 wurde in der Schweiz die Sonne zu über 90 Prozent verdeckt. Schon Tage vorher waren die Schutzbrillen ausverkauft. Ein Optiker in Basel hatte hundert Stück bestellt und alle verkauft, auf Verkaufsplattformen schnellten die Preise für eine Brille hoch, die im Laden fünf bis sechs Franken kostete.
 
@@ -2314,8 +2314,8 @@ Wem gehört diese Zeit? Keinem der vier allein. Sie entsteht zwischen ihnen, in 
 
 - **Kennung:** `DW-1e220e` (Fallbeispiel)
 - **Quelle:** [Ocean Eyes (Wikipedia)](https://de.wikipedia.org/wiki/Ocean_Eyes)
-- **Fundstelle:** Finneas O'Connell schrieb und produzierte den Song, ursprünglich für seine eigene Band; Billie Eilish war 13, als er ihn ihr gab. Der Tanzlehrer Fred Diaz hatte einen Song für eine Tanzübung erbeten; die Aufnahme wurde am 18. November 2015 mit kostenlosem Download-Link auf SoundCloud gestellt, «damit ihr Lehrer darauf zugreifen konnte». «Über Nacht hörten es etliche Menschen», danach meldete sich Interscope Records.
-- **Geprüft:** 2026-08-13
+- **Fundstelle:** Finneas O'Connell schrieb und produzierte den Song, ursprünglich für seine eigene Band; Billie Eilish war 13, als er ihn ihr gab. Der Tanzlehrer Fred Diaz hatte einen Song für eine Tanzübung erbeten; die Aufnahme wurde am 18. November 2015 mit kostenlosem Download-Link auf SoundCloud gestellt, in Billie Eilishs Worten «damit mein Tanzlehrer darauf zugreifen konnte». «Über Nacht hörten es etliche Menschen», danach meldete sich Interscope Records.
+- **Geprüft:** 2026-12-06
 
 > «Ocean Eyes» klingt nach einem Alleingang. Ein Mädchen, ein Zimmer, ein Welthit. Tatsächlich hatte ihr Bruder Finneas den Song geschrieben, die 13-jährige Billie Eilish sang ihn und hochgeladen wurde er am 18. November 2015 auf SoundCloud, damit ihr Tanzlehrer ihn für eine Choreografie herunterladen konnte. Über Nacht teilten ihn Fremde, dann meldete sich ein Label.
 

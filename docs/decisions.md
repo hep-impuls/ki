@@ -28,7 +28,17 @@ Timbuktu), 15 ohne Zitat, 4 Buchbelege.
 Nicht geprüft werden PDF, Buchbelege und Zweitquellen ausserhalb der deutschen
 Wikipedia. Der Zwischenspeicher liegt im Temp-Ordner des Systems, nicht im Repo.
 
-**Betroffen:** `docs/zitate-pruefen.js` (neu), Kopfkommentar in
+**Nachgelesen.** Die 18 offenen Zitate sind am selben Tag von Hand geprüft.
+Vierzehn stimmen (Zweitquelle, eigener Wortlaut oder nur grammatisch
+angepasst), kein Lerntext war falsch. Vier Notizen sind nachgeführt. Bei den
+Zwölf Artikeln nennt das Historische Lexikon Bayerns den formellen Beschluss in
+Memmingen umstritten, den Satz im Lernset trägt der Wikipedia-Artikel «Zwölf
+Artikel» mit Peter Blickle, die Notiz sagt das jetzt so. Bei der
+Sonnenfinsternis führt Wikipedia Leuk mit 92 Prozent statt Genf mit 93, beim
+Seekabel Dunant ist der Tippfehler «knack» in der Quelle behoben und bei «Ocean
+Eyes» steht das Zitat jetzt in der Ich-Form der Quelle.
+
+**Betroffen:** `docs/zitate-pruefen.js` (neu), Kopfkommentar und vier Notizen in
 `src/app/lernen/lernseite-2/_data/belege.ts`.
 
 ## 2026-12-05 — Kontrollgang durch Lernseite 2, nur belegte Fehler korrigiert (Christof)
