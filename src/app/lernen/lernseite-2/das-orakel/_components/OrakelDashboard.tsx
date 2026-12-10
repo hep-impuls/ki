@@ -645,7 +645,10 @@ export default function OrakelDashboard() {
 
   /* Interessens-Orakel: analytische Antwort auf die Interessens-Auswertung. */
   const interesseBefragen = useCallback(async () => {
-    setIntOrakel({ text: null, status: "laedt", zufrieden: null, wann: null });
+    /* Den bisherigen Text behalten: Er bleibt beim «Neu deuten» abgeblendet
+       stehen, bis die neue Deutung da ist. Sonst schrumpft der Kasten auf eine
+       Ladezeile und die Seite springt weg. */
+    setIntOrakel((prev) => ({ ...prev, status: "laedt", zufrieden: null }));
     try {
       const res = await fetch("/api/orakel/deutung", {
         method: "POST",
@@ -1182,7 +1185,7 @@ export default function OrakelDashboard() {
                 </button>
               </div>
             )}
-            {intOrakel.status === "laedt" && (
+            {intOrakel.status === "laedt" && !intOrakel.text && (
               <p className="flex items-center gap-sm text-body-sm text-on-surface-variant">
                 <span className="material-symbols-outlined animate-spin text-[18px] text-tertiary">
                   progress_activity
@@ -1206,12 +1209,28 @@ export default function OrakelDashboard() {
                 Das Orakel ist gerade nicht erreichbar, versuch es gleich nochmals.
               </p>
             )}
-            {intOrakel.status === "ok" && intOrakel.text && (
+            {(intOrakel.status === "ok" || intOrakel.status === "laedt") && intOrakel.text && (
               <>
-                <p className="whitespace-pre-line text-body-lg text-on-surface">
+                {/* Beim Neu-Deuten bleibt der alte Text abgeblendet stehen, damit
+                    der Kasten seine Höhe behält und die Seite nicht springt. */}
+                <p
+                  aria-busy={intOrakel.status === "laedt"}
+                  className={`whitespace-pre-line text-body-lg text-on-surface transition-opacity ${
+                    intOrakel.status === "laedt" ? "opacity-40" : ""
+                  }`}
+                >
                   {intOrakel.text}
                 </p>
                 <div className="mt-sm flex flex-wrap items-center gap-md">
+                  {intOrakel.status === "laedt" ? (
+                    <p className="flex items-center gap-sm text-body-sm text-on-surface-variant">
+                      <span className="material-symbols-outlined animate-spin text-[18px] text-tertiary">
+                        progress_activity
+                      </span>
+                      Das Orakel liest dein Interesse …
+                    </p>
+                  ) : (
+                  <>
                   {intOrakel.wann && (
                     /* Eine wiederhergestellte Deutung beschreibt den Stand von
                        damals; das Datum macht das sichtbar. */
@@ -1227,6 +1246,8 @@ export default function OrakelDashboard() {
                     <span className="material-symbols-outlined text-[16px]">refresh</span>
                     Neu deuten
                   </button>
+                  </>
+                  )}
                 </div>
               </>
             )}
@@ -1456,7 +1477,7 @@ export default function OrakelDashboard() {
             </div>
           )}
 
-          {aktuell.status === "laedt" && (
+          {aktuell.status === "laedt" && !aktuell.text && (
             <p className="flex items-center gap-sm text-body-md text-on-surface-variant">
               <span className="material-symbols-outlined animate-spin text-[20px] text-tertiary">
                 progress_activity
@@ -1496,7 +1517,7 @@ export default function OrakelDashboard() {
             </div>
           )}
 
-          {aktuell.status === "ok" && aktuell.text && (
+          {(aktuell.status === "ok" || aktuell.status === "laedt") && aktuell.text && (
             <>
               <p className="flex items-center gap-sm text-label-md text-tertiary">
                 <span className="material-symbols-outlined text-[18px]">
@@ -1504,7 +1525,14 @@ export default function OrakelDashboard() {
                 </span>
                 {STILE.find((s) => s.id === stil)?.label}e Deutung
               </p>
-              <p className="mt-sm whitespace-pre-line text-body-lg text-on-surface">
+              {/* Beim Neu-Deuten bleibt der alte Text abgeblendet stehen, damit
+                  der Kasten seine Höhe behält und die Seite nicht springt. */}
+              <p
+                aria-busy={aktuell.status === "laedt"}
+                className={`mt-sm whitespace-pre-line text-body-lg text-on-surface transition-opacity ${
+                  aktuell.status === "laedt" ? "opacity-40" : ""
+                }`}
+              >
                 {aktuell.text}
               </p>
               {aktuell.wann && (
@@ -1515,7 +1543,14 @@ export default function OrakelDashboard() {
 
               {/* Zufriedenheit */}
               <div className="mt-lg border-t border-outline-variant/60 pt-md">
-                {aktuell.zufrieden === null ? (
+                {aktuell.status === "laedt" ? (
+                  <p className="flex items-center gap-sm text-body-sm text-on-surface-variant">
+                    <span className="material-symbols-outlined animate-spin text-[18px] text-tertiary">
+                      progress_activity
+                    </span>
+                    Das Orakel liest deine Haltung …
+                  </p>
+                ) : aktuell.zufrieden === null ? (
                   <div className="flex flex-wrap items-center gap-sm">
                     <span className="text-body-sm text-on-surface-variant">
                       Zufrieden mit dieser Deutung?
